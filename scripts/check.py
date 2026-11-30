@@ -7,6 +7,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'content'))
 from course import PAGES
 from videos import VIDEOS
+from prepare_scm_translations import prepare as check_scm_catalog
 class Inspect(HTMLParser):
  def __init__(self):super().__init__();self.links=[];self.resources=[];self.ids=[];self.panels=[];self.anchors={l:[] for l in ['da','en','pt']};self.lang=None;self.root_lang=None;self.meta=False;self.answers=0;self.errors=[];self.asides=0;self.scripts=0;self.script_srcs=[];self.inline_scripts=0;self.page_nav=[];self.chapter_links=[];self.book_languages=[];self.language_buttons=[]
  def handle_starttag(self,tag,attrs):
@@ -42,8 +43,8 @@ for p in pages:
   if parser.language_buttons!=['da','en','pt']:errors.append(f'{p}: missing language controls')
   if parser.asides:errors.append(f'{p}: sidebar remains')
   if p.parent.name=='pages':
-   if parser.script_srcs!=['../assets/reader-ui.js?v=1','../../assets/vocabulary.js?v=2','../assets/keyboard-nav.js']or parser.inline_scripts:errors.append(f'{p}: reader scripts missing or unexpected')
-  elif parser.script_srcs!=['assets/reader-ui.js?v=1']or parser.inline_scripts:errors.append(f'{p}: unexpected book index scripts')
+   if parser.script_srcs!=[f'../translations/{p.stem}.js','../assets/reader-ui.js?v=2','../../assets/vocabulary.js?v=2','../assets/keyboard-nav.js']or parser.inline_scripts:errors.append(f'{p}: reader scripts missing or unexpected')
+  elif parser.script_srcs!=['assets/reader-ui.js?v=2']or parser.inline_scripts:errors.append(f'{p}: unexpected book index scripts')
   if any('logistik-5-trojka.praxis.dk' in href for href in parser.links):errors.append(f'{p}: source-site link remains')
  else:
   if parser.panels!=['da','en','pt']:errors.append(f'{p}: missing language panels')
@@ -68,6 +69,8 @@ book_pages=sorted((book_root/'pages').glob('*.html'))
 if len(book_pages)!=457:errors.append(f'{book_root}: expected 457 pages, found {len(book_pages)}')
 for page in book_pages:
  n=int(page.stem);parser=Inspect();parser.feed(page.read_text(encoding='utf-8'))
+ try:check_scm_catalog(page,True)
+ except (ValueError,TypeError,json.JSONDecodeError) as error:errors.append(str(error))
  expected={'pageNavigation-prev':f'{n-1:04d}.html' if n>1 else None,'pageNavigation-next':f'{n+1:04d}.html' if n<457 else None}
  observed=dict(parser.page_nav)
  if observed!=expected:errors.append(f'{page}: incorrect page arrows {observed}')

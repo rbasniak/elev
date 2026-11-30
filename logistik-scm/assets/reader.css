@@ -22,6 +22,12 @@ body[data-lang="en"] [data-da-only],body[data-lang="pt"] [data-da-only] { displa
 #page #svgcontent > div { width: 100%; }
 #page #svgcontent > div#primaryPage { width: 100%; transform: none !important; transform-origin: top left; }
 #page #svgcontent > div#primaryPage > svg { display: block; width: 100% !important; max-width: 100%; height: auto !important; margin: 0 auto; border: 1px solid #e5e8eb; background: #fff; box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+.translated-page { padding: 1.5rem; border: 1px solid #e5e8eb; background: white; box-shadow: 0 2px 12px #0001; }
+.translated-page p { margin: 0 0 .45rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.original-reference { margin-bottom: .75rem; }
+.original-reference summary { cursor: pointer; color: #164b74; font-weight: 600; }
+.original-reference #primaryPage { width: 100%; transform: none !important; }
+.original-reference #primaryPage > svg { display: block; width: 100% !important; height: auto !important; background: white; }
 #page #pageNavigation-prev, #page #pageNavigation-next { display: block; grid-row: 1; align-self: start; position: sticky; top: calc(50vh - 1.5rem); z-index: 3; width: 3rem; height: 2.8rem; padding: 0; background: none; }
 #page #pageNavigation-prev { grid-column: 1; justify-self: start; }
 #page #pageNavigation-next { grid-column: 3; justify-self: end; }
@@ -52,4 +58,7 @@ svg .study-word { cursor: pointer; text-decoration: underline; text-decoration-c
   #page #pageNavigation-next { right: .75rem; }
   #page #pageNavigation-prev > div, #page #pageNavigation-next > div { width: 2.25rem; height: 2.25rem; }
   #page #pageNavigation-prev > div svg, #page #pageNavigation-next > div svg { width: 1.8rem; height: 1.8rem; }
+  body[data-lang="en"] #page, body[data-lang="pt"] #page { grid-template-columns: minmax(0, 1fr); width: 100%; padding: 0 .5rem; }
+  body[data-lang="en"] #page #svgcontent, body[data-lang="pt"] #page #svgcontent { grid-column: 1; width: 100%; }
+  .translated-page { padding: 1rem; }
 }

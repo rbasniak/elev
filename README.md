@@ -31,7 +31,15 @@ A configuração web pública do Firebase é a mesma do `rbasniak/ov-dansk/js/fi
 
 ## Livro local de logística
 
-`logistik-scm/` contém 457 páginas do livro em dinamarquês, organizadas em 13 capítulos. O seletor DA / EN / PT compartilha a preferência do site; enquanto as traduções não estiverem disponíveis, EN e PT exibem um aviso e mantêm o original em dinamarquês. A integração de vocabulário funciona em DA na parte selecionável do texto SVG; texto incorporado em imagens não é selecionável. A autenticação usa a mesma conta e configuração do ov-dansk e depende de um domínio autorizado no Firebase.
+`logistik-scm/` contém 457 páginas do livro em dinamarquês, organizadas em 13 capítulos. O seletor DA / EN / PT compartilha a preferência do site. As versões EN e PT estão preparadas, mas ainda não foram traduzidas: mostram trechos dinamarqueses como placeholders e um aviso. A integração de vocabulário funciona em DA na parte selecionável do texto SVG; texto incorporado em imagens não é selecionável. A autenticação usa a mesma conta e configuração do ov-dansk e depende de um domínio autorizado no Firebase.
+
+### Preparação das traduções
+
+Cada `logistik-scm/translations/NNNN.js` corresponde a uma página e contém dados JSON precedidos por `window.scmTranslation =` e seguidos por `;`. Cada entrada tem um `id`, o texto original `da` e os campos editáveis `en` e `pt`, inicialmente iguais ao original. Para traduzir, substitua apenas os valores de `en` e/ou `pt`, preservando IDs, ordem, `da`, sintaxe JSON e o invólucro JavaScript. Arquivos podem ser traduzidos separadamente; ao recarregar e escolher o idioma, o leitor já usa os novos valores, sem build e também ao abrir por arquivo local. Valores vazios recorrem ao DA.
+
+Os IDs identificam elementos de texto SVG individuais, não necessariamente parágrafos: podem conter linhas partidas, hifenização, trechos fora da ordem de leitura ou caracteres de uso privado dependentes da fonte original. Preserve os trechos até conferir seu contexto; não se presume a estrutura de tabelas ou figuras. Cada painel oferece a página original recolhível para comparação; texto desenhado em figuras ou imagens continua no original e não está no catálogo. As oito páginas sem texto SVG também conservam sua página original.
+
+O aviso permanece quando algum valor está vazio ou é igual ao original (inclusive coincidências legítimas como números e nomes); sua ausência não comprova qualidade ou cobertura da tradução. Após editar, execute `python scripts/prepare_scm_translations.py --check` para conferir correspondência com o SVG, IDs e sintaxe. O comando sem `--check` cria apenas catálogos ausentes e preserva os existentes; se o SVG mudar, sinaliza o conflito em vez de sobrescrever traduções. Em um servidor com cache, pode ser necessário limpá-lo após alterar os catálogos.
 
 Esse material é para uso local e não deve ser publicado.
 
