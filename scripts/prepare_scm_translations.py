@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BOOK = ROOT / "logistik-scm"
 CATALOGS = BOOK / "translations"
 PREFIX = "window.scmTranslation = "
-READER = '<script src="../assets/reader-ui.js?v=2" defer></script>'
+READER = '<script src="../assets/reader-ui.js?v=3" defer></script>'
 
 
 class SourceTexts(HTMLParser):

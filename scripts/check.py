@@ -43,8 +43,8 @@ for p in pages:
   if parser.language_buttons!=['da','en','pt']:errors.append(f'{p}: missing language controls')
   if parser.asides:errors.append(f'{p}: sidebar remains')
   if p.parent.name=='pages':
-   if parser.script_srcs!=[f'../translations/{p.stem}.js','../assets/reader-ui.js?v=2','../../assets/vocabulary.js?v=2','../assets/keyboard-nav.js']or parser.inline_scripts:errors.append(f'{p}: reader scripts missing or unexpected')
-  elif parser.script_srcs!=['assets/reader-ui.js?v=2']or parser.inline_scripts:errors.append(f'{p}: unexpected book index scripts')
+   if parser.script_srcs!=[f'../translations/{p.stem}.js','../assets/reader-ui.js?v=3','../../assets/vocabulary.js?v=2','../assets/keyboard-nav.js']or parser.inline_scripts:errors.append(f'{p}: reader scripts missing or unexpected')
+  elif parser.script_srcs!=['assets/reader-ui.js?v=3']or parser.inline_scripts:errors.append(f'{p}: unexpected book index scripts')
   if any('logistik-5-trojka.praxis.dk' in href for href in parser.links):errors.append(f'{p}: source-site link remains')
  else:
   if parser.panels!=['da','en','pt']:errors.append(f'{p}: missing language panels')
