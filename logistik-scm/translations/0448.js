@@ -10,8 +10,8 @@ window.scmTranslation = {
     {
       "id": "p0448-t0002",
       "da": "· Supply Chain innovation og implementering · Litteraturliste ",
-      "en": "· Supply Chain innovation og implementering · Litteraturliste ",
-      "pt": "· Supply Chain innovation og implementering · Litteraturliste "
+      "en": "· Supply chain innovation and implementation · References ",
+      "pt": "· Inovação e implementação na cadeia de suprimentos · Referências bibliográficas "
     },
     {
       "id": "p0448-t0003",
@@ -178,14 +178,14 @@ window.scmTranslation = {
     {
       "id": "p0448-t0030",
       "da": "Christiansen, P.E. (2002). Hvordan motiveres leverandører til et strategisk ",
-      "en": "Christiansen, P.E. (2002). Hvordan motiveres leverandører til et strategisk ",
-      "pt": "Christiansen, P.E. (2002). Hvordan motiveres leverandører til et strategisk "
+      "en": "Christiansen, P.E. (2002). How are suppliers motivated to enter into strategic ",
+      "pt": "Christiansen, P.E. (2002). Como motivar os fornecedores a uma cooperação estratégica "
     },
     {
       "id": "p0448-t0031",
       "da": "samarbejde ved køberafhængighed? Ledelse & Erhvervsøkonomi, 66(3), ",
-      "en": "samarbejde ved køberafhængighed? Ledelse & Erhvervsøkonomi, 66(3), ",
-      "pt": "samarbejde ved køberafhængighed? Ledelse & Erhvervsøkonomi, 66(3), "
+      "en": "cooperation when the buyer is dependent? Ledelse & Erhvervsøkonomi, 66(3), ",
+      "pt": "quando há dependência do comprador? Ledelse & Erhvervsøkonomi, 66(3), "
     },
     {
       "id": "p0448-t0032",

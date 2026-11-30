@@ -10,56 +10,56 @@ window.scmTranslation = {
     {
       "id": "p0130-t0002",
       "da": "· Lagerstyring · Kapitel 4 ",
-      "en": "· Lagerstyring · Kapitel 4 ",
-      "pt": "· Lagerstyring · Kapitel 4 "
+      "en": "· Inventory management · Chapter 4 ",
+      "pt": "· Gestão de estoques · Capítulo 4 "
     },
     {
       "id": "p0130-t0003",
       "da": "by-voice og pick-by-light. Ulempen er, at medarbejderne bruger en betydelig ",
-      "en": "by-voice og pick-by-light. Ulempen er, at medarbejderne bruger en betydelig ",
-      "pt": "by-voice og pick-by-light. Ulempen er, at medarbejderne bruger en betydelig "
+      "en": "by-voice and pick-by-light. The disadvantage is that employees spend a significant ",
+      "pt": "by-voice e pick-by-light. A desvantagem é que os funcionários gastam uma parcela significativa "
     },
     {
       "id": "p0130-t0004",
       "da": "del af arbejdstiden på at gå mellem lokationerne. ",
-      "en": "del af arbejdstiden på at gå mellem lokationerne. ",
-      "pt": "del af arbejdstiden på at gå mellem lokationerne. "
+      "en": "part of their working time walking between locations. ",
+      "pt": "do tempo de trabalho caminhando entre localizações. "
     },
     {
       "id": "p0130-t0005",
       "da": "Ved goods-to-person princippet bringes varerne automatisk hen til medar- ",
-      "en": "Ved goods-to-person princippet bringes varerne automatisk hen til medar- ",
-      "pt": "Ved goods-to-person princippet bringes varerne automatisk hen til medar- "
+      "en": "Under the goods-to-person principle, goods are automatically brought to the ",
+      "pt": "No princípio goods-to-person, os produtos são levados automaticamente ao "
     },
     {
       "id": "p0130-t0006",
       "da": "bejderen ved en stationær arbejdsstation. Medarbejderen plukker de ønskede ",
-      "en": "bejderen ved en stationær arbejdsstation. Medarbejderen plukker de ønskede ",
-      "pt": "bejderen ved en stationær arbejdsstation. Medarbejderen plukker de ønskede "
+      "en": "employee at a stationary workstation. The employee picks the desired ",
+      "pt": "funcionário em uma estação de trabalho fixa. O funcionário separa os "
     },
     {
       "id": "p0130-t0007",
       "da": "varer, hvorefter lagerbeholderen returneres automatisk til lageret. Dette prin- ",
-      "en": "varer, hvorefter lagerbeholderen returneres automatisk til lageret. Dette prin- ",
-      "pt": "varer, hvorefter lagerbeholderen returneres automatisk til lageret. Dette prin- "
+      "en": "goods, after which the storage container is automatically returned to the warehouse. This ",
+      "pt": "produtos desejados, e então o recipiente é devolvido automaticamente ao armazém. Esse "
     },
     {
       "id": "p0130-t0008",
       "da": "cip eliminerer næsten al gangtid og kan øge produktiviteten markant, typisk ",
-      "en": "cip eliminerer næsten al gangtid og kan øge produktiviteten markant, typisk ",
-      "pt": "cip eliminerer næsten al gangtid og kan øge produktiviteten markant, typisk "
+      "en": "principle eliminates almost all walking time and can significantly increase productivity, typically ",
+      "pt": "princípio elimina quase todo o tempo de deslocamento a pé e pode aumentar significativamente a produtividade, normalmente "
     },
     {
       "id": "p0130-t0009",
       "da": "med 200-400 procent sammenlignet med traditionel plukning. ",
-      "en": "med 200-400 procent sammenlignet med traditionel plukning. ",
-      "pt": "med 200-400 procent sammenlignet med traditionel plukning. "
+      "en": "by 200–400% compared to traditional picking. ",
+      "pt": "em 200–400% em comparação com a separação tradicional. "
     },
     {
       "id": "p0130-t0010",
       "da": "Goods-to-person ",
       "en": "Goods-to-person ",
-      "pt": "Goods-to-person "
+      "pt": "Goods-to-person (produto até a pessoa) "
     },
     {
       "id": "p0130-t0011",
@@ -70,26 +70,26 @@ window.scmTranslation = {
     {
       "id": "p0130-t0012",
       "da": "Et lagerprincip hvor automatiserede systemer transporterer lagerbeholdere eller paller til en statio- ",
-      "en": "Et lagerprincip hvor automatiserede systemer transporterer lagerbeholdere eller paller til en statio- ",
-      "pt": "Et lagerprincip hvor automatiserede systemer transporterer lagerbeholdere eller paller til en statio- "
+      "en": "A warehousing principle in which automated systems transport storage bins or pallets to a ",
+      "pt": "Um princípio de armazenagem em que sistemas automatizados transportam recipientes de estoque ou paletes para uma "
     },
     {
       "id": "p0130-t0013",
       "da": "nær arbejdsstation, hvor medarbejderen plukker varerne. Princippet reducerer gangtid og øger pro- ",
-      "en": "nær arbejdsstation, hvor medarbejderen plukker varerne. Princippet reducerer gangtid og øger pro- ",
-      "pt": "nær arbejdsstation, hvor medarbejderen plukker varerne. Princippet reducerer gangtid og øger pro- "
+      "en": "stationary workstation, where the employee picks the goods. The principle reduces walking time and ",
+      "pt": "estação de trabalho fixa, onde o funcionário separa os produtos. O princípio reduz o tempo de deslocamento a pé e "
     },
     {
       "id": "p0130-t0014",
       "da": "duktiviteten betydeligt sammenlignet med traditionel plukning. ",
-      "en": "duktiviteten betydeligt sammenlignet med traditionel plukning. ",
-      "pt": "duktiviteten betydeligt sammenlignet med traditionel plukning. "
+      "en": "increases productivity considerably compared to traditional picking. ",
+      "pt": "aumenta consideravelmente a produtividade em comparação com a separação tradicional. "
     },
     {
       "id": "p0130-t0015",
       "da": "Flere teknologier understøtter goods-to-person princippet: ",
-      "en": "Flere teknologier understøtter goods-to-person princippet: ",
-      "pt": "Flere teknologier understøtter goods-to-person princippet: "
+      "en": "Several technologies support the goods-to-person principle: ",
+      "pt": "Várias tecnologias apoiam o princípio goods-to-person: "
     },
     {
       "id": "p0130-t0016",
@@ -100,80 +100,80 @@ window.scmTranslation = {
     {
       "id": "p0130-t0017",
       "da": "er et kompakt, kubebase- ",
-      "en": "er et kompakt, kubebase- ",
-      "pt": "er et kompakt, kubebase- "
+      "en": "is a compact, cube-based ",
+      "pt": "é um sistema de armazenagem compacto, "
     },
     {
       "id": "p0130-t0018",
       "da": "ret lagersystem, hvor varer opbeva- ",
-      "en": "ret lagersystem, hvor varer opbeva- ",
-      "pt": "ret lagersystem, hvor varer opbeva- "
+      "en": "storage system in which goods are stored ",
+      "pt": "baseado em cubos, no qual os produtos são armazenados "
     },
     {
       "id": "p0130-t0019",
       "da": "res i standardiserede kasser stablet ",
-      "en": "res i standardiserede kasser stablet ",
-      "pt": "res i standardiserede kasser stablet "
+      "en": "in standardised bins stacked ",
+      "pt": "em caixas padronizadas empilhadas "
     },
     {
       "id": "p0130-t0020",
       "da": "oven på hinanden i et gitternetværk. ",
-      "en": "oven på hinanden i et gitternetværk. ",
-      "pt": "oven på hinanden i et gitternetværk. "
+      "en": "on top of each other in a grid network. ",
+      "pt": "umas sobre as outras em uma estrutura quadriculada. "
     },
     {
       "id": "p0130-t0021",
       "da": "Robotter kører oven på gitteret og ",
-      "en": "Robotter kører oven på gitteret og ",
-      "pt": "Robotter kører oven på gitteret og "
+      "en": "Robots move on top of the grid and ",
+      "pt": "Robôs circulam sobre a estrutura e "
     },
     {
       "id": "p0130-t0022",
       "da": "henter kasserne ved at grave sig ned ",
-      "en": "henter kasserne ved at grave sig ned ",
-      "pt": "henter kasserne ved at grave sig ned "
+      "en": "retrieve bins by digging down ",
+      "pt": "recuperam as caixas escavando "
     },
     {
       "id": "p0130-t0023",
       "da": "gennem stakken. Kasserne transpor- ",
-      "en": "gennem stakken. Kasserne transpor- ",
-      "pt": "gennem stakken. Kasserne transpor- "
+      "en": "through the stack. The bins are transported ",
+      "pt": "através da pilha. As caixas são transportadas "
     },
     {
       "id": "p0130-t0024",
       "da": "teres til arbejdsstationer, hvor medar- ",
-      "en": "teres til arbejdsstationer, hvor medar- ",
-      "pt": "teres til arbejdsstationer, hvor medar- "
+      "en": "to workstations where employees ",
+      "pt": "para estações de trabalho onde os funcionários "
     },
     {
       "id": "p0130-t0025",
       "da": "bejderne plukker varerne. AutoStore ",
-      "en": "bejderne plukker varerne. AutoStore ",
-      "pt": "bejderne plukker varerne. AutoStore "
+      "en": "pick the goods. AutoStore ",
+      "pt": "separam os produtos. O AutoStore "
     },
     {
       "id": "p0130-t0026",
       "da": "udnytter lagerarealet meget effektivt, ",
-      "en": "udnytter lagerarealet meget effektivt, ",
-      "pt": "udnytter lagerarealet meget effektivt, "
+      "en": "uses warehouse space very efficiently, ",
+      "pt": "utiliza o espaço do armazém com muita eficiência, "
     },
     {
       "id": "p0130-t0027",
       "da": "da systemet kan lagre fire gange så ",
-      "en": "da systemet kan lagre fire gange så ",
-      "pt": "da systemet kan lagre fire gange så "
+      "en": "as the system can store four times as ",
+      "pt": "pois o sistema consegue armazenar quatro vezes mais "
     },
     {
       "id": "p0130-t0028",
       "da": "mange varer på samme areal som et ",
-      "en": "mange varer på samme areal som et ",
-      "pt": "mange varer på samme areal som et "
+      "en": "many goods in the same area as a ",
+      "pt": "produtos na mesma área que um "
     },
     {
       "id": "p0130-t0029",
       "da": "traditionelt lager. ",
-      "en": "traditionelt lager. ",
-      "pt": "traditionelt lager. "
+      "en": "traditional warehouse. ",
+      "pt": "armazém tradicional. "
     },
     {
       "id": "p0130-t0030",
@@ -184,80 +184,80 @@ window.scmTranslation = {
     {
       "id": "p0130-t0031",
       "da": "Systemet er særligt ",
-      "en": "Systemet er særligt ",
-      "pt": "Systemet er særligt "
+      "en": "The system is particularly ",
+      "pt": "O sistema é especialmente "
     },
     {
       "id": "p0130-t0032",
       "da": "velegnet til e-commerce og virksom- ",
-      "en": "velegnet til e-commerce og virksom- ",
-      "pt": "velegnet til e-commerce og virksom- "
+      "en": "suitable for e-commerce and companies ",
+      "pt": "adequado para comércio eletrônico e empresas "
     },
     {
       "id": "p0130-t0033",
       "da": "heder med mange små varenumre. ",
-      "en": "heder med mange små varenumre. ",
-      "pt": "heder med mange små varenumre. "
+      "en": "with many small stock-keeping units. ",
+      "pt": "com muitos códigos de produtos pequenos. "
     },
     {
       "id": "p0130-t0034",
       "da": "Shuttle-systemer ",
-      "en": "Shuttle-systemer ",
-      "pt": "Shuttle-systemer "
+      "en": "Shuttle systems ",
+      "pt": "Sistemas shuttle "
     },
     {
       "id": "p0130-t0035",
       "da": "er automatiserede lager- ",
-      "en": "er automatiserede lager- ",
-      "pt": "er automatiserede lager- "
+      "en": "are automated storage ",
+      "pt": "são sistemas automatizados "
     },
     {
       "id": "p0130-t0036",
       "da": "systemer, hvor små robotter (shutt- ",
-      "en": "systemer, hvor små robotter (shutt- ",
-      "pt": "systemer, hvor små robotter (shutt- "
+      "en": "systems in which small robots (shuttles) ",
+      "pt": "de armazenagem nos quais pequenos robôs (shuttles) "
     },
     {
       "id": "p0130-t0037",
       "da": "les) kører på skinner i reolgangene og ",
-      "en": "les) kører på skinner i reolgangene og ",
-      "pt": "les) kører på skinner i reolgangene og "
+      "en": "travel on rails in the rack aisles and ",
+      "pt": "circulam sobre trilhos nos corredores das prateleiras e "
     },
     {
       "id": "p0130-t0038",
       "da": "transporterer kasser eller bakker til og ",
-      "en": "transporterer kasser eller bakker til og ",
-      "pt": "transporterer kasser eller bakker til og "
+      "en": "transport boxes or trays to and ",
+      "pt": "transportam caixas ou bandejas para "
     },
     {
       "id": "p0130-t0039",
       "da": "fra lagerlokationerne. En elevator eller ",
-      "en": "fra lagerlokationerne. En elevator eller ",
-      "pt": "fra lagerlokationerne. En elevator eller "
+      "en": "from storage locations. An elevator or ",
+      "pt": "e a partir das localizações de armazenagem. Um elevador ou "
     },
     {
       "id": "p0130-t0040",
       "da": "hejsemekanisme flytter kasserne mel- ",
-      "en": "hejsemekanisme flytter kasserne mel- ",
-      "pt": "hejsemekanisme flytter kasserne mel- "
+      "en": "lifting mechanism moves the boxes between ",
+      "pt": "mecanismo de elevação movimenta as caixas entre "
     },
     {
       "id": "p0130-t0041",
       "da": "lem etagerne. Shuttle-systemer kan ",
-      "en": "lem etagerne. Shuttle-systemer kan ",
-      "pt": "lem etagerne. Shuttle-systemer kan "
+      "en": "levels. Shuttle systems can ",
+      "pt": "os níveis. Os sistemas shuttle conseguem "
     },
     {
       "id": "p0130-t0042",
       "da": "håndtere meget høje plukkefrekvenser og anvendes ofte i kombination med ",
-      "en": "håndtere meget høje plukkefrekvenser og anvendes ofte i kombination med ",
-      "pt": "håndtere meget høje plukkefrekvenser og anvendes ofte i kombination med "
+      "en": "handle very high picking frequencies and are often used in combination with ",
+      "pt": "processar frequências de separação muito altas e geralmente são utilizados em combinação com "
     },
     {
       "id": "p0130-t0043",
       "da": "goods-to-person arbejdsstationer. ",
-      "en": "goods-to-person arbejdsstationer. ",
-      "pt": "goods-to-person arbejdsstationer. "
+      "en": "goods-to-person workstations. ",
+      "pt": "estações de trabalho goods-to-person. "
     },
     {
       "id": "p0130-t0044",
@@ -286,7 +286,7 @@ window.scmTranslation = {
     {
       "id": "p0130-t0048",
       "da": "Foto: Scanpix ",
-      "en": "Foto: Scanpix ",
+      "en": "Photo: Scanpix ",
       "pt": "Foto: Scanpix "
     }
   ]

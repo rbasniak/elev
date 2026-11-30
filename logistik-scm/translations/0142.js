@@ -10,14 +10,14 @@ window.scmTranslation = {
     {
       "id": "p0142-t0002",
       "da": "· Distributionsstyring · Kapitel 5 ",
-      "en": "· Distributionsstyring · Kapitel 5 ",
-      "pt": "· Distributionsstyring · Kapitel 5 "
+      "en": "· Distribution management · Chapter 5 ",
+      "pt": "· Gestão da distribuição · Capítulo 5 "
     },
     {
       "id": "p0142-t0003",
       "da": "Kvadratrodsreglen ",
-      "en": "Kvadratrodsreglen ",
-      "pt": "Kvadratrodsreglen "
+      "en": "The square root rule ",
+      "pt": "Regra da raiz quadrada "
     },
     {
       "id": "p0142-t0004",
@@ -28,8 +28,8 @@ window.scmTranslation = {
     {
       "id": "p0142-t0005",
       "da": "Kvadratrodsreglen ",
-      "en": "Kvadratrodsreglen ",
-      "pt": "Kvadratrodsreglen "
+      "en": "The square root rule ",
+      "pt": "A regra da raiz quadrada "
     },
     {
       "id": "p0142-t0006",
@@ -40,26 +40,26 @@ window.scmTranslation = {
     {
       "id": "p0142-t0007",
       "da": "kan bruges, når man skal beregne det mulige fald i lageromkostninger ved sam- ",
-      "en": "kan bruges, når man skal beregne det mulige fald i lageromkostninger ved sam- ",
-      "pt": "kan bruges, når man skal beregne det mulige fald i lageromkostninger ved sam- "
+      "en": "can be used to calculate the potential reduction in inventory costs when consolidating ",
+      "pt": "pode ser utilizada para calcular a possível redução dos custos de estoque ao consolidar "
     },
     {
       "id": "p0142-t0008",
       "da": "menlægning af lagre. Kvadratrodsreglen siger, at faldet i lageromkostningerne er forholdet mellem ",
-      "en": "menlægning af lagre. Kvadratrodsreglen siger, at faldet i lageromkostningerne er forholdet mellem ",
-      "pt": "menlægning af lagre. Kvadratrodsreglen siger, at faldet i lageromkostningerne er forholdet mellem "
+      "en": "warehouses. The square root rule states that the decline in inventory costs is the ratio between ",
+      "pt": "armazéns. A regra da raiz quadrada estabelece que a queda dos custos de estoque corresponde à razão entre "
     },
     {
       "id": "p0142-t0009",
       "da": "kvadratroden af antal lagre før og efter reduktion af antal lagre. ",
-      "en": "kvadratroden af antal lagre før og efter reduktion af antal lagre. ",
-      "pt": "kvadratroden af antal lagre før og efter reduktion af antal lagre. "
+      "en": "the square roots of the number of warehouses before and after the reduction in the number of warehouses. ",
+      "pt": "as raízes quadradas do número de armazéns antes e depois da redução da quantidade de armazéns. "
     },
     {
       "id": "p0142-t0010",
       "da": "Eksempel ",
-      "en": "Eksempel ",
-      "pt": "Eksempel "
+      "en": "Example ",
+      "pt": "Exemplo "
     },
     {
       "id": "p0142-t0011",
@@ -70,14 +70,14 @@ window.scmTranslation = {
     {
       "id": "p0142-t0012",
       "da": "Antallet af lagre i en virksomhed ønskes reduceret fra 36 til 4 lagre. ",
-      "en": "Antallet af lagre i en virksomhed ønskes reduceret fra 36 til 4 lagre. ",
-      "pt": "Antallet af lagre i en virksomhed ønskes reduceret fra 36 til 4 lagre. "
+      "en": "A company wishes to reduce its number of warehouses from 36 to 4. ",
+      "pt": "Uma empresa deseja reduzir a quantidade de armazéns de 36 para 4. "
     },
     {
       "id": "p0142-t0013",
       "da": "Lageromkostningerne vil falde fra ",
-      "en": "Lageromkostningerne vil falde fra ",
-      "pt": "Lageromkostningerne vil falde fra "
+      "en": "Inventory costs will fall from ",
+      "pt": "Os custos de estoque cairão de "
     },
     {
       "id": "p0142-t0014",
@@ -100,8 +100,8 @@ window.scmTranslation = {
     {
       "id": "p0142-t0017",
       "da": "= 6 til ",
-      "en": "= 6 til ",
-      "pt": "= 6 til "
+      "en": "= 6 to ",
+      "pt": "= 6 para "
     },
     {
       "id": "p0142-t0018",
@@ -112,8 +112,8 @@ window.scmTranslation = {
     {
       "id": "p0142-t0019",
       "da": "4 = 2, dvs. en reduktion på (6-2)/6 ",
-      "en": "4 = 2, dvs. en reduktion på (6-2)/6 ",
-      "pt": "4 = 2, dvs. en reduktion på (6-2)/6 "
+      "en": "4 = 2, i.e. a reduction of (6-2)/6 ",
+      "pt": "4 = 2, ou seja, uma redução de (6-2)/6 "
     },
     {
       "id": "p0142-t0020",
@@ -124,38 +124,38 @@ window.scmTranslation = {
     {
       "id": "p0142-t0021",
       "da": "67 % ",
-      "en": "67 % ",
-      "pt": "67 % "
+      "en": "67% ",
+      "pt": "67% "
     },
     {
       "id": "p0142-t0022",
       "da": "Imidlertid bliver transportomkostningerne høje, idet transporter er længere og ",
-      "en": "Imidlertid bliver transportomkostningerne høje, idet transporter er længere og ",
-      "pt": "Imidlertid bliver transportomkostningerne høje, idet transporter er længere og "
+      "en": "However, transport costs become high because transport distances are longer and ",
+      "pt": "No entanto, os custos de transporte tornam-se elevados, pois as distâncias são maiores e "
     },
     {
       "id": "p0142-t0023",
       "da": "må gennemføres hyppigere, da der ikke er lokale lagre med sikkerhedslagre, ",
-      "en": "må gennemføres hyppigere, da der ikke er lokale lagre med sikkerhedslagre, ",
-      "pt": "må gennemføres hyppigere, da der ikke er lokale lagre med sikkerhedslagre, "
+      "en": "shipments must take place more frequently, as there are no local warehouses with safety stocks ",
+      "pt": "as remessas precisam ocorrer com maior frequência, pois não existem armazéns locais com estoques de segurança "
     },
     {
       "id": "p0142-t0024",
       "da": "der kan opsuge prognoseafvigelser. De lange transportafstande til kunderne ",
-      "en": "der kan opsuge prognoseafvigelser. De lange transportafstande til kunderne ",
-      "pt": "der kan opsuge prognoseafvigelser. De lange transportafstande til kunderne "
+      "en": "to absorb forecast deviations. The long transport distances to customers ",
+      "pt": "para absorver desvios das previsões. As longas distâncias de transporte até os clientes "
     },
     {
       "id": "p0142-t0025",
       "da": "vil naturligvis betyde længere leveringstid og dermed forringe virksomhedens ",
-      "en": "vil naturligvis betyde længere leveringstid og dermed forringe virksomhedens ",
-      "pt": "vil naturligvis betyde længere leveringstid og dermed forringe virksomhedens "
+      "en": "will naturally lead to longer delivery times and thus impair the company's ",
+      "pt": "naturalmente resultarão em prazos de entrega maiores e, assim, prejudicarão o "
     },
     {
       "id": "p0142-t0026",
       "da": "leveringsservice. ",
-      "en": "leveringsservice. ",
-      "pt": "leveringsservice. "
+      "en": "delivery service. ",
+      "pt": "serviço de entrega da empresa. "
     },
     {
       "id": "p0142-t0027",
@@ -190,86 +190,86 @@ window.scmTranslation = {
     {
       "id": "p0142-t0032",
       "da": "Eksempel på anvendelse af et centralt lager og distributionscenter ",
-      "en": "Eksempel på anvendelse af et centralt lager og distributionscenter ",
-      "pt": "Eksempel på anvendelse af et centralt lager og distributionscenter "
+      "en": "Example of using a central warehouse and distribution centre ",
+      "pt": "Exemplo de utilização de um armazém central e de um centro de distribuição "
     },
     {
       "id": "p0142-t0033",
       "da": "Figur 5.5 ",
-      "en": "Figur 5.5 ",
-      "pt": "Figur 5.5 "
+      "en": "Figure 5.5 ",
+      "pt": "Figura 5.5 "
     },
     {
       "id": "p0142-t0034",
       "da": "Kundegruppe 1 ",
-      "en": "Kundegruppe 1 ",
-      "pt": "Kundegruppe 1 "
+      "en": "Customer group 1 ",
+      "pt": "Grupo de clientes 1 "
     },
     {
       "id": "p0142-t0035",
       "da": "Kundegruppe 2 ",
-      "en": "Kundegruppe 2 ",
-      "pt": "Kundegruppe 2 "
+      "en": "Customer group 2 ",
+      "pt": "Grupo de clientes 2 "
     },
     {
       "id": "p0142-t0036",
       "da": "Kundegruppe 3 ",
-      "en": "Kundegruppe 3 ",
-      "pt": "Kundegruppe 3 "
+      "en": "Customer group 3 ",
+      "pt": "Grupo de clientes 3 "
     },
     {
       "id": "p0142-t0037",
       "da": "Transport ",
       "en": "Transport ",
-      "pt": "Transport "
+      "pt": "Transporte "
     },
     {
       "id": "p0142-t0038",
       "da": "Produktion ",
-      "en": "Produktion ",
-      "pt": "Produktion "
+      "en": "Production ",
+      "pt": "Produção "
     },
     {
       "id": "p0142-t0039",
       "da": "Danmark ",
-      "en": "Danmark ",
-      "pt": "Danmark "
+      "en": "Denmark ",
+      "pt": "Dinamarca "
     },
     {
       "id": "p0142-t0040",
       "da": "Distributions- ",
-      "en": "Distributions- ",
-      "pt": "Distributions- "
+      "en": "Distribution- ",
+      "pt": "Centro de "
     },
     {
       "id": "p0142-t0041",
       "da": "center ",
-      "en": "center ",
-      "pt": "center "
+      "en": "centre ",
+      "pt": "distribuição "
     },
     {
       "id": "p0142-t0042",
       "da": "Distributions- ",
-      "en": "Distributions- ",
-      "pt": "Distributions- "
+      "en": "Distribution- ",
+      "pt": "Centro de "
     },
     {
       "id": "p0142-t0043",
       "da": "center ",
-      "en": "center ",
-      "pt": "center "
+      "en": "centre ",
+      "pt": "distribuição "
     },
     {
       "id": "p0142-t0044",
       "da": "Distributions- ",
-      "en": "Distributions- ",
-      "pt": "Distributions- "
+      "en": "Distribution- ",
+      "pt": "Centro de "
     },
     {
       "id": "p0142-t0045",
       "da": "center ",
-      "en": "center ",
-      "pt": "center "
+      "en": "centre ",
+      "pt": "distribuição "
     },
     {
       "id": "p0142-t0046",

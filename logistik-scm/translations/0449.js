@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0449-t0001",
       "da": "Litteraturliste · Supply Chain innovation og implementering · ",
-      "en": "Litteraturliste · Supply Chain innovation og implementering · ",
-      "pt": "Litteraturliste · Supply Chain innovation og implementering · "
+      "en": "References · Supply chain innovation and implementation · ",
+      "pt": "Referências bibliográficas · Inovação e implementação na cadeia de suprimentos · "
     },
     {
       "id": "p0449-t0002",
@@ -142,38 +142,38 @@ window.scmTranslation = {
     {
       "id": "p0449-t0024",
       "da": "EU-Kommissionen (2023); Robson og Hadﬁeld (2023); egne oplysninger. ",
-      "en": "EU-Kommissionen (2023); Robson og Hadﬁeld (2023); egne oplysninger. ",
-      "pt": "EU-Kommissionen (2023); Robson og Hadﬁeld (2023); egne oplysninger. "
+      "en": "European Commission (2023); Robson and Hadfield (2023); own data. ",
+      "pt": "Comissão Europeia (2023); Robson e Hadfield (2023); informações próprias. "
     },
     {
       "id": "p0449-t0025",
       "da": "ASML-eksemplet er det mest markante enkelteksempel på et europæisk ",
-      "en": "ASML-eksemplet er det mest markante enkelteksempel på et europæisk ",
-      "pt": "ASML-eksemplet er det mest markante enkelteksempel på et europæisk "
+      "en": "The ASML example is the most striking individual example of a European ",
+      "pt": "O exemplo da ASML é o caso individual mais marcante de um ponto de estrangulamento "
     },
     {
       "id": "p0449-t0026",
       "da": "teknologisk chokepoint med global rækkevidde. ",
-      "en": "teknologisk chokepoint med global rækkevidde. ",
-      "pt": "teknologisk chokepoint med global rækkevidde. "
+      "en": "technological chokepoint with global reach. ",
+      "pt": "tecnológico europeu de alcance global. "
     },
     {
       "id": "p0449-t0027",
       "da": "Europa-Parlamentets og Rådets forordning (EU) 2024/1781 af 13.juni 2024 om ",
-      "en": "Europa-Parlamentets og Rådets forordning (EU) 2024/1781 af 13.juni 2024 om ",
-      "pt": "Europa-Parlamentets og Rådets forordning (EU) 2024/1781 af 13.juni 2024 om "
+      "en": "Regulation (EU) 2024/1781 of the European Parliament and of the Council of 13 June 2024 on ",
+      "pt": "Regulamento (UE) 2024/1781 do Parlamento Europeu e do Conselho, de 13 de junho de 2024, relativo "
     },
     {
       "id": "p0449-t0028",
       "da": "rammerne for miljøvenligt design af bæredygtige produkter (ESPR).EU- ",
-      "en": "rammerne for miljøvenligt design af bæredygtige produkter (ESPR).EU- ",
-      "pt": "rammerne for miljøvenligt design af bæredygtige produkter (ESPR).EU- "
+      "en": "the framework for ecodesign of sustainable products (ESPR). Official Journal ",
+      "pt": "ao quadro para a concepção ecológica de produtos sustentáveis (ESPR). Jornal Oficial "
     },
     {
       "id": "p0449-t0029",
       "da": "Tidende, L 1781. ",
-      "en": "Tidende, L 1781. ",
-      "pt": "Tidende, L 1781. "
+      "en": "of the European Union, L 1781. ",
+      "pt": "da União Europeia, L 1781. "
     },
     {
       "id": "p0449-t0030",

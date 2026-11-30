@@ -10,8 +10,8 @@ window.scmTranslation = {
     {
       "id": "p0452-t0002",
       "da": "· Supply Chain innovation og implementering · Litteraturliste ",
-      "en": "· Supply Chain innovation og implementering · Litteraturliste ",
-      "pt": "· Supply Chain innovation og implementering · Litteraturliste "
+      "en": "· Supply chain innovation and implementation · References ",
+      "pt": "· Inovação e implementação na cadeia de suprimentos · Referências bibliográficas "
     },
     {
       "id": "p0452-t0003",

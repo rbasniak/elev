@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0453-t0001",
       "da": "Litteraturliste · Supply Chain innovation og implementering · ",
-      "en": "Litteraturliste · Supply Chain innovation og implementering · ",
-      "pt": "Litteraturliste · Supply Chain innovation og implementering · "
+      "en": "References · Supply chain innovation and implementation · ",
+      "pt": "Referências bibliográficas · Inovação e implementação na cadeia de suprimentos · "
     },
     {
       "id": "p0453-t0002",
@@ -58,8 +58,8 @@ window.scmTranslation = {
     {
       "id": "p0453-t0010",
       "da": "Pascual-Nebreda, L., Cabanelas, P. og Blanco-González, A. (2023), “Critical inci- ",
-      "en": "Pascual-Nebreda, L., Cabanelas, P. og Blanco-González, A. (2023), “Critical inci- ",
-      "pt": "Pascual-Nebreda, L., Cabanelas, P. og Blanco-González, A. (2023), “Critical inci- "
+      "en": "Pascual-Nebreda, L., Cabanelas, P. and Blanco-González, A. (2023), “Critical inci- ",
+      "pt": "Pascual-Nebreda, L., Cabanelas, P. e Blanco-González, A. (2023), “Critical inci- "
     },
     {
       "id": "p0453-t0011",
@@ -70,8 +70,8 @@ window.scmTranslation = {
     {
       "id": "p0453-t0012",
       "da": "sis”, Journal of Business & Industrial Marketing, 38(7), s.1574-1586. ",
-      "en": "sis”, Journal of Business & Industrial Marketing, 38(7), s.1574-1586. ",
-      "pt": "sis”, Journal of Business & Industrial Marketing, 38(7), s.1574-1586. "
+      "en": "sis”, Journal of Business & Industrial Marketing, 38(7), pp.1574-1586. ",
+      "pt": "sis”, Journal of Business & Industrial Marketing, 38(7), p.1574-1586. "
     },
     {
       "id": "p0453-t0013",
@@ -154,14 +154,14 @@ window.scmTranslation = {
     {
       "id": "p0453-t0026",
       "da": "Persson (1979): Materialeadministration – för bättre lönsomhet, Bedrifts- ",
-      "en": "Persson (1979): Materialeadministration – för bättre lönsomhet, Bedrifts- ",
-      "pt": "Persson (1979): Materialeadministration – för bättre lönsomhet, Bedrifts- "
+      "en": "Persson (1979): Material management – for greater profitability, Bedrifts- ",
+      "pt": "Persson (1979): Administração de materiais – para maior rentabilidade, Bedrifts- "
     },
     {
       "id": "p0453-t0027",
       "da": "økonomisk Institut, Norge. ",
-      "en": "økonomisk Institut, Norge. ",
-      "pt": "økonomisk Institut, Norge. "
+      "en": "økonomisk Institut, Norway. ",
+      "pt": "økonomisk Institut, Noruega. "
     },
     {
       "id": "p0453-t0028",

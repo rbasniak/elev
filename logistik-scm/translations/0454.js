@@ -10,8 +10,8 @@ window.scmTranslation = {
     {
       "id": "p0454-t0002",
       "da": "· Supply Chain innovation og implementering · Litteraturliste ",
-      "en": "· Supply Chain innovation og implementering · Litteraturliste ",
-      "pt": "· Supply Chain innovation og implementering · Litteraturliste "
+      "en": "· Supply chain innovation and implementation · References ",
+      "pt": "· Inovação e implementação na cadeia de suprimentos · Referências bibliográficas "
     },
     {
       "id": "p0454-t0003",
@@ -124,8 +124,8 @@ window.scmTranslation = {
     {
       "id": "p0454-t0021",
       "da": "Skyum, O.& Dahlgaard, J.: Kvalitet Danmarks fremtid. Centrum, 1990. ",
-      "en": "Skyum, O.& Dahlgaard, J.: Kvalitet Danmarks fremtid. Centrum, 1990. ",
-      "pt": "Skyum, O.& Dahlgaard, J.: Kvalitet Danmarks fremtid. Centrum, 1990. "
+      "en": "Skyum, O. & Dahlgaard, J.: Quality – Denmark's future. Centrum, 1990. ",
+      "pt": "Skyum, O. & Dahlgaard, J.: Qualidade – o futuro da Dinamarca. Centrum, 1990. "
     },
     {
       "id": "p0454-t0022",
@@ -190,38 +190,38 @@ window.scmTranslation = {
     {
       "id": "p0454-t0032",
       "da": "Teknologirådet: “RFID fra produkt til forbrug – muligheder og risici ved ",
-      "en": "Teknologirådet: “RFID fra produkt til forbrug – muligheder og risici ved ",
-      "pt": "Teknologirådet: “RFID fra produkt til forbrug – muligheder og risici ved "
+      "en": "Teknologirådet: “RFID from product to consumption – opportunities and risks of ",
+      "pt": "Teknologirådet: “RFID do produto ao consumo – oportunidades e riscos da "
     },
     {
       "id": "p0454-t0033",
       "da": "RFID-teknologi i værdikæden”, juni 2006. ",
-      "en": "RFID-teknologi i værdikæden”, juni 2006. ",
-      "pt": "RFID-teknologi i værdikæden”, juni 2006. "
+      "en": "RFID technology in the value chain”, June 2006. ",
+      "pt": "tecnologia RFID na cadeia de valor”, junho de 2006. "
     },
     {
       "id": "p0454-t0034",
       "da": "Thrane, S.& Hald, K.S., (2009). Supply chain accounting: En introduktion til ",
-      "en": "Thrane, S.& Hald, K.S., (2009). Supply chain accounting: En introduktion til ",
-      "pt": "Thrane, S.& Hald, K.S., (2009). Supply chain accounting: En introduktion til "
+      "en": "Thrane, S. & Hald, K.S. (2009). Supply chain accounting: An introduction to ",
+      "pt": "Thrane, S. & Hald, K.S. (2009). Contabilidade da cadeia de suprimentos: Uma introdução à "
     },
     {
       "id": "p0454-t0035",
       "da": "supply chain accounting.“Kender du dine supply chain omkostninger, og ",
-      "en": "supply chain accounting.“Kender du dine supply chain omkostninger, og ",
-      "pt": "supply chain accounting.“Kender du dine supply chain omkostninger, og "
+      "en": "supply chain accounting. “Do you know your supply chain costs and ",
+      "pt": "contabilidade da cadeia de suprimentos. “Você conhece os custos da sua cadeia de suprimentos e "
     },
     {
       "id": "p0454-t0036",
       "da": "hvordan styrer du dem?”, DILF Orientering; 46(4), 42-49. ",
-      "en": "hvordan styrer du dem?”, DILF Orientering; 46(4), 42-49. ",
-      "pt": "hvordan styrer du dem?”, DILF Orientering; 46(4), 42-49. "
+      "en": "how do you manage them?”, DILF Orientering; 46(4), 42-49. ",
+      "pt": "como os gerencia?”, DILF Orientering; 46(4), 42-49. "
     },
     {
       "id": "p0454-t0037",
       "da": "Tukamuhabwa, B.R., Stevenson, M., Busby, J. og Zorzini, M. (2015). Supply ",
-      "en": "Tukamuhabwa, B.R., Stevenson, M., Busby, J. og Zorzini, M. (2015). Supply ",
-      "pt": "Tukamuhabwa, B.R., Stevenson, M., Busby, J. og Zorzini, M. (2015). Supply "
+      "en": "Tukamuhabwa, B.R., Stevenson, M., Busby, J. and Zorzini, M. (2015). Supply ",
+      "pt": "Tukamuhabwa, B.R., Stevenson, M., Busby, J. e Zorzini, M. (2015). Supply "
     },
     {
       "id": "p0454-t0038",

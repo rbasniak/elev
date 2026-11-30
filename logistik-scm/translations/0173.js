@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0173-t0001",
       "da": "Kapitel 6 · Produktionsstyring · ",
-      "en": "Kapitel 6 · Produktionsstyring · ",
-      "pt": "Kapitel 6 · Produktionsstyring · "
+      "en": "Chapter 6 · Production management · ",
+      "pt": "Capítulo 6 · Gestão da produção · "
     },
     {
       "id": "p0173-t0002",
@@ -16,8 +16,8 @@ window.scmTranslation = {
     {
       "id": "p0173-t0003",
       "da": "blev efterfulgt af bogen Lean Thinking publiceret i 1996 ",
-      "en": "blev efterfulgt af bogen Lean Thinking publiceret i 1996 ",
-      "pt": "blev efterfulgt af bogen Lean Thinking publiceret i 1996 "
+      "en": "was followed by the book Lean Thinking, published in 1996 ",
+      "pt": "foi seguido pelo livro Lean Thinking, publicado em 1996 "
     },
     {
       "id": "p0173-t0004",
@@ -28,56 +28,56 @@ window.scmTranslation = {
     {
       "id": "p0173-t0005",
       "da": ". Lean er således et ",
-      "en": ". Lean er således et ",
-      "pt": ". Lean er således et "
+      "en": ". Lean is thus a ",
+      "pt": ". Lean é, portanto, um "
     },
     {
       "id": "p0173-t0006",
       "da": "omfattende begreb, der indeholder mange styringsværktøjer, som også ses i ",
-      "en": "omfattende begreb, der indeholder mange styringsværktøjer, som også ses i ",
-      "pt": "omfattende begreb, der indeholder mange styringsværktøjer, som også ses i "
+      "en": "comprehensive concept that includes many management tools also found in ",
+      "pt": "conceito abrangente que inclui muitas ferramentas de gestão também encontradas em "
     },
     {
       "id": "p0173-t0007",
       "da": "bøger om Logistik, Supply Chain Management, Operations Management, Total ",
-      "en": "bøger om Logistik, Supply Chain Management, Operations Management, Total ",
-      "pt": "bøger om Logistik, Supply Chain Management, Operations Management, Total "
+      "en": "books on Logistics, Supply Chain Management, Operations Management, Total ",
+      "pt": "livros sobre Logística, Gestão da Cadeia de Suprimentos, Gestão de Operações, Gestão da "
     },
     {
       "id": "p0173-t0008",
       "da": "Quality Management, Purchasing Management etc. Her vil blive fremhævet de ",
-      "en": "Quality Management, Purchasing Management etc. Her vil blive fremhævet de ",
-      "pt": "Quality Management, Purchasing Management etc. Her vil blive fremhævet de "
+      "en": "Quality Management, Purchasing Management, etc. The aspects ",
+      "pt": "Qualidade Total, Gestão de Compras etc. Aqui serão enfatizados os "
     },
     {
       "id": "p0173-t0009",
       "da": "aspekter ved Lean, der er relevante for logistik og SCM. ",
-      "en": "aspekter ved Lean, der er relevante for logistik og SCM. ",
-      "pt": "aspekter ved Lean, der er relevante for logistik og SCM. "
+      "en": "of Lean relevant to logistics and SCM will be highlighted here. ",
+      "pt": "aspectos do Lean relevantes para a logística e a SCM. "
     },
     {
       "id": "p0173-t0010",
       "da": "I “Lean produktion” er fokus på det aktuelle kundebehov, og målet er således ",
-      "en": "I “Lean produktion” er fokus på det aktuelle kundebehov, og målet er således ",
-      "pt": "I “Lean produktion” er fokus på det aktuelle kundebehov, og målet er således "
+      "en": "In “Lean production”, the focus is on current customer needs, and the aim is therefore ",
+      "pt": "Na produção enxuta, o foco está nas necessidades atuais dos clientes e, portanto, o objetivo é "
     },
     {
       "id": "p0173-t0011",
       "da": "at maksimere kundeværdi og minimere spild gennem hele produktionspro- ",
-      "en": "at maksimere kundeværdi og minimere spild gennem hele produktionspro- ",
-      "pt": "at maksimere kundeværdi og minimere spild gennem hele produktionspro- "
+      "en": "to maximise customer value and minimise waste throughout the production ",
+      "pt": "maximizar o valor para o cliente e minimizar o desperdício em todo o processo "
     },
     {
       "id": "p0173-t0012",
       "da": "cessen. ",
-      "en": "cessen. ",
-      "pt": "cessen. "
+      "en": "process. ",
+      "pt": "de produção. "
     },
     {
       "id": "p0173-t0013",
       "da": "Lean Produktion ",
-      "en": "Lean Produktion ",
-      "pt": "Lean Produktion "
+      "en": "Lean Production ",
+      "pt": "Produção enxuta "
     },
     {
       "id": "p0173-t0014",
@@ -88,8 +88,8 @@ window.scmTranslation = {
     {
       "id": "p0173-t0015",
       "da": "Lean Produktion ",
-      "en": "Lean Produktion ",
-      "pt": "Lean Produktion "
+      "en": "Lean Production ",
+      "pt": "A produção enxuta "
     },
     {
       "id": "p0173-t0016",
@@ -100,110 +100,110 @@ window.scmTranslation = {
     {
       "id": "p0173-t0017",
       "da": "kan defineres som et sæt af både sociale og tekniske praksisser og principper, der er desig- ",
-      "en": "kan defineres som et sæt af både sociale og tekniske praksisser og principper, der er desig- ",
-      "pt": "kan defineres som et sæt af både sociale og tekniske praksisser og principper, der er desig- "
+      "en": "can be defined as a set of both social and technical practices and principles designed ",
+      "pt": "pode ser definida como um conjunto de práticas e princípios sociais e técnicos concebidos "
     },
     {
       "id": "p0173-t0018",
       "da": "net til at eliminere spild gennem hele produktionsprocessen internt i virksomheden og på tværs af virk- ",
-      "en": "net til at eliminere spild gennem hele produktionsprocessen internt i virksomheden og på tværs af virk- ",
-      "pt": "net til at eliminere spild gennem hele produktionsprocessen internt i virksomheden og på tværs af virk- "
+      "en": "to eliminate waste throughout the production process within the company and across ",
+      "pt": "para eliminar desperdícios em todo o processo de produção, tanto dentro da empresa quanto entre "
     },
     {
       "id": "p0173-t0019",
       "da": "somheder. ",
-      "en": "somheder. ",
-      "pt": "somheder. "
+      "en": "companies. ",
+      "pt": "empresas. "
     },
     {
       "id": "p0173-t0020",
       "da": "Selvom der fortsat udvikles og implementeres nye produktionsstrategier og ",
-      "en": "Selvom der fortsat udvikles og implementeres nye produktionsstrategier og ",
-      "pt": "Selvom der fortsat udvikles og implementeres nye produktionsstrategier og "
+      "en": "Although new production strategies and methods continue to be developed and ",
+      "pt": "Embora novas estratégias e métodos de produção continuem sendo desenvolvidos e "
     },
     {
       "id": "p0173-t0021",
       "da": "metoder, er principperne i Fordisme og Lean produktion fortsat grundlæg- ",
-      "en": "metoder, er principperne i Fordisme og Lean produktion fortsat grundlæg- ",
-      "pt": "metoder, er principperne i Fordisme og Lean produktion fortsat grundlæg- "
+      "en": "implemented, the principles of Fordism and Lean production remain fundamental ",
+      "pt": "implementados, os princípios do Fordismo e da produção enxuta continuam fundamentais "
     },
     {
       "id": "p0173-t0022",
       "da": "gende for de fleste virksomheders produktionsstyring. Gennem dette kapitel ",
-      "en": "gende for de fleste virksomheders produktionsstyring. Gennem dette kapitel ",
-      "pt": "gende for de fleste virksomheders produktionsstyring. Gennem dette kapitel "
+      "en": "to production management in most companies. Throughout this chapter, ",
+      "pt": "para a gestão da produção na maioria das empresas. Ao longo deste capítulo, "
     },
     {
       "id": "p0173-t0023",
       "da": "fokuseres der derfor netop på disse to produktionsstrategier. ",
-      "en": "fokuseres der derfor netop på disse to produktionsstrategier. ",
-      "pt": "fokuseres der derfor netop på disse to produktionsstrategier. "
+      "en": "the focus is therefore on these two production strategies. ",
+      "pt": "portanto, o foco está nessas duas estratégias de produção. "
     },
     {
       "id": "p0173-t0024",
       "da": "11 Fordisme ",
-      "en": "11 Fordisme ",
-      "pt": "11 Fordisme "
+      "en": "1.1 Fordism ",
+      "pt": "1.1 Fordismo "
     },
     {
       "id": "p0173-t0025",
       "da": "Strategien i masseproduktion er at producere standardiserede varer gennem ",
-      "en": "Strategien i masseproduktion er at producere standardiserede varer gennem ",
-      "pt": "Strategien i masseproduktion er at producere standardiserede varer gennem "
+      "en": "The strategy in mass production is to manufacture standardised goods in ",
+      "pt": "A estratégia da produção em massa é fabricar mercadorias padronizadas em "
     },
     {
       "id": "p0173-t0026",
       "da": "stor volumen (“Economies of Scale”). Produktionen planlægges efter progno- ",
-      "en": "stor volumen (“Economies of Scale”). Produktionen planlægges efter progno- ",
-      "pt": "stor volumen (“Economies of Scale”). Produktionen planlægges efter progno- "
+      "en": "large volumes (“Economies of Scale”). Production is planned according to forecasts ",
+      "pt": "grandes volumes (\"economias de escala\"). A produção é planejada de acordo com previsões "
     },
     {
       "id": "p0173-t0027",
       "da": "ser, og de færdige produkter lagerføres. Fordelen er, at produktionskapacite- ",
-      "en": "ser, og de færdige produkter lagerføres. Fordelen er, at produktionskapacite- ",
-      "pt": "ser, og de færdige produkter lagerføres. Fordelen er, at produktionskapacite- "
+      "en": "and finished products are kept in stock. The advantage is that production ",
+      "pt": "e os produtos acabados são mantidos em estoque. A vantagem é que a capacidade "
     },
     {
       "id": "p0173-t0028",
       "da": "ten kan udnyttes optimalt, idet produktionen ikke forstyrres af omstillinger. ",
-      "en": "ten kan udnyttes optimalt, idet produktionen ikke forstyrres af omstillinger. ",
-      "pt": "ten kan udnyttes optimalt, idet produktionen ikke forstyrres af omstillinger. "
+      "en": "capacity can be used optimally, as production is not interrupted by changeovers. ",
+      "pt": "de produção pode ser aproveitada da melhor forma, pois a produção não é interrompida por mudanças de configuração. "
     },
     {
       "id": "p0173-t0029",
       "da": "Produktivitet og kvalitet kan således øges kontinuerligt i fremstillingsproces- ",
-      "en": "Produktivitet og kvalitet kan således øges kontinuerligt i fremstillingsproces- ",
-      "pt": "Produktivitet og kvalitet kan således øges kontinuerligt i fremstillingsproces- "
+      "en": "Productivity and quality can thus be continuously increased in manufacturing ",
+      "pt": "Assim, a produtividade e a qualidade podem ser continuamente aumentadas nos processos "
     },
     {
       "id": "p0173-t0030",
       "da": "serne. ",
-      "en": "serne. ",
-      "pt": "serne. "
+      "en": "processes. ",
+      "pt": "de fabricação. "
     },
     {
       "id": "p0173-t0031",
       "da": "Der er mange måder at definere produktivitet på. Grundlæggende for alle defi- ",
-      "en": "Der er mange måder at definere produktivitet på. Grundlæggende for alle defi- ",
-      "pt": "Der er mange måder at definere produktivitet på. Grundlæggende for alle defi- "
+      "en": "There are many ways to define productivity. Fundamental to all definitions ",
+      "pt": "Há muitas maneiras de definir produtividade. O aspecto fundamental de todas as definições "
     },
     {
       "id": "p0173-t0032",
       "da": "nitioner er, at produktivitet måler forholdet mellem ressourceforbrug, eller ",
-      "en": "nitioner er, at produktivitet måler forholdet mellem ressourceforbrug, eller ",
-      "pt": "nitioner er, at produktivitet måler forholdet mellem ressourceforbrug, eller "
+      "en": "is that productivity measures the relationship between resource consumption, or ",
+      "pt": "é que a produtividade mede a relação entre o consumo de recursos, ou seja, "
     },
     {
       "id": "p0173-t0033",
       "da": "hvad der går ind i produktionssystemet og hvad der produceres med disse ",
-      "en": "hvad der går ind i produktionssystemet og hvad der produceres med disse ",
-      "pt": "hvad der går ind i produktionssystemet og hvad der produceres med disse "
+      "en": "what goes into the production system, and what is produced with these ",
+      "pt": "o que entra no sistema de produção, e o que é produzido com esses "
     },
     {
       "id": "p0173-t0034",
       "da": "ressourcer, altså hvad der kommer ud. Figur 6.2 viser denne sammenhæng. ",
-      "en": "ressourcer, altså hvad der kommer ud. Figur 6.2 viser denne sammenhæng. ",
-      "pt": "ressourcer, altså hvad der kommer ud. Figur 6.2 viser denne sammenhæng. "
+      "en": "resources, i.e. what comes out. Figure 6.2 shows this relationship. ",
+      "pt": "recursos, ou seja, o que sai. A figura 6.2 mostra essa relação. "
     },
     {
       "id": "p0173-t0035",

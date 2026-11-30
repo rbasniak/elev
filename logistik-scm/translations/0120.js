@@ -10,14 +10,14 @@ window.scmTranslation = {
     {
       "id": "p0120-t0002",
       "da": "· Lagerstyring · Kapitel 4 ",
-      "en": "· Lagerstyring · Kapitel 4 ",
-      "pt": "· Lagerstyring · Kapitel 4 "
+      "en": "· Inventory management · Chapter 4 ",
+      "pt": "· Gestão de estoques · Capítulo 4 "
     },
     {
       "id": "p0120-t0003",
       "da": "Den optimale ordrestørrelse: ",
-      "en": "Den optimale ordrestørrelse: ",
-      "pt": "Den optimale ordrestørrelse: "
+      "en": "The optimal order quantity: ",
+      "pt": "O tamanho ideal do lote: "
     },
     {
       "id": "p0120-t0004",
@@ -46,8 +46,8 @@ window.scmTranslation = {
     {
       "id": "p0120-t0008",
       "da": "= 462 (afrundet) ",
-      "en": "= 462 (afrundet) ",
-      "pt": "= 462 (afrundet) "
+      "en": "= 462 (rounded) ",
+      "pt": "= 462 (arredondado) "
     },
     {
       "id": "p0120-t0009",
@@ -64,74 +64,74 @@ window.scmTranslation = {
     {
       "id": "p0120-t0011",
       "da": "De totale årlige omkostninger ved EOQ samt ved den ordrestørrelse, der giver ",
-      "en": "De totale årlige omkostninger ved EOQ samt ved den ordrestørrelse, der giver ",
-      "pt": "De totale årlige omkostninger ved EOQ samt ved den ordrestørrelse, der giver "
+      "en": "Total annual costs for the EOQ and for the order quantity that qualifies ",
+      "pt": "Os custos anuais totais para o EOQ e para o tamanho do lote que dá direito "
     },
     {
       "id": "p0120-t0012",
       "da": "rabat, nemlig 800 stk., er vist i figur 4.19. ",
-      "en": "rabat, nemlig 800 stk., er vist i figur 4.19. ",
-      "pt": "rabat, nemlig 800 stk., er vist i figur 4.19. "
+      "en": "for the discount, namely 800 units, are shown in Figure 4.19. ",
+      "pt": "ao desconto, ou seja, 800 unidades, são apresentados na Figura 4.19. "
     },
     {
       "id": "p0120-t0013",
       "da": "Figur 4.19 ",
-      "en": "Figur 4.19 ",
-      "pt": "Figur 4.19 "
+      "en": "Figure 4.19 ",
+      "pt": "Figura 4.19 "
     },
     {
       "id": "p0120-t0014",
       "da": "Sammenligning af totale årlige omkostninger ved økonomisk beregnet ",
-      "en": "Sammenligning af totale årlige omkostninger ved økonomisk beregnet ",
-      "pt": "Sammenligning af totale årlige omkostninger ved økonomisk beregnet "
+      "en": "Comparison of total annual costs for an economically calculated ",
+      "pt": "Comparação dos custos anuais totais para o tamanho de lote calculado "
     },
     {
       "id": "p0120-t0015",
       "da": "ordrestørrelse og ved ordrestørrelsen ved rabat ",
-      "en": "ordrestørrelse og ved ordrestørrelsen ved rabat ",
-      "pt": "ordrestørrelse og ved ordrestørrelsen ved rabat "
+      "en": "order quantity and for the order quantity with discount. ",
+      "pt": "economicamente e para o tamanho de lote com desconto. "
     },
     {
       "id": "p0120-t0016",
       "da": "Ordre- ",
-      "en": "Ordre- ",
-      "pt": "Ordre- "
+      "en": "Order ",
+      "pt": "Tamanho "
     },
     {
       "id": "p0120-t0017",
       "da": "størrelse ",
-      "en": "størrelse ",
-      "pt": "størrelse "
+      "en": "quantity ",
+      "pt": "do lote "
     },
     {
       "id": "p0120-t0018",
       "da": "Ordreomkostninger (O) ",
-      "en": "Ordreomkostninger (O) ",
-      "pt": "Ordreomkostninger (O) "
+      "en": "Ordering costs (O) ",
+      "pt": "Custos de pedido (O) "
     },
     {
       "id": "p0120-t0019",
       "da": "Lageromkostninger (L) ",
-      "en": "Lageromkostninger (L) ",
-      "pt": "Lageromkostninger (L) "
+      "en": "Inventory costs (L) ",
+      "pt": "Custos de estoque (L) "
     },
     {
       "id": "p0120-t0020",
       "da": "Indkøbs- ",
-      "en": "Indkøbs- ",
-      "pt": "Indkøbs- "
+      "en": "Purchase ",
+      "pt": "Volume "
     },
     {
       "id": "p0120-t0021",
       "da": "volumen ",
-      "en": "volumen ",
-      "pt": "volumen "
+      "en": "volume ",
+      "pt": "de compras "
     },
     {
       "id": "p0120-t0022",
       "da": "Antal ",
-      "en": "Antal ",
-      "pt": "Antal "
+      "en": "Quantity ",
+      "pt": "Quantidade "
     },
     {
       "id": "p0120-t0023",
@@ -142,20 +142,20 @@ window.scmTranslation = {
     {
       "id": "p0120-t0024",
       "da": "pris ",
-      "en": "pris ",
-      "pt": "pris "
+      "en": "price ",
+      "pt": "preço "
     },
     {
       "id": "p0120-t0025",
       "da": "Totale årlige ",
-      "en": "Totale årlige ",
-      "pt": "Totale årlige "
+      "en": "Total annual ",
+      "pt": "Custos anuais "
     },
     {
       "id": "p0120-t0026",
       "da": "omkostninger ",
-      "en": "omkostninger ",
-      "pt": "omkostninger "
+      "en": "costs ",
+      "pt": "totais "
     },
     {
       "id": "p0120-t0027",
@@ -166,8 +166,8 @@ window.scmTranslation = {
     {
       "id": "p0120-t0028",
       "da": "S x A ",
-      "en": "S x A ",
-      "pt": "S x A "
+      "en": "S × A ",
+      "pt": "S × A "
     },
     {
       "id": "p0120-t0029",
@@ -250,92 +250,92 @@ window.scmTranslation = {
     {
       "id": "p0120-t0042",
       "da": "*Bemærk: Prisen er 5 % lavere ved ordrestørrelse 800 stk. ",
-      "en": "*Bemærk: Prisen er 5 % lavere ved ordrestørrelse 800 stk. ",
-      "pt": "*Bemærk: Prisen er 5 % lavere ved ordrestørrelse 800 stk. "
+      "en": "*Note: The price is 5% lower for an order quantity of 800 units. ",
+      "pt": "*Observação: o preço é 5% menor para um lote de 800 unidades. "
     },
     {
       "id": "p0120-t0043",
       "da": "Der er således i dette eksempel en besparelse på 2.614 kr. pr. år svarende til ",
-      "en": "Der er således i dette eksempel en besparelse på 2.614 kr. pr. år svarende til ",
-      "pt": "Der er således i dette eksempel en besparelse på 2.614 kr. pr. år svarende til "
+      "en": "In this example, there is thus a saving of DKK 2,614 per year, corresponding to ",
+      "pt": "Nesse exemplo, portanto, há uma economia de 2.614 DKK por ano, correspondente a "
     },
     {
       "id": "p0120-t0044",
       "da": "4 % ved at købe ca. det dobbelte antal stk. pr. gang. Hvis man tager de opstil- ",
-      "en": "4 % ved at købe ca. det dobbelte antal stk. pr. gang. Hvis man tager de opstil- ",
-      "pt": "4 % ved at købe ca. det dobbelte antal stk. pr. gang. Hvis man tager de opstil- "
+      "en": "4% by purchasing approximately twice as many units per order. Considering the stated ",
+      "pt": "4%, ao comprar aproximadamente o dobro de unidades por pedido. Considerando as premissas "
     },
     {
       "id": "p0120-t0045",
       "da": "lede forudsætninger for anvendelse af Wilsons formel i betragtning, vil det ",
-      "en": "lede forudsætninger for anvendelse af Wilsons formel i betragtning, vil det ",
-      "pt": "lede forudsætninger for anvendelse af Wilsons formel i betragtning, vil det "
+      "en": "assumptions for the application of Wilson's formula, however, it would ",
+      "pt": "propostas para a aplicação da fórmula de Wilson, no entanto, "
     },
     {
       "id": "p0120-t0046",
       "da": "dog sandsynligvis være uklogt at udnytte rabatmuligheden i dette tilfælde. ",
-      "en": "dog sandsynligvis være uklogt at udnytte rabatmuligheden i dette tilfælde. ",
-      "pt": "dog sandsynligvis være uklogt at udnytte rabatmuligheden i dette tilfælde. "
+      "en": "probably be unwise to take advantage of the discount in this case. ",
+      "pt": "provavelmente seria imprudente aproveitar o desconto nesse caso. "
     },
     {
       "id": "p0120-t0047",
       "da": "Virksomheden kan være sikker på, at kapitalbindingen i lageret bliver forøget, ",
-      "en": "Virksomheden kan være sikker på, at kapitalbindingen i lageret bliver forøget, ",
-      "pt": "Virksomheden kan være sikker på, at kapitalbindingen i lageret bliver forøget, "
+      "en": "The company can be certain that the capital tied up in inventory will increase, ",
+      "pt": "A empresa pode ter certeza de que o capital imobilizado em estoque aumentará, "
     },
     {
       "id": "p0120-t0048",
       "da": "men samtidig er det usikkert, om salget et år frem vil blive realiseret som for- ",
-      "en": "men samtidig er det usikkert, om salget et år frem vil blive realiseret som for- ",
-      "pt": "men samtidig er det usikkert, om salget et år frem vil blive realiseret som for- "
+      "en": "but at the same time it is uncertain whether the sales over the next year will materialise as ",
+      "pt": "mas, ao mesmo tempo, é incerto se as vendas do próximo ano se concretizarão conforme "
     },
     {
       "id": "p0120-t0049",
       "da": "ventet. For køber er der tale om en risikovurdering. For sælger er det et spørgs- ",
-      "en": "ventet. For køber er der tale om en risikovurdering. For sælger er det et spørgs- ",
-      "pt": "ventet. For køber er der tale om en risikovurdering. For sælger er det et spørgs- "
+      "en": "expected. For the buyer, it is a risk assessment. For the seller, it is a question ",
+      "pt": "esperado. Para o comprador, trata-se de uma avaliação de riscos. Para o vendedor, trata-se de "
     },
     {
       "id": "p0120-t0050",
       "da": "mål om at øge salget, men til en lavere pris. ",
-      "en": "mål om at øge salget, men til en lavere pris. ",
-      "pt": "mål om at øge salget, men til en lavere pris. "
+      "en": "of increasing sales, but at a lower price. ",
+      "pt": "aumentar as vendas, mas a um preço menor. "
     },
     {
       "id": "p0120-t0051",
       "da": "43 Bestillingspunkt ",
-      "en": "43 Bestillingspunkt ",
-      "pt": "43 Bestillingspunkt "
+      "en": "4.3 Reorder point ",
+      "pt": "4.3 Ponto de pedido "
     },
     {
       "id": "p0120-t0052",
       "da": "Som tidligere vist i figur 4.10 foretages en ny bestilling hos en leverandør, når ",
-      "en": "Som tidligere vist i figur 4.10 foretages en ny bestilling hos en leverandør, når ",
-      "pt": "Som tidligere vist i figur 4.10 foretages en ny bestilling hos en leverandør, når "
+      "en": "As previously shown in Figure 4.10, a new order is placed with a supplier when ",
+      "pt": "Como mostrado anteriormente na Figura 4.10, um novo pedido é realizado junto a um fornecedor quando "
     },
     {
       "id": "p0120-t0053",
       "da": "lagerbeholdningen har nået et bestemt niveau, det såkaldte bestillingspunkt ",
-      "en": "lagerbeholdningen har nået et bestemt niveau, det såkaldte bestillingspunkt ",
-      "pt": "lagerbeholdningen har nået et bestemt niveau, det såkaldte bestillingspunkt "
+      "en": "stock has reached a specific level, the so-called reorder point ",
+      "pt": "o estoque atinge um determinado nível, o chamado ponto de pedido "
     },
     {
       "id": "p0120-t0054",
       "da": "(BP). Lagerbeholdningen i bestillingspunktet skal dække salget af varen, indtil ",
-      "en": "(BP). Lagerbeholdningen i bestillingspunktet skal dække salget af varen, indtil ",
-      "pt": "(BP). Lagerbeholdningen i bestillingspunktet skal dække salget af varen, indtil "
+      "en": "(BP). Stock at the reorder point must cover sales of the product until ",
+      "pt": "(BP). O estoque no ponto de pedido deve cobrir as vendas do produto até que "
     },
     {
       "id": "p0120-t0055",
       "da": "den nye ordre bliver leveret, svarende til leverandørens leveringstid (L). ",
-      "en": "den nye ordre bliver leveret, svarende til leverandørens leveringstid (L). ",
-      "pt": "den nye ordre bliver leveret, svarende til leverandørens leveringstid (L). "
+      "en": "the new order is delivered, corresponding to the supplier's delivery time (L). ",
+      "pt": "o novo pedido seja entregue, correspondendo ao prazo de entrega do fornecedor (L). "
     },
     {
       "id": "p0120-t0056",
       "da": "Bestillingspunktet beregnes således ",
-      "en": "Bestillingspunktet beregnes således ",
-      "pt": "Bestillingspunktet beregnes således "
+      "en": "The reorder point is calculated as follows ",
+      "pt": "O ponto de pedido é calculado da seguinte forma "
     },
     {
       "id": "p0120-t0057",
@@ -346,8 +346,8 @@ window.scmTranslation = {
     {
       "id": "p0120-t0058",
       "da": "BP  = ",
-      "en": "BP  = ",
-      "pt": "BP  = "
+      "en": "BP = ",
+      "pt": "BP = "
     },
     {
       "id": "p0120-t0059",
@@ -370,8 +370,8 @@ window.scmTranslation = {
     {
       "id": "p0120-t0062",
       "da": "Bestillingspunktet ",
-      "en": "Bestillingspunktet ",
-      "pt": "Bestillingspunktet "
+      "en": "Reorder point ",
+      "pt": "Ponto de pedido "
     },
     {
       "id": "p0120-t0063",
@@ -388,8 +388,8 @@ window.scmTranslation = {
     {
       "id": "p0120-t0065",
       "da": "Prognosen pr. periode ",
-      "en": "Prognosen pr. periode ",
-      "pt": "Prognosen pr. periode "
+      "en": "Forecast per period ",
+      "pt": "Previsão por período "
     },
     {
       "id": "p0120-t0066",
@@ -406,8 +406,8 @@ window.scmTranslation = {
     {
       "id": "p0120-t0068",
       "da": "Leveringstid (antal perioder) ",
-      "en": "Leveringstid (antal perioder) ",
-      "pt": "Leveringstid (antal perioder) "
+      "en": "Delivery time (number of periods) ",
+      "pt": "Prazo de entrega (número de períodos) "
     },
     {
       "id": "p0120-t0069",
@@ -424,8 +424,8 @@ window.scmTranslation = {
     {
       "id": "p0120-t0071",
       "da": "Sikkerhedslager ",
-      "en": "Sikkerhedslager ",
-      "pt": "Sikkerhedslager "
+      "en": "Safety stock ",
+      "pt": "Estoque de segurança "
     }
   ]
 };

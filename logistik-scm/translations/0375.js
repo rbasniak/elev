@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0375-t0001",
       "da": "Kapitel 11 · Bæredygtighed i forsyningskæden · ",
-      "en": "Kapitel 11 · Bæredygtighed i forsyningskæden · ",
-      "pt": "Kapitel 11 · Bæredygtighed i forsyningskæden · "
+      "en": "Chapter 11 · Sustainability in the supply chain · ",
+      "pt": "Capítulo 11 · Sustentabilidade na cadeia de suprimentos · "
     },
     {
       "id": "p0375-t0002",
@@ -16,14 +16,14 @@ window.scmTranslation = {
     {
       "id": "p0375-t0003",
       "da": "Figur 11.10 ",
-      "en": "Figur 11.10 ",
-      "pt": "Figur 11.10 "
+      "en": "Figure 11.10 ",
+      "pt": "Figura 11.10 "
     },
     {
       "id": "p0375-t0004",
       "da": "De centrale ESG-KPI’er i forsyningskæden ",
-      "en": "De centrale ESG-KPI’er i forsyningskæden ",
-      "pt": "De centrale ESG-KPI’er i forsyningskæden "
+      "en": "Key ESG KPIs in the supply chain ",
+      "pt": "Principais KPIs de ESG na cadeia de suprimentos "
     },
     {
       "id": "p0375-t0005",
@@ -35,7 +35,7 @@ window.scmTranslation = {
       "id": "p0375-t0006",
       "da": "Dimension ",
       "en": "Dimension ",
-      "pt": "Dimension "
+      "pt": "Dimensão "
     },
     {
       "id": "p0375-t0007",
@@ -47,19 +47,19 @@ window.scmTranslation = {
       "id": "p0375-t0008",
       "da": "Definition ",
       "en": "Definition ",
-      "pt": "Definition "
+      "pt": "Definição "
     },
     {
       "id": "p0375-t0009",
       "da": "Beregning ",
-      "en": "Beregning ",
-      "pt": "Beregning "
+      "en": "Calculation ",
+      "pt": "Cálculo "
     },
     {
       "id": "p0375-t0010",
       "da": "ESRS-reference ",
-      "en": "ESRS-reference ",
-      "pt": "ESRS-reference "
+      "en": "ESRS reference ",
+      "pt": "Referência ESRS "
     },
     {
       "id": "p0375-t0011",
@@ -71,7 +71,7 @@ window.scmTranslation = {
       "id": "p0375-t0012",
       "da": "CO ",
       "en": "CO ",
-      "pt": "CO "
+      "pt": "Intensidade de CO "
     },
     {
       "id": "p0375-t0013",
@@ -82,50 +82,50 @@ window.scmTranslation = {
     {
       "id": "p0375-t0014",
       "da": "-intensitet ",
-      "en": "-intensitet ",
-      "pt": "-intensitet "
+      "en": "intensity ",
+      "pt": "(carbono) "
     },
     {
       "id": "p0375-t0015",
       "da": "Drivhusgasudled- ",
-      "en": "Drivhusgasudled- ",
-      "pt": "Drivhusgasudled- "
+      "en": "Greenhouse gas ",
+      "pt": "Emissões de gases de "
     },
     {
       "id": "p0375-t0016",
       "da": "ning pr. funktionel ",
-      "en": "ning pr. funktionel ",
-      "pt": "ning pr. funktionel "
+      "en": "emissions per functional ",
+      "pt": "efeito estufa por unidade "
     },
     {
       "id": "p0375-t0017",
       "da": "enhed ",
-      "en": "enhed ",
-      "pt": "enhed "
+      "en": "unit ",
+      "pt": "funcional "
     },
     {
       "id": "p0375-t0018",
       "da": "Ton CO₂e / mio. kr. ",
-      "en": "Ton CO₂e / mio. kr. ",
-      "pt": "Ton CO₂e / mio. kr. "
+      "en": "Tonnes CO₂e / DKK million ",
+      "pt": "Toneladas de CO₂e / milhão de DKK "
     },
     {
       "id": "p0375-t0019",
       "da": "omsætning ",
-      "en": "omsætning ",
-      "pt": "omsætning "
+      "en": "in revenue ",
+      "pt": "de faturamento "
     },
     {
       "id": "p0375-t0020",
       "da": "ESRS E1 (Klima- ",
-      "en": "ESRS E1 (Klima- ",
-      "pt": "ESRS E1 (Klima- "
+      "en": "ESRS E1 (Climate ",
+      "pt": "ESRS E1 (Mudanças "
     },
     {
       "id": "p0375-t0021",
       "da": "forandringer) ",
-      "en": "forandringer) ",
-      "pt": "forandringer) "
+      "en": "change) ",
+      "pt": "climáticas) "
     },
     {
       "id": "p0375-t0022",
@@ -136,38 +136,38 @@ window.scmTranslation = {
     {
       "id": "p0375-t0023",
       "da": "Vedvarende ",
-      "en": "Vedvarende ",
-      "pt": "Vedvarende "
+      "en": "Renewable ",
+      "pt": "Participação de "
     },
     {
       "id": "p0375-t0024",
       "da": "energiandel ",
-      "en": "energiandel ",
-      "pt": "energiandel "
+      "en": "energy share ",
+      "pt": "energia renovável "
     },
     {
       "id": "p0375-t0025",
       "da": "Andel af energi- ",
-      "en": "Andel af energi- ",
-      "pt": "Andel af energi- "
+      "en": "Proportion of energy ",
+      "pt": "Proporção do consumo "
     },
     {
       "id": "p0375-t0026",
       "da": "forbrug fra ved- ",
-      "en": "forbrug fra ved- ",
-      "pt": "forbrug fra ved- "
+      "en": "consumption from renewable ",
+      "pt": "de energia de fontes "
     },
     {
       "id": "p0375-t0027",
       "da": "varende kilder ",
-      "en": "varende kilder ",
-      "pt": "varende kilder "
+      "en": "sources ",
+      "pt": "renováveis "
     },
     {
       "id": "p0375-t0028",
       "da": "VE kWh / total kWh ",
-      "en": "VE kWh / total kWh ",
-      "pt": "VE kWh / total kWh "
+      "en": "Renewable kWh / total kWh ",
+      "pt": "kWh renováveis / kWh totais "
     },
     {
       "id": "p0375-t0029",
@@ -190,50 +190,50 @@ window.scmTranslation = {
     {
       "id": "p0375-t0032",
       "da": "Vandaftryk ",
-      "en": "Vandaftryk ",
-      "pt": "Vandaftryk "
+      "en": "Water footprint ",
+      "pt": "Pegada hídrica "
     },
     {
       "id": "p0375-t0033",
       "da": "Samlet vandud- ",
-      "en": "Samlet vandud- ",
-      "pt": "Samlet vandud- "
+      "en": "Total water ",
+      "pt": "Captação total de "
     },
     {
       "id": "p0375-t0034",
       "da": "træk i forsynings- ",
-      "en": "træk i forsynings- ",
-      "pt": "træk i forsynings- "
+      "en": "withdrawal in the supply ",
+      "pt": "água na cadeia "
     },
     {
       "id": "p0375-t0035",
       "da": "kæden ",
-      "en": "kæden ",
-      "pt": "kæden "
+      "en": "chain ",
+      "pt": "de suprimentos "
     },
     {
       "id": "p0375-t0036",
       "da": "m³ vand / produ- ",
-      "en": "m³ vand / produ- ",
-      "pt": "m³ vand / produ- "
+      "en": "m³ water / unit ",
+      "pt": "m³ de água / unidade "
     },
     {
       "id": "p0375-t0037",
       "da": "ceret enhed ",
-      "en": "ceret enhed ",
-      "pt": "ceret enhed "
+      "en": "produced ",
+      "pt": "produzida "
     },
     {
       "id": "p0375-t0038",
       "da": "ESRS E3 (Vand og ",
-      "en": "ESRS E3 (Vand og ",
-      "pt": "ESRS E3 (Vand og "
+      "en": "ESRS E3 (Water and ",
+      "pt": "ESRS E3 (Água e "
     },
     {
       "id": "p0375-t0039",
       "da": "marine ressourcer) ",
-      "en": "marine ressourcer) ",
-      "pt": "marine ressourcer) "
+      "en": "marine resources) ",
+      "pt": "recursos marinhos) "
     },
     {
       "id": "p0375-t0040",
@@ -244,56 +244,56 @@ window.scmTranslation = {
     {
       "id": "p0375-t0041",
       "da": "Affaldsrate ",
-      "en": "Affaldsrate ",
-      "pt": "Affaldsrate "
+      "en": "Waste rate ",
+      "pt": "Taxa de resíduos "
     },
     {
       "id": "p0375-t0042",
       "da": "Andel af materia- ",
-      "en": "Andel af materia- ",
-      "pt": "Andel af materia- "
+      "en": "Proportion of materials ",
+      "pt": "Proporção dos "
     },
     {
       "id": "p0375-t0043",
       "da": "ler der ender som ",
-      "en": "ler der ender som ",
-      "pt": "ler der ender som "
+      "en": "ending up as ",
+      "pt": "materiais que se tornam "
     },
     {
       "id": "p0375-t0044",
       "da": "affald ",
-      "en": "affald ",
-      "pt": "affald "
+      "en": "waste ",
+      "pt": "resíduos "
     },
     {
       "id": "p0375-t0045",
       "da": "Ton affald / ton ",
-      "en": "Ton affald / ton ",
-      "pt": "Ton affald / ton "
+      "en": "Tonnes waste / tonnes ",
+      "pt": "Toneladas de resíduos / toneladas "
     },
     {
       "id": "p0375-t0046",
       "da": "input × 100 ",
       "en": "input × 100 ",
-      "pt": "input × 100 "
+      "pt": "de insumos × 100 "
     },
     {
       "id": "p0375-t0047",
       "da": "ESRS E5 (Ressour- ",
-      "en": "ESRS E5 (Ressour- ",
-      "pt": "ESRS E5 (Ressour- "
+      "en": "ESRS E5 (Resource ",
+      "pt": "ESRS E5 (Uso de "
     },
     {
       "id": "p0375-t0048",
       "da": "ceforbrug og cirku- ",
-      "en": "ceforbrug og cirku- ",
-      "pt": "ceforbrug og cirku- "
+      "en": "use and circular ",
+      "pt": "recursos e economia "
     },
     {
       "id": "p0375-t0049",
       "da": "lær økonomi) ",
-      "en": "lær økonomi) ",
-      "pt": "lær økonomi) "
+      "en": "economy) ",
+      "pt": "circular) "
     },
     {
       "id": "p0375-t0050",
@@ -304,38 +304,38 @@ window.scmTranslation = {
     {
       "id": "p0375-t0051",
       "da": "Cirkulærrate ",
-      "en": "Cirkulærrate ",
-      "pt": "Cirkulærrate "
+      "en": "Circularity rate ",
+      "pt": "Taxa de circularidade "
     },
     {
       "id": "p0375-t0052",
       "da": "Andel af input fra ",
-      "en": "Andel af input fra ",
-      "pt": "Andel af input fra "
+      "en": "Proportion of inputs from ",
+      "pt": "Proporção de insumos de "
     },
     {
       "id": "p0375-t0053",
       "da": "genanvendte/gen- ",
-      "en": "genanvendte/gen- ",
-      "pt": "genanvendte/gen- "
+      "en": "recycled/reused ",
+      "pt": "materiais reciclados/ "
     },
     {
       "id": "p0375-t0054",
       "da": "brugte materialer ",
-      "en": "brugte materialer ",
-      "pt": "brugte materialer "
+      "en": "materials ",
+      "pt": "reutilizados "
     },
     {
       "id": "p0375-t0055",
       "da": "Genanvendt input ",
-      "en": "Genanvendt input ",
-      "pt": "Genanvendt input "
+      "en": "Recycled inputs ",
+      "pt": "Insumos reciclados "
     },
     {
       "id": "p0375-t0056",
       "da": "/ total input × 100 ",
-      "en": "/ total input × 100 ",
-      "pt": "/ total input × 100 "
+      "en": "/ total inputs × 100 ",
+      "pt": "/ insumos totais × 100 "
     },
     {
       "id": "p0375-t0057",
@@ -352,56 +352,56 @@ window.scmTranslation = {
     {
       "id": "p0375-t0059",
       "da": "Leverandør- ",
-      "en": "Leverandør- ",
-      "pt": "Leverandør- "
+      "en": "Supplier ",
+      "pt": "Conformidade "
     },
     {
       "id": "p0375-t0060",
       "da": "komplians ",
-      "en": "komplians ",
-      "pt": "komplians "
+      "en": "compliance ",
+      "pt": "de fornecedores "
     },
     {
       "id": "p0375-t0061",
       "da": "Andel af leveran- ",
-      "en": "Andel af leveran- ",
-      "pt": "Andel af leveran- "
+      "en": "Proportion of suppliers ",
+      "pt": "Proporção de fornecedores "
     },
     {
       "id": "p0375-t0062",
       "da": "dører der består ",
-      "en": "dører der består ",
-      "pt": "dører der består "
+      "en": "passing the ",
+      "pt": "aprovados na "
     },
     {
       "id": "p0375-t0063",
       "da": "CoC-audit ",
-      "en": "CoC-audit ",
-      "pt": "CoC-audit "
+      "en": "CoC audit ",
+      "pt": "auditoria do Código de Conduta "
     },
     {
       "id": "p0375-t0064",
       "da": "Beståede audits / ",
-      "en": "Beståede audits / ",
-      "pt": "Beståede audits / "
+      "en": "Passed audits / ",
+      "pt": "Auditorias aprovadas / "
     },
     {
       "id": "p0375-t0065",
       "da": "totale audits × 100 ",
-      "en": "totale audits × 100 ",
-      "pt": "totale audits × 100 "
+      "en": "total audits × 100 ",
+      "pt": "auditorias totais × 100 "
     },
     {
       "id": "p0375-t0066",
       "da": "ESRS S2 (Værdi- ",
-      "en": "ESRS S2 (Værdi- ",
-      "pt": "ESRS S2 (Værdi- "
+      "en": "ESRS S2 (Value ",
+      "pt": "ESRS S2 (Trabalhadores "
     },
     {
       "id": "p0375-t0067",
       "da": "kædearbejdere) ",
-      "en": "kædearbejdere) ",
-      "pt": "kædearbejdere) "
+      "en": "chain workers) ",
+      "pt": "da cadeia de valor) "
     },
     {
       "id": "p0375-t0068",
@@ -412,8 +412,8 @@ window.scmTranslation = {
     {
       "id": "p0375-t0069",
       "da": "Arbejdsulykker ",
-      "en": "Arbejdsulykker ",
-      "pt": "Arbejdsulykker "
+      "en": "Occupational accidents ",
+      "pt": "Acidentes de trabalho "
     },
     {
       "id": "p0375-t0070",
@@ -424,32 +424,32 @@ window.scmTranslation = {
     {
       "id": "p0375-t0071",
       "da": "Hyppighed af ulyk- ",
-      "en": "Hyppighed af ulyk- ",
-      "pt": "Hyppighed af ulyk- "
+      "en": "Frequency of accidents ",
+      "pt": "Frequência de acidentes "
     },
     {
       "id": "p0375-t0072",
       "da": "ker med fravær ",
-      "en": "ker med fravær ",
-      "pt": "ker med fravær "
+      "en": "with lost time ",
+      "pt": "com afastamento "
     },
     {
       "id": "p0375-t0073",
       "da": "Ulykker × ",
-      "en": "Ulykker × ",
-      "pt": "Ulykker × "
+      "en": "Accidents × ",
+      "pt": "Acidentes × "
     },
     {
       "id": "p0375-t0074",
       "da": "1.000.000 / ",
-      "en": "1.000.000 / ",
+      "en": "1,000,000 / ",
       "pt": "1.000.000 / "
     },
     {
       "id": "p0375-t0075",
       "da": "arbejdstimer ",
-      "en": "arbejdstimer ",
-      "pt": "arbejdstimer "
+      "en": "hours worked ",
+      "pt": "horas trabalhadas "
     },
     {
       "id": "p0375-t0076",
@@ -466,50 +466,50 @@ window.scmTranslation = {
     {
       "id": "p0375-t0078",
       "da": "Politikdækning ",
-      "en": "Politikdækning ",
-      "pt": "Politikdækning "
+      "en": "Policy coverage ",
+      "pt": "Cobertura de políticas "
     },
     {
       "id": "p0375-t0079",
       "da": "Andel af ESG-poli- ",
-      "en": "Andel af ESG-poli- ",
-      "pt": "Andel af ESG-poli- "
+      "en": "Proportion of ESG ",
+      "pt": "Proporção de políticas "
     },
     {
       "id": "p0375-t0080",
       "da": "tikker vedtaget og ",
-      "en": "tikker vedtaget og ",
-      "pt": "tikker vedtaget og "
+      "en": "policies adopted and ",
+      "pt": "ESG adotadas e "
     },
     {
       "id": "p0375-t0081",
       "da": "implementeret ",
-      "en": "implementeret ",
-      "pt": "implementeret "
+      "en": "implemented ",
+      "pt": "implementadas "
     },
     {
       "id": "p0375-t0082",
       "da": "Implementerede / ",
-      "en": "Implementerede / ",
-      "pt": "Implementerede / "
+      "en": "Implemented / ",
+      "pt": "Implementadas / "
     },
     {
       "id": "p0375-t0083",
       "da": "påkrævede × 100 ",
-      "en": "påkrævede × 100 ",
-      "pt": "påkrævede × 100 "
+      "en": "required × 100 ",
+      "pt": "exigidas × 100 "
     },
     {
       "id": "p0375-t0084",
       "da": "ESRS G1 (Forret- ",
-      "en": "ESRS G1 (Forret- ",
-      "pt": "ESRS G1 (Forret- "
+      "en": "ESRS G1 (Business ",
+      "pt": "ESRS G1 (Conduta "
     },
     {
       "id": "p0375-t0085",
       "da": "ningsførelse) ",
-      "en": "ningsførelse) ",
-      "pt": "ningsførelse) "
+      "en": "conduct) ",
+      "pt": "empresarial) "
     },
     {
       "id": "p0375-t0086",
@@ -520,38 +520,38 @@ window.scmTranslation = {
     {
       "id": "p0375-t0087",
       "da": "Certificeringsgrad ",
-      "en": "Certificeringsgrad ",
-      "pt": "Certificeringsgrad "
+      "en": "Certification rate ",
+      "pt": "Taxa de certificação "
     },
     {
       "id": "p0375-t0088",
       "da": "Andel af leveran- ",
-      "en": "Andel af leveran- ",
-      "pt": "Andel af leveran- "
+      "en": "Proportion of suppliers ",
+      "pt": "Proporção de fornecedores "
     },
     {
       "id": "p0375-t0089",
       "da": "dører med relevant ",
-      "en": "dører med relevant ",
-      "pt": "dører med relevant "
+      "en": "with relevant ",
+      "pt": "com certificação "
     },
     {
       "id": "p0375-t0090",
       "da": "certificering ",
-      "en": "certificering ",
-      "pt": "certificering "
+      "en": "certification ",
+      "pt": "relevante "
     },
     {
       "id": "p0375-t0091",
       "da": "Certificerede / ",
-      "en": "Certificerede / ",
-      "pt": "Certificerede / "
+      "en": "Certified / ",
+      "pt": "Certificados / "
     },
     {
       "id": "p0375-t0092",
       "da": "totale × 100 ",
-      "en": "totale × 100 ",
-      "pt": "totale × 100 "
+      "en": "total × 100 ",
+      "pt": "total × 100 "
     },
     {
       "id": "p0375-t0093",

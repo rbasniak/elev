@@ -10,26 +10,26 @@ window.scmTranslation = {
     {
       "id": "p0124-t0002",
       "da": "· Lagerstyring · Kapitel 4 ",
-      "en": "· Lagerstyring · Kapitel 4 ",
-      "pt": "· Lagerstyring · Kapitel 4 "
+      "en": "· Inventory management · Chapter 4 ",
+      "pt": "· Gestão de estoques · Capítulo 4 "
     },
     {
       "id": "p0124-t0003",
       "da": "således at de varer, der udgør den største såkaldte værdivolumen, får den ",
-      "en": "således at de varer, der udgør den største såkaldte værdivolumen, får den ",
-      "pt": "således at de varer, der udgør den største såkaldte værdivolumen, får den "
+      "en": "so that the goods representing the greatest so-called consumption value receive the ",
+      "pt": "de modo que os produtos que representam o maior valor de consumo recebam a "
     },
     {
       "id": "p0124-t0004",
       "da": "største opmærksomhed. ",
-      "en": "største opmærksomhed. ",
-      "pt": "største opmærksomhed. "
+      "en": "greatest attention. ",
+      "pt": "maior atenção. "
     },
     {
       "id": "p0124-t0005",
       "da": "Beregning af værdivolumen ",
-      "en": "Beregning af værdivolumen ",
-      "pt": "Beregning af værdivolumen "
+      "en": "Calculation of consumption value ",
+      "pt": "Cálculo do valor de consumo "
     },
     {
       "id": "p0124-t0006",
@@ -40,8 +40,8 @@ window.scmTranslation = {
     {
       "id": "p0124-t0007",
       "da": "Værdivolumen ",
-      "en": "Værdivolumen ",
-      "pt": "Værdivolumen "
+      "en": "Consumption value ",
+      "pt": "Valor de consumo "
     },
     {
       "id": "p0124-t0008",
@@ -52,80 +52,80 @@ window.scmTranslation = {
     {
       "id": "p0124-t0009",
       "da": "Årets ",
-      "en": "Årets ",
-      "pt": "Årets "
+      "en": "Annual ",
+      "pt": "Consumo "
     },
     {
       "id": "p0124-t0010",
       "da": "forbrug ",
-      "en": "forbrug ",
-      "pt": "forbrug "
+      "en": "consumption ",
+      "pt": "anual "
     },
     {
       "id": "p0124-t0011",
       "da": "af ",
-      "en": "af ",
-      "pt": "af "
+      "en": "of ",
+      "pt": "de "
     },
     {
       "id": "p0124-t0012",
       "da": "varer ",
-      "en": "varer ",
-      "pt": "varer "
+      "en": "goods ",
+      "pt": "produtos "
     },
     {
       "id": "p0124-t0013",
       "da": "x ",
-      "en": "x ",
-      "pt": "x "
+      "en": "× ",
+      "pt": "× "
     },
     {
       "id": "p0124-t0014",
       "da": "pris ",
-      "en": "pris ",
-      "pt": "pris "
+      "en": "price ",
+      "pt": "preço "
     },
     {
       "id": "p0124-t0015",
       "da": "Årets forbrug ",
-      "en": "Årets forbrug ",
-      "pt": "Årets forbrug "
+      "en": "Annual consumption ",
+      "pt": "O consumo anual "
     },
     {
       "id": "p0124-t0016",
       "da": "kan være salg fra et færdigvarelager eller forbrug til produktion fra et råvarelager ",
-      "en": "kan være salg fra et færdigvarelager eller forbrug til produktion fra et råvarelager ",
-      "pt": "kan være salg fra et færdigvarelager eller forbrug til produktion fra et råvarelager "
+      "en": "may be sales from a finished goods inventory or consumption in production from a raw material inventory ",
+      "pt": "pode ser vendas de um estoque de produtos acabados ou consumo na produção de um estoque de matérias-primas "
     },
     {
       "id": "p0124-t0017",
       "da": "Prisen ",
-      "en": "Prisen ",
-      "pt": "Prisen "
+      "en": "The price ",
+      "pt": "O preço "
     },
     {
       "id": "p0124-t0018",
       "da": "kan være indkøbsprisen til et råvarelager eller kostprisen på et færdigvarelager ",
-      "en": "kan være indkøbsprisen til et råvarelager eller kostprisen på et færdigvarelager ",
-      "pt": "kan være indkøbsprisen til et råvarelager eller kostprisen på et færdigvarelager "
+      "en": "can be the purchase price for raw material inventory or the cost price for finished goods inventory ",
+      "pt": "pode ser o preço de compra do estoque de matérias-primas ou o preço de custo do estoque de produtos acabados "
     },
     {
       "id": "p0124-t0019",
       "da": "Opdelingen i varer efter deres vigtighed i forhold til kapitalbindingen i vare- ",
-      "en": "Opdelingen i varer efter deres vigtighed i forhold til kapitalbindingen i vare- ",
-      "pt": "Opdelingen i varer efter deres vigtighed i forhold til kapitalbindingen i vare- "
+      "en": "The classification of goods according to their importance in terms of capital tied up in ",
+      "pt": "A classificação dos produtos de acordo com sua importância em relação ao capital imobilizado em "
     },
     {
       "id": "p0124-t0020",
       "da": "lagret kan foretages ved hjælp af ABC-analysen. Opdelingen i ABC-grupper ",
-      "en": "lagret kan foretages ved hjælp af ABC-analysen. Opdelingen i ABC-grupper ",
-      "pt": "lagret kan foretages ved hjælp af ABC-analysen. Opdelingen i ABC-grupper "
+      "en": "inventory can be carried out using ABC analysis. Classification into ABC groups ",
+      "pt": "estoque pode ser realizada com a análise ABC. A divisão em grupos ABC "
     },
     {
       "id": "p0124-t0021",
       "da": "kan f.eks. gøres således, at: ",
-      "en": "kan f.eks. gøres således, at: ",
-      "pt": "kan f.eks. gøres således, at: "
+      "en": "can for example be done so that: ",
+      "pt": "pode ser feita, por exemplo, da seguinte forma: "
     },
     {
       "id": "p0124-t0022",
@@ -136,8 +136,8 @@ window.scmTranslation = {
     {
       "id": "p0124-t0023",
       "da": "A-varer udgør 20 % af varerne, men 80 % af det årlige værdivolumen. ",
-      "en": "A-varer udgør 20 % af varerne, men 80 % af det årlige værdivolumen. ",
-      "pt": "A-varer udgør 20 % af varerne, men 80 % af det årlige værdivolumen. "
+      "en": "A items account for 20% of items, but 80% of annual consumption value. ",
+      "pt": "Itens A representam 20% dos produtos, mas 80% do valor de consumo anual. "
     },
     {
       "id": "p0124-t0024",
@@ -148,8 +148,8 @@ window.scmTranslation = {
     {
       "id": "p0124-t0025",
       "da": "B-varer udgør 40 % af varerne, men kun 17 % af det årlige værdivolumen. ",
-      "en": "B-varer udgør 40 % af varerne, men kun 17 % af det årlige værdivolumen. ",
-      "pt": "B-varer udgør 40 % af varerne, men kun 17 % af det årlige værdivolumen. "
+      "en": "B items account for 40% of items, but only 17% of annual consumption value. ",
+      "pt": "Itens B representam 40% dos produtos, mas apenas 17% do valor de consumo anual. "
     },
     {
       "id": "p0124-t0026",
@@ -160,44 +160,44 @@ window.scmTranslation = {
     {
       "id": "p0124-t0027",
       "da": "C-varer udgør 40 % af varerne, men kun 3 % af det årlige værdivolumen. ",
-      "en": "C-varer udgør 40 % af varerne, men kun 3 % af det årlige værdivolumen. ",
-      "pt": "C-varer udgør 40 % af varerne, men kun 3 % af det årlige værdivolumen. "
+      "en": "C items account for 40% of items, but only 3% of annual consumption value. ",
+      "pt": "Itens C representam 40% dos produtos, mas apenas 3% do valor de consumo anual. "
     },
     {
       "id": "p0124-t0028",
       "da": "Formålet med ABC-analysen er således, at disponenten retter størst opmærk- ",
-      "en": "Formålet med ABC-analysen er således, at disponenten retter størst opmærk- ",
-      "pt": "Formålet med ABC-analysen er således, at disponenten retter størst opmærk- "
+      "en": "The purpose of ABC analysis is thus for the planner to devote the greatest ",
+      "pt": "O objetivo da análise ABC é, portanto, que o responsável pela reposição dedique a maior "
     },
     {
       "id": "p0124-t0029",
       "da": "somhed mod A-varerne og næststørst opmærksomhed mod B-varerne etc. ",
-      "en": "somhed mod A-varerne og næststørst opmærksomhed mod B-varerne etc. ",
-      "pt": "somhed mod A-varerne og næststørst opmærksomhed mod B-varerne etc. "
+      "en": "attention to A items, the next greatest to B items, etc. ",
+      "pt": "atenção aos itens A, a segunda maior atenção aos itens B etc. "
     },
     {
       "id": "p0124-t0030",
       "da": "Figur 4.23 viser et eksempel på en ABC-analyse for 10 varenumre på et fær- ",
-      "en": "Figur 4.23 viser et eksempel på en ABC-analyse for 10 varenumre på et fær- ",
-      "pt": "Figur 4.23 viser et eksempel på en ABC-analyse for 10 varenumre på et fær- "
+      "en": "Figure 4.23 shows an example of ABC analysis for 10 stock-keeping units in a finished goods ",
+      "pt": "A Figura 4.23 apresenta um exemplo de análise ABC de 10 códigos de produtos em um estoque de "
     },
     {
       "id": "p0124-t0031",
       "da": "digvarelager i en grossistvirksomhed. ",
-      "en": "digvarelager i en grossistvirksomhed. ",
-      "pt": "digvarelager i en grossistvirksomhed. "
+      "en": "inventory at a wholesale company. ",
+      "pt": "produtos acabados de uma empresa atacadista. "
     },
     {
       "id": "p0124-t0032",
       "da": "Figur 4.23 ",
-      "en": "Figur 4.23 ",
-      "pt": "Figur 4.23 "
+      "en": "Figure 4.23 ",
+      "pt": "Figura 4.23 "
     },
     {
       "id": "p0124-t0033",
       "da": "ABC-analyse på 10 varenumre på et grossistlager ",
-      "en": "ABC-analyse på 10 varenumre på et grossistlager ",
-      "pt": "ABC-analyse på 10 varenumre på et grossistlager "
+      "en": "ABC analysis of 10 stock-keeping units in a wholesale warehouse ",
+      "pt": "Análise ABC de 10 códigos de produtos no estoque de um atacadista "
     },
     {
       "id": "p0124-t0034",
@@ -208,80 +208,80 @@ window.scmTranslation = {
     {
       "id": "p0124-t0035",
       "da": "Vare- ",
-      "en": "Vare- ",
-      "pt": "Vare- "
+      "en": "Item ",
+      "pt": "Código "
     },
     {
       "id": "p0124-t0036",
       "da": "nummer ",
-      "en": "nummer ",
-      "pt": "nummer "
+      "en": "number ",
+      "pt": "do produto "
     },
     {
       "id": "p0124-t0037",
       "da": "Volumen- ",
-      "en": "Volumen- ",
-      "pt": "Volumen- "
+      "en": "Consumption ",
+      "pt": "Valor de "
     },
     {
       "id": "p0124-t0038",
       "da": "værdi ",
-      "en": "værdi ",
-      "pt": "værdi "
+      "en": "value ",
+      "pt": "consumo "
     },
     {
       "id": "p0124-t0039",
       "da": "Procent af ",
-      "en": "Procent af ",
-      "pt": "Procent af "
+      "en": "Percentage of ",
+      "pt": "Percentual do "
     },
     {
       "id": "p0124-t0040",
       "da": "totalværdi ",
-      "en": "totalværdi ",
-      "pt": "totalværdi "
+      "en": "total value ",
+      "pt": "valor total "
     },
     {
       "id": "p0124-t0041",
       "da": "Akkumuleret procent ",
-      "en": "Akkumuleret procent ",
-      "pt": "Akkumuleret procent "
+      "en": "Cumulative percentage ",
+      "pt": "Percentual acumulado "
     },
     {
       "id": "p0124-t0042",
       "da": "af total værdi* ",
-      "en": "af total værdi* ",
-      "pt": "af total værdi* "
+      "en": "of total value* ",
+      "pt": "do valor total* "
     },
     {
       "id": "p0124-t0043",
       "da": "Akkumuleret ",
-      "en": "Akkumuleret ",
-      "pt": "Akkumuleret "
+      "en": "Cumulative ",
+      "pt": "Percentual "
     },
     {
       "id": "p0124-t0044",
       "da": "procent af det ",
-      "en": "procent af det ",
-      "pt": "procent af det "
+      "en": "percentage of ",
+      "pt": "total acumulado "
     },
     {
       "id": "p0124-t0045",
       "da": "totale antal stk. ",
-      "en": "totale antal stk. ",
-      "pt": "totale antal stk. "
+      "en": "total units ",
+      "pt": "do número de unidades "
     },
     {
       "id": "p0124-t0046",
       "da": "ABC- ",
-      "en": "ABC- ",
-      "pt": "ABC- "
+      "en": "ABC ",
+      "pt": "Classificação "
     },
     {
       "id": "p0124-t0047",
       "da": "opdeling ",
-      "en": "opdeling ",
-      "pt": "opdeling "
+      "en": "classification ",
+      "pt": "ABC "
     },
     {
       "id": "p0124-t0048",
@@ -664,8 +664,8 @@ window.scmTranslation = {
     {
       "id": "p0124-t0111",
       "da": "Summen skal give 100 procent, men der er kun regnet med to decimaler. ",
-      "en": "Summen skal give 100 procent, men der er kun regnet med to decimaler. ",
-      "pt": "Summen skal give 100 procent, men der er kun regnet med to decimaler. "
+      "en": "The sum should be 100 percent, but only two decimal places have been used. ",
+      "pt": "A soma deve ser 100%, mas foram utilizadas apenas duas casas decimais. "
     }
   ]
 };

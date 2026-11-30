@@ -10,26 +10,26 @@ window.scmTranslation = {
     {
       "id": "p0450-t0002",
       "da": "· Supply Chain innovation og implementering · Litteraturliste ",
-      "en": "· Supply Chain innovation og implementering · Litteraturliste ",
-      "pt": "· Supply Chain innovation og implementering · Litteraturliste "
+      "en": "· Supply chain innovation and implementation · References ",
+      "pt": "· Inovação e implementação na cadeia de suprimentos · Referências bibliográficas "
     },
     {
       "id": "p0450-t0003",
       "da": "Gadde, L.-E. og Wynstra, F. (2017), “Purchasing and Supply Management: ",
-      "en": "Gadde, L.-E. og Wynstra, F. (2017), “Purchasing and Supply Management: ",
-      "pt": "Gadde, L.-E. og Wynstra, F. (2017), “Purchasing and Supply Management: "
+      "en": "Gadde, L.-E. and Wynstra, F. (2017), “Purchasing and Supply Management: ",
+      "pt": "Gadde, L.-E. e Wynstra, F. (2017), “Purchasing and Supply Management: "
     },
     {
       "id": "p0450-t0004",
       "da": "On Strategic Roles and Supplier Interfaces”, i Håkansson, H. og Snehota, ",
-      "en": "On Strategic Roles and Supplier Interfaces”, i Håkansson, H. og Snehota, ",
-      "pt": "On Strategic Roles and Supplier Interfaces”, i Håkansson, H. og Snehota, "
+      "en": "On Strategic Roles and Supplier Interfaces”, in Håkansson, H. and Snehota, ",
+      "pt": "On Strategic Roles and Supplier Interfaces”, em Håkansson, H. e Snehota, "
     },
     {
       "id": "p0450-t0005",
       "da": "I.(red.) No Business is an Island, Emerald Publishing: Leeds. ",
-      "en": "I.(red.) No Business is an Island, Emerald Publishing: Leeds. ",
-      "pt": "I.(red.) No Business is an Island, Emerald Publishing: Leeds. "
+      "en": "I.(ed.) No Business is an Island, Emerald Publishing: Leeds. ",
+      "pt": "I.(org.) No Business is an Island, Emerald Publishing: Leeds. "
     },
     {
       "id": "p0450-t0006",

@@ -10,74 +10,74 @@ window.scmTranslation = {
     {
       "id": "p0084-t0002",
       "da": "· Supply chain performance · Kapitel 3 ",
-      "en": "· Supply chain performance · Kapitel 3 ",
-      "pt": "· Supply chain performance · Kapitel 3 "
+      "en": "· Supply chain performance · Chapter 3 ",
+      "pt": "· Desempenho da cadeia de suprimentos · Capítulo 3 "
     },
     {
       "id": "p0084-t0003",
       "da": "Den fokale virksomhed i forsyningskæden formulerer en SCM-strategi baseret ",
-      "en": "Den fokale virksomhed i forsyningskæden formulerer en SCM-strategi baseret ",
-      "pt": "Den fokale virksomhed i forsyningskæden formulerer en SCM-strategi baseret "
+      "en": "The focal company in the supply chain formulates an SCM strategy based ",
+      "pt": "A empresa focal na cadeia de suprimentos formula uma estratégia de SCM com base "
     },
     {
       "id": "p0084-t0004",
       "da": "på de overordnede strategiske mål. Gennem forskellige analyser identificerer ",
-      "en": "på de overordnede strategiske mål. Gennem forskellige analyser identificerer ",
-      "pt": "på de overordnede strategiske mål. Gennem forskellige analyser identificerer "
+      "en": "on its overall strategic goals. Through various analyses, ",
+      "pt": "nos objetivos estratégicos gerais. Por meio de diversas análises, "
     },
     {
       "id": "p0084-t0005",
       "da": "virksomheden relevante indsatsområder og kriterier for den kommende peri- ",
-      "en": "virksomheden relevante indsatsområder og kriterier for den kommende peri- ",
-      "pt": "virksomheden relevante indsatsområder og kriterier for den kommende peri- "
+      "en": "the company identifies relevant focus areas and criteria for the coming period. ",
+      "pt": "a empresa identifica áreas prioritárias e critérios relevantes para o próximo período. "
     },
     {
       "id": "p0084-t0006",
       "da": "ode. Det kan eksempelvis være kriterier til måling af leveringsservice: leve- ",
-      "en": "ode. Det kan eksempelvis være kriterier til måling af leveringsservice: leve- ",
-      "pt": "ode. Det kan eksempelvis være kriterier til måling af leveringsservice: leve- "
+      "en": "These may, for example, be criteria for measuring delivery service: delivery ",
+      "pt": "Podem ser, por exemplo, critérios para medir o serviço de entrega: prazo de "
     },
     {
       "id": "p0084-t0007",
       "da": "ringstid, leveringsoverholdelse og lagerservicegrad. ",
-      "en": "ringstid, leveringsoverholdelse og lagerservicegrad. ",
-      "pt": "ringstid, leveringsoverholdelse og lagerservicegrad. "
+      "en": "time, delivery reliability and inventory service level. ",
+      "pt": "entrega, confiabilidade da entrega e nível de serviço de estoque. "
     },
     {
       "id": "p0084-t0008",
       "da": "For hvert indsatsområde formulerer virksomheden mål, ofte benævnt Key Per- ",
-      "en": "For hvert indsatsområde formulerer virksomheden mål, ofte benævnt Key Per- ",
-      "pt": "For hvert indsatsområde formulerer virksomheden mål, ofte benævnt Key Per- "
+      "en": "For each focus area, the company sets targets, often called Key ",
+      "pt": "Para cada área prioritária, a empresa estabelece metas, geralmente denominadas indicadores-chave "
     },
     {
       "id": "p0084-t0009",
       "da": "formance Indicators (KPI’er). Når KPI’erne er fastlagt, gennemfører virksom- ",
-      "en": "formance Indicators (KPI’er). Når KPI’erne er fastlagt, gennemfører virksom- ",
-      "pt": "formance Indicators (KPI’er). Når KPI’erne er fastlagt, gennemfører virksom- "
+      "en": "Performance Indicators (KPIs). Once the KPIs have been established, the company ",
+      "pt": "de desempenho (KPIs). Uma vez definidos os KPIs, a empresa "
     },
     {
       "id": "p0084-t0010",
       "da": "heden de tilhørende aktiviteter, og systemet måler, i hvilket omfang målene ",
-      "en": "heden de tilhørende aktiviteter, og systemet måler, i hvilket omfang målene ",
-      "pt": "heden de tilhørende aktiviteter, og systemet måler, i hvilket omfang målene "
+      "en": "carries out the related activities, and the system measures the extent to which the targets ",
+      "pt": "executa as atividades correspondentes, e o sistema mede em que medida as metas "
     },
     {
       "id": "p0084-t0011",
       "da": "realiseres som planlagt. Figur 3.13 viser et eksempel. ",
-      "en": "realiseres som planlagt. Figur 3.13 viser et eksempel. ",
-      "pt": "realiseres som planlagt. Figur 3.13 viser et eksempel. "
+      "en": "are achieved as planned. Figure 3.13 shows an example. ",
+      "pt": "são atingidas conforme planejado. A Figura 3.13 apresenta um exemplo. "
     },
     {
       "id": "p0084-t0012",
       "da": "Figur 3.13 ",
-      "en": "Figur 3.13 ",
-      "pt": "Figur 3.13 "
+      "en": "Figure 3.13 ",
+      "pt": "Figura 3.13 "
     },
     {
       "id": "p0084-t0013",
       "da": "Eksempel på måling af virksomhedens leveringsservice ",
-      "en": "Eksempel på måling af virksomhedens leveringsservice ",
-      "pt": "Eksempel på måling af virksomhedens leveringsservice "
+      "en": "Example of measuring a company's delivery service ",
+      "pt": "Exemplo de medição do serviço de entrega da empresa "
     },
     {
       "id": "p0084-t0014",
@@ -88,32 +88,32 @@ window.scmTranslation = {
     {
       "id": "p0084-t0015",
       "da": "Servicekriterie ",
-      "en": "Servicekriterie ",
-      "pt": "Servicekriterie "
+      "en": "Service criterion ",
+      "pt": "Critério de serviço "
     },
     {
       "id": "p0084-t0016",
       "da": "Planlagt KPI ",
-      "en": "Planlagt KPI ",
-      "pt": "Planlagt KPI "
+      "en": "Target KPI ",
+      "pt": "KPI previsto "
     },
     {
       "id": "p0084-t0017",
       "da": "Realiseret KPI ",
-      "en": "Realiseret KPI ",
-      "pt": "Realiseret KPI "
+      "en": "Actual KPI ",
+      "pt": "KPI realizado "
     },
     {
       "id": "p0084-t0018",
       "da": "Afvigelse % ",
-      "en": "Afvigelse % ",
-      "pt": "Afvigelse % "
+      "en": "Deviation % ",
+      "pt": "Desvio % "
     },
     {
       "id": "p0084-t0019",
       "da": "Leveringstid ",
-      "en": "Leveringstid ",
-      "pt": "Leveringstid "
+      "en": "Delivery time ",
+      "pt": "Prazo de entrega "
     },
     {
       "id": "p0084-t0020",
@@ -190,8 +190,8 @@ window.scmTranslation = {
     {
       "id": "p0084-t0032",
       "da": "Leveringsoverholdelse ",
-      "en": "Leveringsoverholdelse ",
-      "pt": "Leveringsoverholdelse "
+      "en": "Delivery reliability ",
+      "pt": "Confiabilidade da entrega "
     },
     {
       "id": "p0084-t0033",
@@ -268,8 +268,8 @@ window.scmTranslation = {
     {
       "id": "p0084-t0045",
       "da": "Lagerservicegrad ",
-      "en": "Lagerservicegrad ",
-      "pt": "Lagerservicegrad "
+      "en": "Inventory service level ",
+      "pt": "Nível de serviço de estoque "
     },
     {
       "id": "p0084-t0046",
@@ -346,122 +346,122 @@ window.scmTranslation = {
     {
       "id": "p0084-t0058",
       "da": "Målstyringsprocessen og sammenhængen til strategien ",
-      "en": "Målstyringsprocessen og sammenhængen til strategien ",
-      "pt": "Målstyringsprocessen og sammenhængen til strategien "
+      "en": "The management-by-objectives process and its link to strategy ",
+      "pt": "O processo de gestão por objetivos e sua relação com a estratégia "
     },
     {
       "id": "p0084-t0059",
       "da": "Figur 3.12 ",
-      "en": "Figur 3.12 ",
-      "pt": "Figur 3.12 "
+      "en": "Figure 3.12 ",
+      "pt": "Figura 3.12 "
     },
     {
       "id": "p0084-t0060",
       "da": "Formulere ",
-      "en": "Formulere ",
-      "pt": "Formulere "
+      "en": "Formulate ",
+      "pt": "Formular "
     },
     {
       "id": "p0084-t0061",
       "da": "SCM-strategi ",
-      "en": "SCM-strategi ",
-      "pt": "SCM-strategi "
+      "en": "SCM strategy ",
+      "pt": "estratégia de SCM "
     },
     {
       "id": "p0084-t0062",
       "da": "Opstille kriterier ",
-      "en": "Opstille kriterier ",
-      "pt": "Opstille kriterier "
+      "en": "Establish criteria ",
+      "pt": "Definir critérios "
     },
     {
       "id": "p0084-t0063",
       "da": "Formulere ",
-      "en": "Formulere ",
-      "pt": "Formulere "
+      "en": "Formulate ",
+      "pt": "Formular "
     },
     {
       "id": "p0084-t0064",
       "da": "mål ",
-      "en": "mål ",
-      "pt": "mål "
+      "en": "targets ",
+      "pt": "metas "
     },
     {
       "id": "p0084-t0065",
       "da": "Skal strategien ",
-      "en": "Skal strategien ",
-      "pt": "Skal strategien "
+      "en": "Should the strategy ",
+      "pt": "A estratégia deve "
     },
     {
       "id": "p0084-t0066",
       "da": "ændres? ",
-      "en": "ændres? ",
-      "pt": "ændres? "
+      "en": "be changed? ",
+      "pt": "ser alterada? "
     },
     {
       "id": "p0084-t0067",
       "da": "Korrigerende ",
-      "en": "Korrigerende ",
-      "pt": "Korrigerende "
+      "en": "Corrective ",
+      "pt": "Ações "
     },
     {
       "id": "p0084-t0068",
       "da": "handlinger ",
-      "en": "handlinger ",
-      "pt": "handlinger "
+      "en": "actions ",
+      "pt": "corretivas "
     },
     {
       "id": "p0084-t0069",
       "da": "Gennemføre ",
-      "en": "Gennemføre ",
-      "pt": "Gennemføre "
+      "en": "Carry out ",
+      "pt": "Executar "
     },
     {
       "id": "p0084-t0070",
       "da": "aktiviteter ",
-      "en": "aktiviteter ",
-      "pt": "aktiviteter "
+      "en": "activities ",
+      "pt": "atividades "
     },
     {
       "id": "p0084-t0071",
       "da": "Evaluering ",
-      "en": "Evaluering ",
-      "pt": "Evaluering "
+      "en": "Evaluation ",
+      "pt": "Avaliação "
     },
     {
       "id": "p0084-t0072",
       "da": "Målinger ",
-      "en": "Målinger ",
-      "pt": "Målinger "
+      "en": "Measurements ",
+      "pt": "Medições "
     },
     {
       "id": "p0084-t0073",
       "da": "Virksomhedens ",
-      "en": "Virksomhedens ",
-      "pt": "Virksomhedens "
+      "en": "The company's ",
+      "pt": "Metas "
     },
     {
       "id": "p0084-t0074",
       "da": "strategiske mål ",
-      "en": "strategiske mål ",
-      "pt": "strategiske mål "
+      "en": "strategic goals ",
+      "pt": "estratégicas da empresa "
     },
     {
       "id": "p0084-t0075",
       "da": "Ressourcer ",
-      "en": "Ressourcer ",
-      "pt": "Ressourcer "
+      "en": "Resources ",
+      "pt": "Recursos "
     },
     {
       "id": "p0084-t0076",
       "da": "“gør vi de rigtige ting?” ",
-      "en": "“gør vi de rigtige ting?” ",
-      "pt": "“gør vi de rigtige ting?” "
+      "en": "\"are we doing the right things?\" ",
+      "pt": "\"estamos fazendo as coisas certas?\" "
     },
     {
       "id": "p0084-t0077",
       "da": "“gør vi tingene rigtigt?” ",
-      "en": "“gør vi tingene rigtigt?” ",
-      "pt": "“gør vi tingene rigtigt?” "
+      "en": "\"are we doing things right?\" ",
+      "pt": "\"estamos fazendo as coisas corretamente?\" "
     },
     {
       "id": "p0084-t0078",

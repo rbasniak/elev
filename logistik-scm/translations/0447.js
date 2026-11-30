@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0447-t0001",
       "da": "Litteraturliste ",
-      "en": "Litteraturliste ",
-      "pt": "Litteraturliste "
+      "en": "References ",
+      "pt": "Referências bibliográficas "
     },
     {
       "id": "p0447-t0002",
@@ -76,8 +76,8 @@ window.scmTranslation = {
     {
       "id": "p0447-t0013",
       "da": "Akbari, M. (2024), “Outsourcing in Supply Chain Management”, Sarkis, J.(red.) ",
-      "en": "Akbari, M. (2024), “Outsourcing in Supply Chain Management”, Sarkis, J.(red.) ",
-      "pt": "Akbari, M. (2024), “Outsourcing in Supply Chain Management”, Sarkis, J.(red.) "
+      "en": "Akbari, M. (2024), “Outsourcing in Supply Chain Management”, Sarkis, J.(ed.) ",
+      "pt": "Akbari, M. (2024), “Outsourcing in Supply Chain Management”, Sarkis, J.(org.) "
     },
     {
       "id": "p0447-t0014",
@@ -88,8 +88,8 @@ window.scmTranslation = {
     {
       "id": "p0447-t0015",
       "da": "lan, Cham, s.845-871 ",
-      "en": "lan, Cham, s.845-871 ",
-      "pt": "lan, Cham, s.845-871 "
+      "en": "lan, Cham, pp.845-871 ",
+      "pt": "lan, Cham, p.845-871 "
     },
     {
       "id": "p0447-t0016",
@@ -118,8 +118,8 @@ window.scmTranslation = {
     {
       "id": "p0447-t0020",
       "da": "Maxillofacial Surgery, 78(8), 1275-1278.Og ",
-      "en": "Maxillofacial Surgery, 78(8), 1275-1278.Og ",
-      "pt": "Maxillofacial Surgery, 78(8), 1275-1278.Og "
+      "en": "Maxillofacial Surgery, 78(8), 1275-1278. And ",
+      "pt": "Maxillofacial Surgery, 78(8), 1275-1278. E "
     },
     {
       "id": "p0447-t0021",
@@ -154,14 +154,14 @@ window.scmTranslation = {
     {
       "id": "p0447-t0026",
       "da": "Axelsson, B., Gadde, L.-E. og Wynstra, F. (2022), “The industrial network ap- ",
-      "en": "Axelsson, B., Gadde, L.-E. og Wynstra, F. (2022), “The industrial network ap- ",
-      "pt": "Axelsson, B., Gadde, L.-E. og Wynstra, F. (2022), “The industrial network ap- "
+      "en": "Axelsson, B., Gadde, L.-E. and Wynstra, F. (2022), “The industrial network ap- ",
+      "pt": "Axelsson, B., Gadde, L.-E. e Wynstra, F. (2022), “The industrial network ap- "
     },
     {
       "id": "p0447-t0027",
       "da": "proach and purchasing and supply management research”, i Handbook of ",
-      "en": "proach and purchasing and supply management research”, i Handbook of ",
-      "pt": "proach and purchasing and supply management research”, i Handbook of "
+      "en": "proach and purchasing and supply management research”, in Handbook of ",
+      "pt": "proach and purchasing and supply management research”, em Handbook of "
     },
     {
       "id": "p0447-t0028",
@@ -172,8 +172,8 @@ window.scmTranslation = {
     {
       "id": "p0447-t0029",
       "da": "Elgar, s.360-377. ",
-      "en": "Elgar, s.360-377. ",
-      "pt": "Elgar, s.360-377. "
+      "en": "Elgar, pp.360-377. ",
+      "pt": "Elgar, p.360-377. "
     },
     {
       "id": "p0447-t0030",

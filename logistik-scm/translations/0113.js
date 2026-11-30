@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0113-t0001",
       "da": "Kapitel 4 · Lagerstyring · ",
-      "en": "Kapitel 4 · Lagerstyring · ",
-      "pt": "Kapitel 4 · Lagerstyring · "
+      "en": "Chapter 4 · Inventory management · ",
+      "pt": "Capítulo 4 · Gestão de estoques · "
     },
     {
       "id": "p0113-t0002",
@@ -16,20 +16,20 @@ window.scmTranslation = {
     {
       "id": "p0113-t0003",
       "da": "Figur 4.13 ",
-      "en": "Figur 4.13 ",
-      "pt": "Figur 4.13 "
+      "en": "Figure 4.13 ",
+      "pt": "Figura 4.13 "
     },
     {
       "id": "p0113-t0004",
       "da": "Eksempel på beregning af ",
-      "en": "Eksempel på beregning af ",
-      "pt": "Eksempel på beregning af "
+      "en": "Example of calculating ",
+      "pt": "Exemplo de cálculo do "
     },
     {
       "id": "p0113-t0005",
       "da": "MAD-værdien ",
-      "en": "MAD-værdien ",
-      "pt": "MAD-værdien "
+      "en": "the MAD value ",
+      "pt": "valor MAD "
     },
     {
       "id": "p0113-t0006",
@@ -40,20 +40,20 @@ window.scmTranslation = {
     {
       "id": "p0113-t0007",
       "da": "Måned ",
-      "en": "Måned ",
-      "pt": "Måned "
+      "en": "Month ",
+      "pt": "Mês "
     },
     {
       "id": "p0113-t0008",
       "da": "Salg S ",
-      "en": "Salg S ",
-      "pt": "Salg S "
+      "en": "Sales S ",
+      "pt": "Vendas S "
     },
     {
       "id": "p0113-t0009",
       "da": "Prognose ",
-      "en": "Prognose ",
-      "pt": "Prognose "
+      "en": "Forecast ",
+      "pt": "Previsão "
     },
     {
       "id": "p0113-t0010",
@@ -64,8 +64,8 @@ window.scmTranslation = {
     {
       "id": "p0113-t0011",
       "da": "Prognoseusikkerhed ",
-      "en": "Prognoseusikkerhed ",
-      "pt": "Prognoseusikkerhed "
+      "en": "Forecast uncertainty ",
+      "pt": "Incerteza da previsão "
     },
     {
       "id": "p0113-t0012",
@@ -76,14 +76,14 @@ window.scmTranslation = {
     {
       "id": "p0113-t0013",
       "da": "Numerisk værdi ",
-      "en": "Numerisk værdi ",
-      "pt": "Numerisk værdi "
+      "en": "Absolute value ",
+      "pt": "Valor absoluto "
     },
     {
       "id": "p0113-t0014",
       "da": "Januar ",
-      "en": "Januar ",
-      "pt": "Januar "
+      "en": "January ",
+      "pt": "Janeiro "
     },
     {
       "id": "p0113-t0015",
@@ -112,8 +112,8 @@ window.scmTranslation = {
     {
       "id": "p0113-t0019",
       "da": "Februar ",
-      "en": "Februar ",
-      "pt": "Februar "
+      "en": "February ",
+      "pt": "Fevereiro "
     },
     {
       "id": "p0113-t0020",
@@ -142,8 +142,8 @@ window.scmTranslation = {
     {
       "id": "p0113-t0024",
       "da": "Marts ",
-      "en": "Marts ",
-      "pt": "Marts "
+      "en": "March ",
+      "pt": "Março "
     },
     {
       "id": "p0113-t0025",
@@ -173,7 +173,7 @@ window.scmTranslation = {
       "id": "p0113-t0029",
       "da": "April ",
       "en": "April ",
-      "pt": "April "
+      "pt": "Abril "
     },
     {
       "id": "p0113-t0030",
@@ -208,8 +208,8 @@ window.scmTranslation = {
     {
       "id": "p0113-t0035",
       "da": "Maj ",
-      "en": "Maj ",
-      "pt": "Maj "
+      "en": "May ",
+      "pt": "Maio "
     },
     {
       "id": "p0113-t0036",
@@ -238,8 +238,8 @@ window.scmTranslation = {
     {
       "id": "p0113-t0040",
       "da": "Juni ",
-      "en": "Juni ",
-      "pt": "Juni "
+      "en": "June ",
+      "pt": "Junho "
     },
     {
       "id": "p0113-t0041",
@@ -268,8 +268,8 @@ window.scmTranslation = {
     {
       "id": "p0113-t0045",
       "da": "Juli ",
-      "en": "Juli ",
-      "pt": "Juli "
+      "en": "July ",
+      "pt": "Julho "
     },
     {
       "id": "p0113-t0046",
@@ -352,92 +352,92 @@ window.scmTranslation = {
     {
       "id": "p0113-t0059",
       "da": "Den tilnærmede standardafvigelse (fremover blot standardafvigelsen) er såle- ",
-      "en": "Den tilnærmede standardafvigelse (fremover blot standardafvigelsen) er såle- ",
-      "pt": "Den tilnærmede standardafvigelse (fremover blot standardafvigelsen) er såle- "
+      "en": "The approximate standard deviation (hereafter simply standard deviation) is therefore ",
+      "pt": "O desvio padrão aproximado (doravante apenas desvio padrão) é, portanto, "
     },
     {
       "id": "p0113-t0060",
       "da": "des: ",
-      "en": "des: ",
-      "pt": "des: "
+      "en": "as follows: ",
+      "pt": "o seguinte: "
     },
     {
       "id": "p0113-t0061",
       "da": "1,25 × MAD = 1,25 × 6,60 = 8,25. ",
-      "en": "1,25 × MAD = 1,25 × 6,60 = 8,25. ",
+      "en": "1.25 × MAD = 1.25 × 6.60 = 8.25. ",
       "pt": "1,25 × MAD = 1,25 × 6,60 = 8,25. "
     },
     {
       "id": "p0113-t0062",
       "da": "Hvis de beregnede standardafvigelser har en tilfældig karakter, kan der anven- ",
-      "en": "Hvis de beregnede standardafvigelser har en tilfældig karakter, kan der anven- ",
-      "pt": "Hvis de beregnede standardafvigelser har en tilfældig karakter, kan der anven- "
+      "en": "If the calculated standard deviations are random in nature, so-called ",
+      "pt": "Se os desvios padrão calculados tiverem natureza aleatória, podem ser "
     },
     {
       "id": "p0113-t0063",
       "da": "des de såkaldte normalfordelingstabeller, der gennem en såkaldt Z-værdi ",
-      "en": "des de såkaldte normalfordelingstabeller, der gennem en såkaldt Z-værdi ",
-      "pt": "des de såkaldte normalfordelingstabeller, der gennem en såkaldt Z-værdi "
+      "en": "normal distribution tables can be used, which, through a so-called Z-value, ",
+      "pt": "utilizadas as chamadas tabelas de distribuição normal, que, por meio de um valor Z, "
     },
     {
       "id": "p0113-t0064",
       "da": "angiver sandsynligheden for, at salget vil afvige fra et gennemsnit af progno- ",
-      "en": "angiver sandsynligheden for, at salget vil afvige fra et gennemsnit af progno- ",
-      "pt": "angiver sandsynligheden for, at salget vil afvige fra et gennemsnit af progno- "
+      "en": "indicate the probability that sales will deviate from the average ",
+      "pt": "indicam a probabilidade de as vendas se desviarem da média "
     },
     {
       "id": "p0113-t0065",
       "da": "sen. Dette er illustreret i figur 4.14. ",
-      "en": "sen. Dette er illustreret i figur 4.14. ",
-      "pt": "sen. Dette er illustreret i figur 4.14. "
+      "en": "forecast. This is illustrated in Figure 4.14. ",
+      "pt": "da previsão. Isso é ilustrado na Figura 4.14. "
     },
     {
       "id": "p0113-t0066",
       "da": "Normalfordelt afvigelse fra et gennemsnit ",
-      "en": "Normalfordelt afvigelse fra et gennemsnit ",
-      "pt": "Normalfordelt afvigelse fra et gennemsnit "
+      "en": "Normally distributed deviation from a mean ",
+      "pt": "Desvio com distribuição normal em relação à média "
     },
     {
       "id": "p0113-t0067",
       "da": "Figur 4.14 ",
-      "en": "Figur 4.14 ",
-      "pt": "Figur 4.14 "
+      "en": "Figure 4.14 ",
+      "pt": "Figura 4.14 "
     },
     {
       "id": "p0113-t0068",
       "da": "Sandsynlighed for et salg ",
-      "en": "Sandsynlighed for et salg ",
-      "pt": "Sandsynlighed for et salg "
+      "en": "Probability of a sale ",
+      "pt": "Probabilidade de vendas "
     },
     {
       "id": "p0113-t0069",
       "da": "Se normalfordelingstabel ",
-      "en": "Se normalfordelingstabel ",
-      "pt": "Se normalfordelingstabel "
+      "en": "See normal distribution table ",
+      "pt": "Veja a tabela de distribuição normal "
     },
     {
       "id": "p0113-t0070",
       "da": "i ﬁgur 4.15 ",
-      "en": "i ﬁgur 4.15 ",
-      "pt": "i ﬁgur 4.15 "
+      "en": "in Figure 4.15 ",
+      "pt": "na Figura 4.15 "
     },
     {
       "id": "p0113-t0071",
       "da": "Sikkerhedslager ",
-      "en": "Sikkerhedslager ",
-      "pt": "Sikkerhedslager "
+      "en": "Safety stock ",
+      "pt": "Estoque de segurança "
     },
     {
       "id": "p0113-t0072",
       "da": "Salg ",
-      "en": "Salg ",
-      "pt": "Salg "
+      "en": "Sales ",
+      "pt": "Vendas "
     },
     {
       "id": "p0113-t0073",
       "da": "Gennemsnitligt salg ",
-      "en": "Gennemsnitligt salg ",
-      "pt": "Gennemsnitligt salg "
+      "en": "Average sales ",
+      "pt": "Vendas médias "
     },
     {
       "id": "p0113-t0074",
@@ -448,8 +448,8 @@ window.scmTranslation = {
     {
       "id": "p0113-t0075",
       "da": "Z-værdi (modsvarer standardafvigelsen) ",
-      "en": "Z-værdi (modsvarer standardafvigelsen) ",
-      "pt": "Z-værdi (modsvarer standardafvigelsen) "
+      "en": "Z-value (corresponds to the standard deviation) ",
+      "pt": "Valor Z (corresponde ao desvio padrão) "
     },
     {
       "id": "p0113-t0076",

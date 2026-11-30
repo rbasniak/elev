@@ -10,14 +10,14 @@ window.scmTranslation = {
     {
       "id": "p0268-t0002",
       "da": "· Kvalitetsstyring · Kapitel 8 ",
-      "en": "· Kvalitetsstyring · Kapitel 8 ",
-      "pt": "· Kvalitetsstyring · Kapitel 8 "
+      "en": "· Quality management · Chapter 8 ",
+      "pt": "· Gestão da qualidade · Capítulo 8 "
     },
     {
       "id": "p0268-t0003",
       "da": "Eksempel ",
-      "en": "Eksempel ",
-      "pt": "Eksempel "
+      "en": "Example ",
+      "pt": "Exemplo "
     },
     {
       "id": "p0268-t0004",
@@ -28,20 +28,20 @@ window.scmTranslation = {
     {
       "id": "p0268-t0005",
       "da": "I den integrerede produktudvikling har konstruktøren fastlagt følgende mål og kontrolgrænser for at ",
-      "en": "I den integrerede produktudvikling har konstruktøren fastlagt følgende mål og kontrolgrænser for at ",
-      "pt": "I den integrerede produktudvikling har konstruktøren fastlagt følgende mål og kontrolgrænser for at "
+      "en": "In integrated product development, the designer established the following dimensions and control limits for ",
+      "pt": "No desenvolvimento integrado de produtos, o projetista estabeleceu as seguintes dimensões e limites de controle para "
     },
     {
       "id": "p0268-t0006",
       "da": "dreje en aksel: ",
-      "en": "dreje en aksel: ",
-      "pt": "dreje en aksel: "
+      "en": "turning a shaft: ",
+      "pt": "o torneamento de um eixo: "
     },
     {
       "id": "p0268-t0007",
       "da": "Nominelt mål ",
-      "en": "Nominelt mål ",
-      "pt": "Nominelt mål "
+      "en": "Nominal dimension ",
+      "pt": "Dimensão nominal "
     },
     {
       "id": "p0268-t0008",
@@ -52,8 +52,8 @@ window.scmTranslation = {
     {
       "id": "p0268-t0009",
       "da": "Øvre kontrolgrænse ",
-      "en": "Øvre kontrolgrænse ",
-      "pt": "Øvre kontrolgrænse "
+      "en": "Upper control limit ",
+      "pt": "Limite superior de controle "
     },
     {
       "id": "p0268-t0010",
@@ -64,8 +64,8 @@ window.scmTranslation = {
     {
       "id": "p0268-t0011",
       "da": "Nedre kontrolgrænse ",
-      "en": "Nedre kontrolgrænse ",
-      "pt": "Nedre kontrolgrænse "
+      "en": "Lower control limit ",
+      "pt": "Limite inferior de controle "
     },
     {
       "id": "p0268-t0012",
@@ -76,8 +76,8 @@ window.scmTranslation = {
     {
       "id": "p0268-t0013",
       "da": "Øvre kontrolgrænse på Sigma ",
-      "en": "Øvre kontrolgrænse på Sigma ",
-      "pt": "Øvre kontrolgrænse på Sigma "
+      "en": "Upper control limit for Sigma ",
+      "pt": "Limite superior de controle de Sigma "
     },
     {
       "id": "p0268-t0014",
@@ -88,26 +88,26 @@ window.scmTranslation = {
     {
       "id": "p0268-t0015",
       "da": "I produktionsafdelingen udtages f.eks. hver time en stikprøve på fem målin- ",
-      "en": "I produktionsafdelingen udtages f.eks. hver time en stikprøve på fem målin- ",
-      "pt": "I produktionsafdelingen udtages f.eks. hver time en stikprøve på fem målin- "
+      "en": "In the production department, for example, a sample of five measurements is taken ",
+      "pt": "No departamento de produção, por exemplo, é coletada uma amostra de cinco medições "
     },
     {
       "id": "p0268-t0016",
       "da": "ger med en times interval, som figur 8.11 viser. ",
-      "en": "ger med en times interval, som figur 8.11 viser. ",
-      "pt": "ger med en times interval, som figur 8.11 viser. "
+      "en": "every hour at one-hour intervals, as shown in Figure 8.11. ",
+      "pt": "a cada hora, em intervalos de uma hora, como mostra a Figura 8.11. "
     },
     {
       "id": "p0268-t0017",
       "da": "Figur 8.11 ",
-      "en": "Figur 8.11 ",
-      "pt": "Figur 8.11 "
+      "en": "Figure 8.11 ",
+      "pt": "Figura 8.11 "
     },
     {
       "id": "p0268-t0018",
       "da": "Målinger ",
-      "en": "Målinger ",
-      "pt": "Målinger "
+      "en": "Measurements ",
+      "pt": "Medições "
     },
     {
       "id": "p0268-t0019",
@@ -118,8 +118,8 @@ window.scmTranslation = {
     {
       "id": "p0268-t0020",
       "da": "Tidspunkt ",
-      "en": "Tidspunkt ",
-      "pt": "Tidspunkt "
+      "en": "Time ",
+      "pt": "Horário "
     },
     {
       "id": "p0268-t0021",
@@ -406,80 +406,80 @@ window.scmTranslation = {
     {
       "id": "p0268-t0068",
       "da": "Figur 8.11 viser de beregnede X- og R-værdier for de fem målinger foretaget ",
-      "en": "Figur 8.11 viser de beregnede X- og R-værdier for de fem målinger foretaget ",
-      "pt": "Figur 8.11 viser de beregnede X- og R-værdier for de fem målinger foretaget "
+      "en": "Figure 8.11 shows the calculated X and R values for the five measurements taken ",
+      "pt": "A Figura 8.11 mostra os valores de X e R calculados para as cinco medições realizadas "
     },
     {
       "id": "p0268-t0069",
       "da": "med en times interval. Der angives også en øvre kontrolgrænse for sprednin- ",
-      "en": "med en times interval. Der angives også en øvre kontrolgrænse for sprednin- ",
-      "pt": "med en times interval. Der angives også en øvre kontrolgrænse for sprednin- "
+      "en": "at one-hour intervals. An upper control limit for dispersion ",
+      "pt": "em intervalos de uma hora. Também se indica um limite superior de controle para a dispersão "
     },
     {
       "id": "p0268-t0070",
       "da": "gen (R-værdien), idet det ligeledes er et mål, at spredningen ikke kommer ",
-      "en": "gen (R-værdien), idet det ligeledes er et mål, at spredningen ikke kommer ",
-      "pt": "gen (R-værdien), idet det ligeledes er et mål, at spredningen ikke kommer "
+      "en": "(the R value) is also indicated, since another objective is to keep the dispersion ",
+      "pt": "(o valor de R), já que outro objetivo é evitar que a dispersão "
     },
     {
       "id": "p0268-t0071",
       "da": "uden for f.eks. 6s. Der angives naturligvis ikke nogen nedre kontrolgrænse for ",
-      "en": "uden for f.eks. 6s. Der angives naturligvis ikke nogen nedre kontrolgrænse for ",
-      "pt": "uden for f.eks. 6s. Der angives naturligvis ikke nogen nedre kontrolgrænse for "
+      "en": "within, for example, 6s. Naturally, no lower control limit is specified for ",
+      "pt": "ultrapasse, por exemplo, 6s. Naturalmente, não se estabelece um limite inferior de controle para "
     },
     {
       "id": "p0268-t0072",
       "da": "spredningen, da det jo er positivt, hvis spredningen bliver mindre. ",
-      "en": "spredningen, da det jo er positivt, hvis spredningen bliver mindre. ",
-      "pt": "spredningen, da det jo er positivt, hvis spredningen bliver mindre. "
+      "en": "dispersion, as reduced dispersion is a positive development. ",
+      "pt": "a dispersão, pois a sua redução é positiva. "
     },
     {
       "id": "p0268-t0073",
       "da": "Figur 8.12 viser det nominelle mål fastsat af konstruktøren, og hvorledes de ",
-      "en": "Figur 8.12 viser det nominelle mål fastsat af konstruktøren, og hvorledes de ",
-      "pt": "Figur 8.12 viser det nominelle mål fastsat af konstruktøren, og hvorledes de "
+      "en": "Figure 8.12 shows the nominal dimension set by the designer and how the ",
+      "pt": "A Figura 8.12 mostra a dimensão nominal definida pelo projetista e como os "
     },
     {
       "id": "p0268-t0074",
       "da": "faktiske middelværdier fra fem stikprøver ligger i forhold til de fastsatte kon- ",
-      "en": "faktiske middelværdier fra fem stikprøver ligger i forhold til de fastsatte kon- ",
-      "pt": "faktiske middelværdier fra fem stikprøver ligger i forhold til de fastsatte kon- "
+      "en": "actual mean values from five samples compare with the established ",
+      "pt": "valores médios efetivos de cinco amostras se situam em relação aos "
     },
     {
       "id": "p0268-t0075",
       "da": "trolgrænser. Det er ligeledes vist, hvordan spredningen sigma (R-værdien) lig- ",
-      "en": "trolgrænser. Det er ligeledes vist, hvordan spredningen sigma (R-værdien) lig- ",
-      "pt": "trolgrænser. Det er ligeledes vist, hvordan spredningen sigma (R-værdien) lig- "
+      "en": "control limits. It also shows how the sigma dispersion (R value) relates to ",
+      "pt": "limites de controle estabelecidos. Também mostra como a dispersão sigma (valor de R) se situa em relação "
     },
     {
       "id": "p0268-t0076",
       "da": "ger i forhold til den fastsatte øvre kontrolgrænse. Det kunne se ud som om, ",
-      "en": "ger i forhold til den fastsatte øvre kontrolgrænse. Det kunne se ud som om, ",
-      "pt": "ger i forhold til den fastsatte øvre kontrolgrænse. Det kunne se ud som om, "
+      "en": "the established upper control limit. It would appear that ",
+      "pt": "ao limite superior de controle estabelecido. Parece que "
     },
     {
       "id": "p0268-t0077",
       "da": "at R-værdien er på vej til at overskride den øvre kontrolgrænse, hvilket kan ",
-      "en": "at R-værdien er på vej til at overskride den øvre kontrolgrænse, hvilket kan ",
-      "pt": "at R-værdien er på vej til at overskride den øvre kontrolgrænse, hvilket kan "
+      "en": "the R value is about to exceed the upper control limit, which may ",
+      "pt": "o valor de R está prestes a ultrapassar o limite superior de controle, o que pode "
     },
     {
       "id": "p0268-t0078",
       "da": "betyde, at der er risiko for fejlleverancer. Kontrolkortet kan således medvirke ",
-      "en": "betyde, at der er risiko for fejlleverancer. Kontrolkortet kan således medvirke ",
-      "pt": "betyde, at der er risiko for fejlleverancer. Kontrolkortet kan således medvirke "
+      "en": "indicate a risk of delivering defective products. Thus the control chart can help ",
+      "pt": "indicar um risco de entrega de produtos defeituosos. Assim, a carta de controle pode ajudar "
     },
     {
       "id": "p0268-t0079",
       "da": "til at identificere kvalitetsproblemer og efterfølgende igangsætte en undersø- ",
-      "en": "til at identificere kvalitetsproblemer og efterfølgende igangsætte en undersø- ",
-      "pt": "til at identificere kvalitetsproblemer og efterfølgende igangsætte en undersø- "
+      "en": "identify quality problems and subsequently initiate an investigation ",
+      "pt": "a identificar problemas de qualidade e, posteriormente, iniciar uma investigação "
     },
     {
       "id": "p0268-t0080",
       "da": "gelse af mulige årsager, f.eks. ved hjælp af årsag-virkningsdiagrammer. ",
-      "en": "gelse af mulige årsager, f.eks. ved hjælp af årsag-virkningsdiagrammer. ",
-      "pt": "gelse af mulige årsager, f.eks. ved hjælp af årsag-virkningsdiagrammer. "
+      "en": "of potential causes, e.g. using cause-and-effect diagrams. ",
+      "pt": "das possíveis causas, por exemplo, utilizando diagramas de causa e efeito. "
     }
   ]
 };

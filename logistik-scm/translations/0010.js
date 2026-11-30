@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0001",
       "da": "3.1  Udveksling af data ved hjælp af EDI og API . . ",
-      "en": "3.1  Udveksling af data ved hjælp af EDI og API . . ",
-      "pt": "3.1  Udveksling af data ved hjælp af EDI og API . . "
+      "en": "3.1 Data exchange using EDI and API . . ",
+      "pt": "3.1 Troca de dados por meio de EDI e API . . "
     },
     {
       "id": "p0010-t0002",
@@ -16,8 +16,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0003",
       "da": "3.1.1  EDI ",
-      "en": "3.1.1  EDI ",
-      "pt": "3.1.1  EDI "
+      "en": "3.1.1 EDI ",
+      "pt": "3.1.1 EDI "
     },
     {
       "id": "p0010-t0004",
@@ -34,8 +34,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0006",
       "da": "3.1.2  Application programming interface ",
-      "en": "3.1.2  Application programming interface ",
-      "pt": "3.1.2  Application programming interface "
+      "en": "3.1.2 Application programming interface ",
+      "pt": "3.1.2 Interface de programação de aplicações "
     },
     {
       "id": "p0010-t0007",
@@ -58,8 +58,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0010",
       "da": "3.2  VMI ",
-      "en": "3.2  VMI ",
-      "pt": "3.2  VMI "
+      "en": "3.2 VMI ",
+      "pt": "3.2 VMI "
     },
     {
       "id": "p0010-t0011",
@@ -76,8 +76,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0013",
       "da": "3.3  e-procurement ",
-      "en": "3.3  e-procurement ",
-      "pt": "3.3  e-procurement "
+      "en": "3.3 e-procurement ",
+      "pt": "3.3 Compras eletrônicas "
     },
     {
       "id": "p0010-t0014",
@@ -94,8 +94,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0016",
       "da": "e-markedspladser ",
-      "en": "e-markedspladser ",
-      "pt": "e-markedspladser "
+      "en": "e-marketplaces ",
+      "pt": "Marketplaces eletrônicos "
     },
     {
       "id": "p0010-t0017",
@@ -112,8 +112,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0019",
       "da": "3.4  Udvidet ERP ",
-      "en": "3.4  Udvidet ERP ",
-      "pt": "3.4  Udvidet ERP "
+      "en": "3.4 Extended ERP ",
+      "pt": "3.4 ERP estendido "
     },
     {
       "id": "p0010-t0020",
@@ -130,8 +130,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0022",
       "da": "3.5  Valg af IT-struktur ",
-      "en": "3.5  Valg af IT-struktur ",
-      "pt": "3.5  Valg af IT-struktur "
+      "en": "3.5 Choice of IT structure ",
+      "pt": "3.5 Escolha da estrutura de TI "
     },
     {
       "id": "p0010-t0023",
@@ -148,14 +148,14 @@ window.scmTranslation = {
     {
       "id": "p0010-t0025",
       "da": "KAPITEL 10 ",
-      "en": "KAPITEL 10 ",
-      "pt": "KAPITEL 10 "
+      "en": "CHAPTER 10 ",
+      "pt": "CAPÍTULO 10 "
     },
     {
       "id": "p0010-t0026",
       "da": "DIGITAL SCM-TRANSFORMATION           ",
-      "en": "DIGITAL SCM-TRANSFORMATION           ",
-      "pt": "DIGITAL SCM-TRANSFORMATION           "
+      "en": "DIGITAL SCM TRANSFORMATION           ",
+      "pt": "TRANSFORMAÇÃO DIGITAL DA SCM           "
     },
     {
       "id": "p0010-t0027",
@@ -166,8 +166,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0028",
       "da": "1.  Dataindsamling til sporbarhed og transparens. . . ",
-      "en": "1.  Dataindsamling til sporbarhed og transparens. . . ",
-      "pt": "1.  Dataindsamling til sporbarhed og transparens. . . "
+      "en": "1. Data collection for traceability and transparency. . . ",
+      "pt": "1. Coleta de dados para rastreabilidade e transparência. . . "
     },
     {
       "id": "p0010-t0029",
@@ -178,8 +178,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0030",
       "da": "1.1  Stregkoder ",
-      "en": "1.1  Stregkoder ",
-      "pt": "1.1  Stregkoder "
+      "en": "1.1 Barcodes ",
+      "pt": "1.1 Códigos de barras "
     },
     {
       "id": "p0010-t0031",
@@ -196,8 +196,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0033",
       "da": "1.2  RFID ",
-      "en": "1.2  RFID ",
-      "pt": "1.2  RFID "
+      "en": "1.2 RFID ",
+      "pt": "1.2 RFID "
     },
     {
       "id": "p0010-t0034",
@@ -214,8 +214,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0036",
       "da": "1.3  Blockchain ",
-      "en": "1.3  Blockchain ",
-      "pt": "1.3  Blockchain "
+      "en": "1.3 Blockchain ",
+      "pt": "1.3 Blockchain "
     },
     {
       "id": "p0010-t0037",
@@ -232,8 +232,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0039",
       "da": "2.  Dataanalyse til beslutningstagning ",
-      "en": "2.  Dataanalyse til beslutningstagning ",
-      "pt": "2.  Dataanalyse til beslutningstagning "
+      "en": "2. Data analysis for decision-making ",
+      "pt": "2. Análise de dados para tomada de decisões "
     },
     {
       "id": "p0010-t0040",
@@ -250,8 +250,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0042",
       "da": "2.1  Beslutningsstøttesystemer og BI ",
-      "en": "2.1  Beslutningsstøttesystemer og BI ",
-      "pt": "2.1  Beslutningsstøttesystemer og BI "
+      "en": "2.1 Decision support systems and BI ",
+      "pt": "2.1 Sistemas de apoio à decisão e BI "
     },
     {
       "id": "p0010-t0043",
@@ -268,14 +268,14 @@ window.scmTranslation = {
     {
       "id": "p0010-t0045",
       "da": "2.2  Simuleringens anvendelsesmuligheder i SCM  328 ",
-      "en": "2.2  Simuleringens anvendelsesmuligheder i SCM  328 ",
-      "pt": "2.2  Simuleringens anvendelsesmuligheder i SCM  328 "
+      "en": "2.2 Applications of simulation in SCM 328 ",
+      "pt": "2.2 Aplicações da simulação na SCM 328 "
     },
     {
       "id": "p0010-t0046",
       "da": "2.3  Big data og AI ",
-      "en": "2.3  Big data og AI ",
-      "pt": "2.3  Big data og AI "
+      "en": "2.3 Big data and AI ",
+      "pt": "2.3 Big data e IA "
     },
     {
       "id": "p0010-t0047",
@@ -292,8 +292,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0049",
       "da": "2.3.1  Anvendelse af AI i SCM ",
-      "en": "2.3.1  Anvendelse af AI i SCM ",
-      "pt": "2.3.1  Anvendelse af AI i SCM "
+      "en": "2.3.1 Applications of AI in SCM ",
+      "pt": "2.3.1 Aplicações de IA na SCM "
     },
     {
       "id": "p0010-t0050",
@@ -310,8 +310,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0052",
       "da": "3.  Digitalisering og SCM-strategi ",
-      "en": "3.  Digitalisering og SCM-strategi ",
-      "pt": "3.  Digitalisering og SCM-strategi "
+      "en": "3. Digitalisation and SCM strategy ",
+      "pt": "3. Digitalização e estratégia de SCM "
     },
     {
       "id": "p0010-t0053",
@@ -328,14 +328,14 @@ window.scmTranslation = {
     {
       "id": "p0010-t0055",
       "da": "3.1  Industri 5.0: værdi for mennesker og ",
-      "en": "3.1  Industri 5.0: værdi for mennesker og ",
-      "pt": "3.1  Industri 5.0: værdi for mennesker og "
+      "en": "3.1 Industry 5.0: value for people and ",
+      "pt": "3.1 Indústria 5.0: valor para as pessoas e "
     },
     {
       "id": "p0010-t0056",
       "da": "omverden ",
-      "en": "omverden ",
-      "pt": "omverden "
+      "en": "the world around them ",
+      "pt": "o meio em que vivem "
     },
     {
       "id": "p0010-t0057",
@@ -352,8 +352,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0059",
       "da": "3.2  Udfordringer ved digitalisering og AI ",
-      "en": "3.2  Udfordringer ved digitalisering og AI ",
-      "pt": "3.2  Udfordringer ved digitalisering og AI "
+      "en": "3.2 Challenges of digitalisation and AI ",
+      "pt": "3.2 Desafios da digitalização e da IA "
     },
     {
       "id": "p0010-t0060",
@@ -370,8 +370,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0062",
       "da": "3.3  Mod en AI strategi ",
-      "en": "3.3  Mod en AI strategi ",
-      "pt": "3.3  Mod en AI strategi "
+      "en": "3.3 Towards an AI strategy ",
+      "pt": "3.3 Rumo a uma estratégia de IA "
     },
     {
       "id": "p0010-t0063",
@@ -388,14 +388,14 @@ window.scmTranslation = {
     {
       "id": "p0010-t0065",
       "da": "KAPITEL 11 ",
-      "en": "KAPITEL 11 ",
-      "pt": "KAPITEL 11 "
+      "en": "CHAPTER 11 ",
+      "pt": "CAPÍTULO 11 "
     },
     {
       "id": "p0010-t0066",
       "da": "BÆREDYGTIGHED I FORSYNINGSKÆDEN     ",
-      "en": "BÆREDYGTIGHED I FORSYNINGSKÆDEN     ",
-      "pt": "BÆREDYGTIGHED I FORSYNINGSKÆDEN     "
+      "en": "SUSTAINABILITY IN THE SUPPLY CHAIN     ",
+      "pt": "SUSTENTABILIDADE NA CADEIA DE SUPRIMENTOS     "
     },
     {
       "id": "p0010-t0067",
@@ -406,14 +406,14 @@ window.scmTranslation = {
     {
       "id": "p0010-t0068",
       "da": "1.  Bæredygtighed som styringsramme for ",
-      "en": "1.  Bæredygtighed som styringsramme for ",
-      "pt": "1.  Bæredygtighed som styringsramme for "
+      "en": "1. Sustainability as a management framework for ",
+      "pt": "1. Sustentabilidade como estrutura de gestão das "
     },
     {
       "id": "p0010-t0069",
       "da": "forsyningskæder",
-      "en": "forsyningskæder",
-      "pt": "forsyningskæder"
+      "en": "supply chains",
+      "pt": "cadeias de suprimentos"
     },
     {
       "id": "p0010-t0070",
@@ -430,8 +430,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0072",
       "da": "1.1  ESG som styringsramme ",
-      "en": "1.1  ESG som styringsramme ",
-      "pt": "1.1  ESG som styringsramme "
+      "en": "1.1 ESG as a management framework ",
+      "pt": "1.1 ESG como estrutura de gestão "
     },
     {
       "id": "p0010-t0073",
@@ -448,8 +448,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0075",
       "da": "1.2  Dobbelt materialitet ",
-      "en": "1.2  Dobbelt materialitet ",
-      "pt": "1.2  Dobbelt materialitet "
+      "en": "1.2 Double materiality ",
+      "pt": "1.2 Dupla materialidade "
     },
     {
       "id": "p0010-t0076",
@@ -466,8 +466,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0078",
       "da": "1.3  Scope 1, 2 og 3 emissioner ",
-      "en": "1.3  Scope 1, 2 og 3 emissioner ",
-      "pt": "1.3  Scope 1, 2 og 3 emissioner "
+      "en": "1.3 Scope 1, 2 and 3 emissions ",
+      "pt": "1.3 Emissões de escopos 1, 2 e 3 "
     },
     {
       "id": "p0010-t0079",
@@ -484,8 +484,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0081",
       "da": "2.  Det regulatoriske landskab ",
-      "en": "2.  Det regulatoriske landskab ",
-      "pt": "2.  Det regulatoriske landskab "
+      "en": "2. The regulatory landscape ",
+      "pt": "2. Cenário regulatório "
     },
     {
       "id": "p0010-t0082",
@@ -502,8 +502,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0084",
       "da": "2.1  EU’s bæredygtighedsregulering ",
-      "en": "2.1  EU’s bæredygtighedsregulering ",
-      "pt": "2.1  EU’s bæredygtighedsregulering "
+      "en": "2.1 EU sustainability regulation ",
+      "pt": "2.1 Regulamentação de sustentabilidade da UE "
     },
     {
       "id": "p0010-t0085",
@@ -520,8 +520,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0087",
       "da": "2.2  Standarder og certiﬁceringer ",
-      "en": "2.2  Standarder og certiﬁceringer ",
-      "pt": "2.2  Standarder og certiﬁceringer "
+      "en": "2.2 Standards and certifications ",
+      "pt": "2.2 Normas e certificações "
     },
     {
       "id": "p0010-t0088",
@@ -538,8 +538,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0090",
       "da": "2.3  FN’s Verdensmål i et SCM-perspektiv ",
-      "en": "2.3  FN’s Verdensmål i et SCM-perspektiv ",
-      "pt": "2.3  FN’s Verdensmål i et SCM-perspektiv "
+      "en": "2.3 UN Sustainable Development Goals from an SCM perspective ",
+      "pt": "2.3 Objetivos de Desenvolvimento Sustentável da ONU sob a perspectiva da SCM "
     },
     {
       "id": "p0010-t0091",
@@ -556,8 +556,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0093",
       "da": "3.  Miljømæssig bæredygtighed i forsyningskæden . . ",
-      "en": "3.  Miljømæssig bæredygtighed i forsyningskæden . . ",
-      "pt": "3.  Miljømæssig bæredygtighed i forsyningskæden . . "
+      "en": "3. Environmental sustainability in the supply chain . . ",
+      "pt": "3. Sustentabilidade ambiental na cadeia de suprimentos . . "
     },
     {
       "id": "p0010-t0094",
@@ -568,8 +568,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0095",
       "da": "3.1  Livscyklusanalyse og CO ",
-      "en": "3.1  Livscyklusanalyse og CO ",
-      "pt": "3.1  Livscyklusanalyse og CO "
+      "en": "3.1 Life cycle analysis and CO ",
+      "pt": "3.1 Análise do ciclo de vida e CO "
     },
     {
       "id": "p0010-t0096",
@@ -580,8 +580,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0097",
       "da": "-fodaftryk ",
-      "en": "-fodaftryk ",
-      "pt": "-fodaftryk "
+      "en": "footprint ",
+      "pt": "– pegada de carbono "
     },
     {
       "id": "p0010-t0098",
@@ -598,8 +598,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0100",
       "da": "3.2  Grøn distribution og transport ",
-      "en": "3.2  Grøn distribution og transport ",
-      "pt": "3.2  Grøn distribution og transport "
+      "en": "3.2 Green distribution and transport ",
+      "pt": "3.2 Distribuição e transporte verdes "
     },
     {
       "id": "p0010-t0101",
@@ -616,8 +616,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0103",
       "da": "3.3  Bæredygtig produktion og indkøb ",
-      "en": "3.3  Bæredygtig produktion og indkøb ",
-      "pt": "3.3  Bæredygtig produktion og indkøb "
+      "en": "3.3 Sustainable production and procurement ",
+      "pt": "3.3 Produção e compras sustentáveis "
     },
     {
       "id": "p0010-t0104",
@@ -634,8 +634,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0106",
       "da": "4.  Cirkulær økonomi og forsyningskæder ",
-      "en": "4.  Cirkulær økonomi og forsyningskæder ",
-      "pt": "4.  Cirkulær økonomi og forsyningskæder "
+      "en": "4. Circular economy and supply chains ",
+      "pt": "4. Economia circular e cadeias de suprimentos "
     },
     {
       "id": "p0010-t0107",
@@ -652,8 +652,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0109",
       "da": "4.1  Fra lineær til cirkulær forsyningskæde ",
-      "en": "4.1  Fra lineær til cirkulær forsyningskæde ",
-      "pt": "4.1  Fra lineær til cirkulær forsyningskæde "
+      "en": "4.1 From linear to circular supply chains ",
+      "pt": "4.1 Da cadeia de suprimentos linear à circular "
     },
     {
       "id": "p0010-t0110",
@@ -670,8 +670,8 @@ window.scmTranslation = {
     {
       "id": "p0010-t0112",
       "da": "4.2  Cirkulære forretningsmodeller i SCM ",
-      "en": "4.2  Cirkulære forretningsmodeller i SCM ",
-      "pt": "4.2  Cirkulære forretningsmodeller i SCM "
+      "en": "4.2 Circular business models in SCM ",
+      "pt": "4.2 Modelos de negócios circulares na SCM "
     },
     {
       "id": "p0010-t0113",

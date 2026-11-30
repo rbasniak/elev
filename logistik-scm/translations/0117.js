@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0117-t0001",
       "da": "Kapitel 4 · Lagerstyring · ",
-      "en": "Kapitel 4 · Lagerstyring · ",
-      "pt": "Kapitel 4 · Lagerstyring · "
+      "en": "Chapter 4 · Inventory management · ",
+      "pt": "Capítulo 4 · Gestão de estoques · "
     },
     {
       "id": "p0117-t0002",
@@ -16,32 +16,32 @@ window.scmTranslation = {
     {
       "id": "p0117-t0003",
       "da": "ser kan dog angive et niveau for, hvilket beløb der skal fastsættes som en ",
-      "en": "ser kan dog angive et niveau for, hvilket beløb der skal fastsættes som en ",
-      "pt": "ser kan dog angive et niveau for, hvilket beløb der skal fastsættes som en "
+      "en": "can indicate an approximate amount that should be set as a ",
+      "pt": "podem indicar um valor aproximado a definir como "
     },
     {
       "id": "p0117-t0004",
       "da": "omkostning pr. ordre (A). I det følgende forudsætter vi, at der er en propor- ",
-      "en": "omkostning pr. ordre (A). I det følgende forudsætter vi, at der er en propor- ",
-      "pt": "omkostning pr. ordre (A). I det følgende forudsætter vi, at der er en propor- "
+      "en": "cost per order (A). In the following, we assume a proportional ",
+      "pt": "custo por pedido (A). A seguir, pressupomos uma relação "
     },
     {
       "id": "p0117-t0005",
       "da": "tional sammenhæng mellem ordreomkostningerne (O) og antal bestillinger ",
-      "en": "tional sammenhæng mellem ordreomkostningerne (O) og antal bestillinger ",
-      "pt": "tional sammenhæng mellem ordreomkostningerne (O) og antal bestillinger "
+      "en": "relationship between ordering costs (O) and the number of orders ",
+      "pt": "proporcional entre os custos de pedido (O) e o número de pedidos "
     },
     {
       "id": "p0117-t0006",
       "da": "pr. år. ",
-      "en": "pr. år. ",
-      "pt": "pr. år. "
+      "en": "per year. ",
+      "pt": "por ano. "
     },
     {
       "id": "p0117-t0007",
       "da": "Ordreomkostninger beregnes således ",
-      "en": "Ordreomkostninger beregnes således ",
-      "pt": "Ordreomkostninger beregnes således "
+      "en": "Ordering costs are calculated as follows ",
+      "pt": "Os custos de pedido são calculados da seguinte forma "
     },
     {
       "id": "p0117-t0008",
@@ -94,8 +94,8 @@ window.scmTranslation = {
     {
       "id": "p0117-t0016",
       "da": "Ordreomkostningerne ",
-      "en": "Ordreomkostningerne ",
-      "pt": "Ordreomkostningerne "
+      "en": "Ordering costs ",
+      "pt": "Custos de pedido "
     },
     {
       "id": "p0117-t0017",
@@ -112,8 +112,8 @@ window.scmTranslation = {
     {
       "id": "p0117-t0019",
       "da": "Årets salg ",
-      "en": "Årets salg ",
-      "pt": "Årets salg "
+      "en": "Annual sales ",
+      "pt": "Vendas anuais "
     },
     {
       "id": "p0117-t0020",
@@ -130,8 +130,8 @@ window.scmTranslation = {
     {
       "id": "p0117-t0022",
       "da": "Økonomisk ordrestørrelse ",
-      "en": "Økonomisk ordrestørrelse ",
-      "pt": "Økonomisk ordrestørrelse "
+      "en": "Economic order quantity ",
+      "pt": "Lote econômico de compra "
     },
     {
       "id": "p0117-t0023",
@@ -148,14 +148,14 @@ window.scmTranslation = {
     {
       "id": "p0117-t0025",
       "da": "Administrativ omkostning pr. ordre ",
-      "en": "Administrativ omkostning pr. ordre ",
-      "pt": "Administrativ omkostning pr. ordre "
+      "en": "Administrative cost per order ",
+      "pt": "Custo administrativo por pedido "
     },
     {
       "id": "p0117-t0026",
       "da": "Eksempel ",
-      "en": "Eksempel ",
-      "pt": "Eksempel "
+      "en": "Example ",
+      "pt": "Exemplo "
     },
     {
       "id": "p0117-t0027",
@@ -166,14 +166,14 @@ window.scmTranslation = {
     {
       "id": "p0117-t0028",
       "da": "Virksomheden Scanvægt indkøber vægte med en EOQ på 100 stk. og forventer i indeværende år at ",
-      "en": "Virksomheden Scanvægt indkøber vægte med en EOQ på 100 stk. og forventer i indeværende år at ",
-      "pt": "Virksomheden Scanvægt indkøber vægte med en EOQ på 100 stk. og forventer i indeværende år at "
+      "en": "The company Scanvægt purchases scales with an EOQ of 100 units and expects in the current year to ",
+      "pt": "A empresa Scanvægt compra balanças com EOQ de 100 unidades e espera, no ano corrente, "
     },
     {
       "id": "p0117-t0029",
       "da": "sælge (S) 2000 stk. Omkostninger pr. ordre (A) er vurderet til at være 75 kr. ",
-      "en": "sælge (S) 2000 stk. Omkostninger pr. ordre (A) er vurderet til at være 75 kr. ",
-      "pt": "sælge (S) 2000 stk. Omkostninger pr. ordre (A) er vurderet til at være 75 kr. "
+      "en": "sell (S) 2,000 units. The cost per order (A) is estimated to be DKK 75. ",
+      "pt": "vender (S) 2.000 unidades. O custo por pedido (A) foi estimado em 75 DKK. "
     },
     {
       "id": "p0117-t0030",
@@ -184,14 +184,14 @@ window.scmTranslation = {
     {
       "id": "p0117-t0031",
       "da": "Ordreomkostningerne (O) = ",
-      "en": "Ordreomkostningerne (O) = ",
-      "pt": "Ordreomkostningerne (O) = "
+      "en": "Ordering costs (O) = ",
+      "pt": "Custos de pedido (O) = "
     },
     {
       "id": "p0117-t0032",
       "da": "= 1.500 kr. pr. år. ",
-      "en": "= 1.500 kr. pr. år. ",
-      "pt": "= 1.500 kr. pr. år. "
+      "en": "= DKK 1,500 per year. ",
+      "pt": "= 1.500 DKK por ano. "
     },
     {
       "id": "p0117-t0033",
@@ -202,56 +202,56 @@ window.scmTranslation = {
     {
       "id": "p0117-t0034",
       "da": "De totale årlige omkostninger er lig med summen af lageromkostninger og ordreomkostningerne. ",
-      "en": "De totale årlige omkostninger er lig med summen af lageromkostninger og ordreomkostningerne. ",
-      "pt": "De totale årlige omkostninger er lig med summen af lageromkostninger og ordreomkostningerne. "
+      "en": "Total annual costs equal the sum of inventory costs and ordering costs. ",
+      "pt": "Os custos anuais totais são iguais à soma dos custos de estoque e dos custos de pedido. "
     },
     {
       "id": "p0117-t0035",
       "da": "Målet for virksomheden er som tidligere nævnt at minimere såvel lagerom- ",
-      "en": "Målet for virksomheden er som tidligere nævnt at minimere såvel lagerom- ",
-      "pt": "Målet for virksomheden er som tidligere nævnt at minimere såvel lagerom- "
+      "en": "As previously mentioned, the company's goal is to minimise both inventory ",
+      "pt": "Como mencionado anteriormente, a meta da empresa é minimizar tanto os custos de "
     },
     {
       "id": "p0117-t0036",
       "da": "kostninger som ordreomkostninger. Begge omkostningstyper varierer med ",
-      "en": "kostninger som ordreomkostninger. Begge omkostningstyper varierer med ",
-      "pt": "kostninger som ordreomkostninger. Begge omkostningstyper varierer med "
+      "en": "costs and ordering costs. Both types of costs vary with ",
+      "pt": "estoque quanto os custos de pedido. Ambos os tipos de custo variam conforme "
     },
     {
       "id": "p0117-t0037",
       "da": "ordrestørrelsen og kan beskrives i et koordinatsystem som vist i figur 4.17. ",
-      "en": "ordrestørrelsen og kan beskrives i et koordinatsystem som vist i figur 4.17. ",
-      "pt": "ordrestørrelsen og kan beskrives i et koordinatsystem som vist i figur 4.17. "
+      "en": "order quantity and can be represented in a coordinate system, as shown in Figure 4.17. ",
+      "pt": "o tamanho do lote e podem ser representados em um sistema de coordenadas, conforme a Figura 4.17. "
     },
     {
       "id": "p0117-t0038",
       "da": "Lageromkostninger og ordreomkostninger ",
-      "en": "Lageromkostninger og ordreomkostninger ",
-      "pt": "Lageromkostninger og ordreomkostninger "
+      "en": "Inventory costs and ordering costs ",
+      "pt": "Custos de estoque e custos de pedido "
     },
     {
       "id": "p0117-t0039",
       "da": "Figur 4.17 ",
-      "en": "Figur 4.17 ",
-      "pt": "Figur 4.17 "
+      "en": "Figure 4.17 ",
+      "pt": "Figura 4.17 "
     },
     {
       "id": "p0117-t0040",
       "da": "Totale årlige omkostninger ",
-      "en": "Totale årlige omkostninger ",
-      "pt": "Totale årlige omkostninger "
+      "en": "Total annual costs ",
+      "pt": "Custos anuais totais "
     },
     {
       "id": "p0117-t0041",
       "da": "Antal ",
-      "en": "Antal ",
-      "pt": "Antal "
+      "en": "Quantity ",
+      "pt": "Quantidade "
     },
     {
       "id": "p0117-t0042",
       "da": "(ordrestørrelse) ",
-      "en": "(ordrestørrelse) ",
-      "pt": "(ordrestørrelse) "
+      "en": "(order quantity) ",
+      "pt": "(tamanho do lote) "
     },
     {
       "id": "p0117-t0043",
@@ -370,8 +370,8 @@ window.scmTranslation = {
     {
       "id": "p0117-t0062",
       "da": "Totale omkostninger ",
-      "en": "Totale omkostninger ",
-      "pt": "Totale omkostninger "
+      "en": "Total costs ",
+      "pt": "Custos totais "
     },
     {
       "id": "p0117-t0063",
@@ -382,8 +382,8 @@ window.scmTranslation = {
     {
       "id": "p0117-t0064",
       "da": "Lageromkostninger ",
-      "en": "Lageromkostninger ",
-      "pt": "Lageromkostninger "
+      "en": "Inventory costs ",
+      "pt": "Custos de estoque "
     },
     {
       "id": "p0117-t0065",
@@ -394,8 +394,8 @@ window.scmTranslation = {
     {
       "id": "p0117-t0066",
       "da": "Ordreomkostninger ",
-      "en": "Ordreomkostninger ",
-      "pt": "Ordreomkostninger "
+      "en": "Ordering costs ",
+      "pt": "Custos de pedido "
     },
     {
       "id": "p0117-t0067",

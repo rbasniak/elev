@@ -10,8 +10,8 @@ window.scmTranslation = {
     {
       "id": "p0456-t0002",
       "da": "· Supply Chain innovation og implementering · Litteraturliste ",
-      "en": "· Supply Chain innovation og implementering · Litteraturliste ",
-      "pt": "· Supply Chain innovation og implementering · Litteraturliste "
+      "en": "· Supply chain innovation and implementation · References ",
+      "pt": "· Inovação e implementação na cadeia de suprimentos · Referências bibliográficas "
     },
     {
       "id": "p0456-t0003",
@@ -40,8 +40,8 @@ window.scmTranslation = {
     {
       "id": "p0456-t0007",
       "da": "www.gsc-europa.eu/galileo/what-is-galileo, april 2026. ",
-      "en": "www.gsc-europa.eu/galileo/what-is-galileo, april 2026. ",
-      "pt": "www.gsc-europa.eu/galileo/what-is-galileo, april 2026. "
+      "en": "www.gsc-europa.eu/galileo/what-is-galileo, April 2026. ",
+      "pt": "www.gsc-europa.eu/galileo/what-is-galileo, abril de 2026. "
     },
     {
       "id": "p0456-t0008",

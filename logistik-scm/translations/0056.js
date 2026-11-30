@@ -10,14 +10,14 @@ window.scmTranslation = {
     {
       "id": "p0056-t0002",
       "da": "· Supply chain strategi · Kapitel 2 ",
-      "en": "· Supply chain strategi · Kapitel 2 ",
-      "pt": "· Supply chain strategi · Kapitel 2 "
+      "en": "· Supply chain strategy · Chapter 2 ",
+      "pt": "· Estratégia da cadeia de suprimentos · Capítulo 2 "
     },
     {
       "id": "p0056-t0003",
       "da": "Eksempel: Autohuset Nordjylland A/S ",
-      "en": "Eksempel: Autohuset Nordjylland A/S ",
-      "pt": "Eksempel: Autohuset Nordjylland A/S "
+      "en": "Example: Autohuset Nordjylland A/S ",
+      "pt": "Exemplo: Autohuset Nordjylland A/S "
     },
     {
       "id": "p0056-t0004",
@@ -34,68 +34,68 @@ window.scmTranslation = {
     {
       "id": "p0056-t0006",
       "da": "sælger og servicerer biler af flere mærker i det nordjyske område. I de ",
-      "en": "sælger og servicerer biler af flere mærker i det nordjyske område. I de ",
-      "pt": "sælger og servicerer biler af flere mærker i det nordjyske område. I de "
+      "en": "sells and services several brands of cars in North Jutland. Over the ",
+      "pt": "vende e presta serviços a automóveis de várias marcas na região da Jutlândia do Norte. Nos "
     },
     {
       "id": "p0056-t0007",
       "da": "seneste to år er virksomhedens overskud faldet, selv om aktivitetsniveauet i værkstedet er højt. Værk- ",
-      "en": "seneste to år er virksomhedens overskud faldet, selv om aktivitetsniveauet i værkstedet er højt. Værk- ",
-      "pt": "seneste to år er virksomhedens overskud faldet, selv om aktivitetsniveauet i værkstedet er højt. Værk- "
+      "en": "last two years, the company's profits have fallen even though the level of activity in the workshop is high. The ",
+      "pt": "últimos dois anos, o lucro da empresa caiu, apesar do alto nível de atividade na oficina. O "
     },
     {
       "id": "p0056-t0008",
       "da": "føreren vurderer, at kapaciteten er presset, og virksomheden har derfor udvidet med fire ekstra med- ",
-      "en": "føreren vurderer, at kapaciteten er presset, og virksomheden har derfor udvidet med fire ekstra med- ",
-      "pt": "føreren vurderer, at kapaciteten er presset, og virksomheden har derfor udvidet med fire ekstra med- "
+      "en": "workshop supervisor believes that capacity is stretched, so the company has added four extra ",
+      "pt": "encarregado da oficina considera que a capacidade está sob pressão, e por isso a empresa contratou quatro "
     },
     {
       "id": "p0056-t0009",
       "da": "arbejdere. Direktør Hans Nielsen ønsker nu at bruge ressourcerne mere målrettet, så både værksted ",
-      "en": "arbejdere. Direktør Hans Nielsen ønsker nu at bruge ressourcerne mere målrettet, så både værksted ",
-      "pt": "arbejdere. Direktør Hans Nielsen ønsker nu at bruge ressourcerne mere målrettet, så både værksted "
+      "en": "employees. Director Hans Nielsen now wishes to allocate resources more selectively, so that both the workshop ",
+      "pt": "funcionários adicionais. O diretor Hans Nielsen agora deseja alocar os recursos de forma mais direcionada, para que tanto a oficina "
     },
     {
       "id": "p0056-t0010",
       "da": "og salgsafdeling prioriterer de kunder, der bidrager mest til indtjeningen. ",
-      "en": "og salgsafdeling prioriterer de kunder, der bidrager mest til indtjeningen. ",
-      "pt": "og salgsafdeling prioriterer de kunder, der bidrager mest til indtjeningen. "
+      "en": "and sales department prioritise the customers that contribute most to earnings. ",
+      "pt": "quanto o departamento de vendas priorizem os clientes que mais contribuem para a lucratividade. "
     },
     {
       "id": "p0056-t0011",
       "da": "Som led i dette har Hans Nielsen bedt en medarbejder udarbejde en kortlægning af kundernes dæk- ",
-      "en": "Som led i dette har Hans Nielsen bedt en medarbejder udarbejde en kortlægning af kundernes dæk- ",
-      "pt": "Som led i dette har Hans Nielsen bedt en medarbejder udarbejde en kortlægning af kundernes dæk- "
+      "en": "As part of this, Hans Nielsen has asked an employee to map customers' contribution ",
+      "pt": "Como parte disso, Hans Nielsen pediu a um funcionário que mapeasse a margem de "
     },
     {
       "id": "p0056-t0012",
       "da": "ningsbidrag. Målet er at identificere de mest værdiskabende kunder og skabe et bedre grundlag for at ",
-      "en": "ningsbidrag. Målet er at identificere de mest værdiskabende kunder og skabe et bedre grundlag for at ",
-      "pt": "ningsbidrag. Målet er at identificere de mest værdiskabende kunder og skabe et bedre grundlag for at "
+      "en": "margins. The goal is to identify the customers who create the most value and develop a better basis for ",
+      "pt": "contribuição dos clientes. O objetivo é identificar os clientes que mais geram valor e criar uma base melhor para "
     },
     {
       "id": "p0056-t0013",
       "da": "beslutte, hvem der skal tilbydes høj prioritet i kapacitetsknappe situationer, og hvor salgsindsatsen ",
-      "en": "beslutte, hvem der skal tilbydes høj prioritet i kapacitetsknappe situationer, og hvor salgsindsatsen ",
-      "pt": "beslutte, hvem der skal tilbydes høj prioritet i kapacitetsknappe situationer, og hvor salgsindsatsen "
+      "en": "deciding who should receive high priority in situations of limited capacity and where sales efforts ",
+      "pt": "decidir quem deve receber alta prioridade em situações de capacidade limitada e onde os esforços de vendas "
     },
     {
       "id": "p0056-t0014",
       "da": "skal fokuseres. Kortlægningen gennemføres som en ABC-analyse, der fremgår af figur 2.16. ",
-      "en": "skal fokuseres. Kortlægningen gennemføres som en ABC-analyse, der fremgår af figur 2.16. ",
-      "pt": "skal fokuseres. Kortlægningen gennemføres som en ABC-analyse, der fremgår af figur 2.16. "
+      "en": "should be focused. The mapping is carried out as an ABC analysis, shown in Figure 2.16. ",
+      "pt": "devem se concentrar. O mapeamento é realizado por meio de uma análise ABC, apresentada na Figura 2.16. "
     },
     {
       "id": "p0056-t0015",
       "da": "Figur 2.16 ",
-      "en": "Figur 2.16 ",
-      "pt": "Figur 2.16 "
+      "en": "Figure 2.16 ",
+      "pt": "Figura 2.16 "
     },
     {
       "id": "p0056-t0016",
       "da": "ABC-analyse i Autohuset Nordjylland A/S ",
-      "en": "ABC-analyse i Autohuset Nordjylland A/S ",
-      "pt": "ABC-analyse i Autohuset Nordjylland A/S "
+      "en": "ABC analysis at Autohuset Nordjylland A/S ",
+      "pt": "Análise ABC na Autohuset Nordjylland A/S "
     },
     {
       "id": "p0056-t0017",
@@ -106,56 +106,56 @@ window.scmTranslation = {
     {
       "id": "p0056-t0018",
       "da": "Kundenr. ",
-      "en": "Kundenr. ",
-      "pt": "Kundenr. "
+      "en": "Customer no. ",
+      "pt": "Nº do cliente "
     },
     {
       "id": "p0056-t0019",
       "da": "DB ",
-      "en": "DB ",
-      "pt": "DB "
+      "en": "CM ",
+      "pt": "MC "
     },
     {
       "id": "p0056-t0020",
       "da": "(1.000 kr.) ",
-      "en": "(1.000 kr.) ",
-      "pt": "(1.000 kr.) "
+      "en": "(DKK 1,000) ",
+      "pt": "(1.000 DKK) "
     },
     {
       "id": "p0056-t0021",
       "da": "% af total ",
-      "en": "% af total ",
-      "pt": "% af total "
+      "en": "% of total ",
+      "pt": "% da margem de "
     },
     {
       "id": "p0056-t0022",
       "da": "dækningsbidrag ",
-      "en": "dækningsbidrag ",
-      "pt": "dækningsbidrag "
+      "en": "contribution margin ",
+      "pt": "contribuição total "
     },
     {
       "id": "p0056-t0023",
       "da": "Akkum. % ",
-      "en": "Akkum. % ",
-      "pt": "Akkum. % "
+      "en": "Cum. % ",
+      "pt": "% acumulado "
     },
     {
       "id": "p0056-t0024",
       "da": "af total DB ",
-      "en": "af total DB ",
-      "pt": "af total DB "
+      "en": "of total CM ",
+      "pt": "da MC total "
     },
     {
       "id": "p0056-t0025",
       "da": "ABC- ",
-      "en": "ABC- ",
-      "pt": "ABC- "
+      "en": "ABC ",
+      "pt": "Classificação "
     },
     {
       "id": "p0056-t0026",
       "da": "klassifikation ",
-      "en": "klassifikation ",
-      "pt": "klassifikation "
+      "en": "classification ",
+      "pt": "ABC "
     },
     {
       "id": "p0056-t0027",
@@ -466,14 +466,14 @@ window.scmTranslation = {
     {
       "id": "p0056-t0078",
       "da": "% af dækningsbidrag ",
-      "en": "% af dækningsbidrag ",
-      "pt": "% af dækningsbidrag "
+      "en": "% of contribution margin ",
+      "pt": "% da margem de contribuição "
     },
     {
       "id": "p0056-t0079",
       "da": "% af kunder ",
-      "en": "% af kunder ",
-      "pt": "% af kunder "
+      "en": "% of customers ",
+      "pt": "% de clientes "
     },
     {
       "id": "p0056-t0080",

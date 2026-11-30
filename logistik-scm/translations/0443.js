@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0443-t0001",
       "da": "Kapitel 13 · Supply Chain innovation og implementering · ",
-      "en": "Kapitel 13 · Supply Chain innovation og implementering · ",
-      "pt": "Kapitel 13 · Supply Chain innovation og implementering · "
+      "en": "Chapter 13 · Supply chain innovation and implementation · ",
+      "pt": "Capítulo 13 · Inovação e implementação na cadeia de suprimentos · "
     },
     {
       "id": "p0443-t0002",
@@ -16,56 +16,56 @@ window.scmTranslation = {
     {
       "id": "p0443-t0003",
       "da": "Kredsløbet er ikke et projekt, der afsluttes. Det er en kontinuerlig proces, fordi ",
-      "en": "Kredsløbet er ikke et projekt, der afsluttes. Det er en kontinuerlig proces, fordi ",
-      "pt": "Kredsløbet er ikke et projekt, der afsluttes. Det er en kontinuerlig proces, fordi "
+      "en": "The cycle is not a project that comes to an end. It is a continuous process because ",
+      "pt": "O ciclo não é um projeto que termina. É um processo contínuo porque "
     },
     {
       "id": "p0443-t0004",
       "da": "markeder, teknologier og krav til forsyningskæden ændrer sig løbende. Virk- ",
-      "en": "markeder, teknologier og krav til forsyningskæden ændrer sig løbende. Virk- ",
-      "pt": "markeder, teknologier og krav til forsyningskæden ændrer sig løbende. Virk- "
+      "en": "markets, technologies and supply chain requirements are constantly changing. ",
+      "pt": "mercados, tecnologias e requisitos da cadeia de suprimentos mudam continuamente. "
     },
     {
       "id": "p0443-t0005",
       "da": "somheder, der betragter innovationskredsløbet som et vedvarende styrings- ",
-      "en": "somheder, der betragter innovationskredsløbet som et vedvarende styrings- ",
-      "pt": "somheder, der betragter innovationskredsløbet som et vedvarende styrings- "
+      "en": "Companies that regard the innovation cycle as an ongoing management principle ",
+      "pt": "Empresas que consideram o ciclo de inovação um princípio permanente de gestão "
     },
     {
       "id": "p0443-t0006",
       "da": "princip frem for en engangsøvelse, opbygger en tilpasningsevne, der ofte er ",
-      "en": "princip frem for en engangsøvelse, opbygger en tilpasningsevne, der ofte er ",
-      "pt": "princip frem for en engangsøvelse, opbygger en tilpasningsevne, der ofte er "
+      "en": "rather than a one-off exercise build adaptability that is often ",
+      "pt": "em vez de um exercício pontual desenvolvem uma capacidade de adaptação frequentemente "
     },
     {
       "id": "p0443-t0007",
       "da": "mere værdifuld end enhver enkelt forbedring. Innovationskredsløbet er illu- ",
-      "en": "mere værdifuld end enhver enkelt forbedring. Innovationskredsløbet er illu- ",
-      "pt": "mere værdifuld end enhver enkelt forbedring. Innovationskredsløbet er illu- "
+      "en": "more valuable than any individual improvement. The innovation cycle is illustrated ",
+      "pt": "mais valiosa do que qualquer melhoria individual. O ciclo de inovação é ilustrado "
     },
     {
       "id": "p0443-t0008",
       "da": "streret i figur 13.15. ",
-      "en": "streret i figur 13.15. ",
-      "pt": "streret i figur 13.15. "
+      "en": "in Figure 13.15. ",
+      "pt": "na Figura 13.15. "
     },
     {
       "id": "p0443-t0009",
       "da": "62 Den adaptive forsyningskæde ",
-      "en": "62 Den adaptive forsyningskæde ",
-      "pt": "62 Den adaptive forsyningskæde "
+      "en": "6.2 The adaptive supply chain ",
+      "pt": "6.2 A cadeia de suprimentos adaptativa "
     },
     {
       "id": "p0443-t0010",
       "da": "Hau L. Lee fremhævede, at de bedste forsyningskæder er kendetegnet ved tre ",
-      "en": "Hau L. Lee fremhævede, at de bedste forsyningskæder er kendetegnet ved tre ",
-      "pt": "Hau L. Lee fremhævede, at de bedste forsyningskæder er kendetegnet ved tre "
+      "en": "Hau L. Lee emphasised that the best supply chains are characterised by three ",
+      "pt": "Hau L. Lee destacou que as melhores cadeias de suprimentos são caracterizadas por três "
     },
     {
       "id": "p0443-t0011",
       "da": "egenskaber: de er agile, adaptive og alignede (Triple-A). ",
-      "en": "egenskaber: de er agile, adaptive og alignede (Triple-A). ",
-      "pt": "egenskaber: de er agile, adaptive og alignede (Triple-A). "
+      "en": "attributes: they are agile, adaptive and aligned (Triple-A). ",
+      "pt": "atributos: são ágeis, adaptativas e alinhadas (Triple-A). "
     },
     {
       "id": "p0443-t0012",
@@ -76,38 +76,38 @@ window.scmTranslation = {
     {
       "id": "p0443-t0013",
       "da": "Agilitet handler om ",
-      "en": "Agilitet handler om ",
-      "pt": "Agilitet handler om "
+      "en": "Agility is about ",
+      "pt": "A agilidade diz respeito à "
     },
     {
       "id": "p0443-t0014",
       "da": "evnen til hurtigt at reagere på kortsigtede ændringer i efterspørgsel og forsy- ",
-      "en": "evnen til hurtigt at reagere på kortsigtede ændringer i efterspørgsel og forsy- ",
-      "pt": "evnen til hurtigt at reagere på kortsigtede ændringer i efterspørgsel og forsy- "
+      "en": "the ability to respond quickly to short-term changes in demand and ",
+      "pt": "capacidade de reagir rapidamente a mudanças de curto prazo na demanda e no "
     },
     {
       "id": "p0443-t0015",
       "da": "ning. Adaptivitet handler om evnen til over tid at tilpasse forsyningskædens ",
-      "en": "ning. Adaptivitet handler om evnen til over tid at tilpasse forsyningskædens ",
-      "pt": "ning. Adaptivitet handler om evnen til over tid at tilpasse forsyningskædens "
+      "en": "supply. Adaptability concerns the ability to adapt the supply chain's ",
+      "pt": "abastecimento. A adaptabilidade diz respeito à capacidade de adaptar a estrutura da cadeia de suprimentos "
     },
     {
       "id": "p0443-t0016",
       "da": "struktur til ændringer i marked, teknologi og geopolitisk kontekst. Alignment ",
-      "en": "struktur til ændringer i marked, teknologi og geopolitisk kontekst. Alignment ",
-      "pt": "struktur til ændringer i marked, teknologi og geopolitisk kontekst. Alignment "
+      "en": "structure over time to changes in markets, technology and the geopolitical context. Alignment ",
+      "pt": "ao longo do tempo a mudanças de mercado, tecnologia e contexto geopolítico. O alinhamento "
     },
     {
       "id": "p0443-t0017",
       "da": "handler om at sikre, at aktører i forsyningskæden har incitamenter og mål, ",
-      "en": "handler om at sikre, at aktører i forsyningskæden har incitamenter og mål, ",
-      "pt": "handler om at sikre, at aktører i forsyningskæden har incitamenter og mål, "
+      "en": "means ensuring that actors in the supply chain have incentives and goals ",
+      "pt": "consiste em garantir que os atores da cadeia de suprimentos tenham incentivos e metas "
     },
     {
       "id": "p0443-t0018",
       "da": "der understøtter den fælles retning. ",
-      "en": "der understøtter den fælles retning. ",
-      "pt": "der understøtter den fælles retning. "
+      "en": "that support the common direction. ",
+      "pt": "que apoiem uma direção comum. "
     },
     {
       "id": "p0443-t0019",
@@ -118,20 +118,20 @@ window.scmTranslation = {
     {
       "id": "p0443-t0020",
       "da": "Det samlede supply chain-innovationskredsløb med de ﬁre faser og ",
-      "en": "Det samlede supply chain-innovationskredsløb med de ﬁre faser og ",
-      "pt": "Det samlede supply chain-innovationskredsløb med de ﬁre faser og "
+      "en": "The complete supply chain innovation cycle with its four phases and ",
+      "pt": "O ciclo completo de inovação da cadeia de suprimentos com suas quatro fases e "
     },
     {
       "id": "p0443-t0021",
       "da": "leveranceegenskaberne som strategisk centrum ",
-      "en": "leveranceegenskaberne som strategisk centrum ",
-      "pt": "leveranceegenskaberne som strategisk centrum "
+      "en": "delivery attributes as the strategic core ",
+      "pt": "os atributos de entrega como núcleo estratégico "
     },
     {
       "id": "p0443-t0022",
       "da": "Figur 13.15 ",
-      "en": "Figur 13.15 ",
-      "pt": "Figur 13.15 "
+      "en": "Figure 13.15 ",
+      "pt": "Figura 13.15 "
     },
     {
       "id": "p0443-t0023",
@@ -143,235 +143,235 @@ window.scmTranslation = {
       "id": "p0443-t0024",
       "da": "2. Design ",
       "en": "2. Design ",
-      "pt": "2. Design "
+      "pt": "2. Projeto "
     },
     {
       "id": "p0443-t0025",
       "da": "To-Be procesdesign ",
-      "en": "To-Be procesdesign ",
-      "pt": "To-Be procesdesign "
+      "en": "To-Be process design ",
+      "pt": "Projeto de processos To-Be "
     },
     {
       "id": "p0443-t0026",
       "da": "og innovationsvalg ",
-      "en": "og innovationsvalg ",
-      "pt": "og innovationsvalg "
+      "en": "and innovation choices ",
+      "pt": "e escolhas de inovação "
     },
     {
       "id": "p0443-t0027",
       "da": "Strategiske ",
-      "en": "Strategiske ",
-      "pt": "Strategiske "
+      "en": "Strategic ",
+      "pt": "Atributos estratégicos "
     },
     {
       "id": "p0443-t0028",
       "da": "leveranceegenskaber ",
-      "en": "leveranceegenskaber ",
-      "pt": "leveranceegenskaber "
+      "en": "delivery attributes ",
+      "pt": "de entrega "
     },
     {
       "id": "p0443-t0029",
       "da": "3. Implementering ",
-      "en": "3. Implementering ",
-      "pt": "3. Implementering "
+      "en": "3. Implementation ",
+      "pt": "3. Implementação "
     },
     {
       "id": "p0443-t0030",
       "da": "Pilot, skalering ",
-      "en": "Pilot, skalering ",
-      "pt": "Pilot, skalering "
+      "en": "Pilot, scaling ",
+      "pt": "Piloto, expansão "
     },
     {
       "id": "p0443-t0031",
       "da": "og forankring ",
-      "en": "og forankring ",
-      "pt": "og forankring "
+      "en": "and embedding ",
+      "pt": "e consolidação "
     },
     {
       "id": "p0443-t0032",
       "da": "4. Læring ",
-      "en": "4. Læring ",
-      "pt": "4. Læring "
+      "en": "4. Learning ",
+      "pt": "4. Aprendizagem "
     },
     {
       "id": "p0443-t0033",
       "da": "Erfaringsopsamling ",
-      "en": "Erfaringsopsamling ",
-      "pt": "Erfaringsopsamling "
+      "en": "Collection of lessons learned ",
+      "pt": "Coleta de aprendizados "
     },
     {
       "id": "p0443-t0034",
       "da": "og strategirevision ",
-      "en": "og strategirevision ",
-      "pt": "og strategirevision "
+      "en": "and strategy revision ",
+      "pt": "e revisão da estratégia "
     },
     {
       "id": "p0443-t0035",
       "da": "1. Analyse ",
-      "en": "1. Analyse ",
-      "pt": "1. Analyse "
+      "en": "1. Analysis ",
+      "pt": "1. Análise "
     },
     {
       "id": "p0443-t0036",
       "da": "As-Is kortlægning ",
-      "en": "As-Is kortlægning ",
-      "pt": "As-Is kortlægning "
+      "en": "As-Is mapping ",
+      "pt": "Mapeamento As-Is "
     },
     {
       "id": "p0443-t0037",
       "da": "og gap-identiﬁkation ",
-      "en": "og gap-identiﬁkation ",
-      "pt": "og gap-identiﬁkation "
+      "en": "and gap identification ",
+      "pt": "e identificação de lacunas "
     },
     {
       "id": "p0443-t0038",
       "da": "Omkostning ",
-      "en": "Omkostning ",
-      "pt": "Omkostning "
+      "en": "Cost ",
+      "pt": "Custo "
     },
     {
       "id": "p0443-t0039",
       "da": "Innovation ",
       "en": "Innovation ",
-      "pt": "Innovation "
+      "pt": "Inovação "
     },
     {
       "id": "p0443-t0040",
       "da": "Reaktionsevne ",
-      "en": "Reaktionsevne ",
-      "pt": "Reaktionsevne "
+      "en": "Responsiveness ",
+      "pt": "Capacidade de resposta "
     },
     {
       "id": "p0443-t0041",
       "da": "Bæredygtighed ",
-      "en": "Bæredygtighed ",
-      "pt": "Bæredygtighed "
+      "en": "Sustainability ",
+      "pt": "Sustentabilidade "
     },
     {
       "id": "p0443-t0042",
       "da": "Resiliens ",
-      "en": "Resiliens ",
-      "pt": "Resiliens "
+      "en": "Resilience ",
+      "pt": "Resiliência "
     },
     {
       "id": "p0443-t0043",
       "da": "Sikkerhed ",
-      "en": "Sikkerhed ",
-      "pt": "Sikkerhed "
+      "en": "Security ",
+      "pt": "Segurança "
     },
     {
       "id": "p0443-t0044",
       "da": "Agilitet ",
-      "en": "Agilitet ",
-      "pt": "Agilitet "
+      "en": "Agility ",
+      "pt": "Agilidade "
     },
     {
       "id": "p0443-t0045",
       "da": "Evnen til hurtigt at reagere ",
-      "en": "Evnen til hurtigt at reagere ",
-      "pt": "Evnen til hurtigt at reagere "
+      "en": "The ability to react quickly ",
+      "pt": "Capacidade de reagir rapidamente "
     },
     {
       "id": "p0443-t0046",
       "da": "på kortsigtede ændringer i ",
-      "en": "på kortsigtede ændringer i ",
-      "pt": "på kortsigtede ændringer i "
+      "en": "to short-term changes in ",
+      "pt": "a mudanças de curto prazo na "
     },
     {
       "id": "p0443-t0047",
       "da": "efterspørgsel og forsyning ",
-      "en": "efterspørgsel og forsyning ",
-      "pt": "efterspørgsel og forsyning "
+      "en": "demand and supply ",
+      "pt": "demanda e no abastecimento "
     },
     {
       "id": "p0443-t0048",
       "da": "Alignment ",
       "en": "Alignment ",
-      "pt": "Alignment "
+      "pt": "Alinhamento "
     },
     {
       "id": "p0443-t0049",
       "da": "Sammenfattende interesser ",
-      "en": "Sammenfattende interesser ",
-      "pt": "Sammenfattende interesser "
+      "en": "Aligning interests ",
+      "pt": "Alinhar interesses "
     },
     {
       "id": "p0443-t0050",
       "da": "og incitamenter på tværs af ",
-      "en": "og incitamenter på tværs af ",
-      "pt": "og incitamenter på tværs af "
+      "en": "and incentives across ",
+      "pt": "e incentivos entre "
     },
     {
       "id": "p0443-t0051",
       "da": "alle aktører i kæden ",
-      "en": "alle aktører i kæden ",
-      "pt": "alle aktører i kæden "
+      "en": "all actors in the chain ",
+      "pt": "todos os atores da cadeia "
     },
     {
       "id": "p0443-t0052",
       "da": "Adaptivitet ",
-      "en": "Adaptivitet ",
-      "pt": "Adaptivitet "
+      "en": "Adaptability ",
+      "pt": "Adaptabilidade "
     },
     {
       "id": "p0443-t0053",
       "da": "Evnen til over tid at tilpasse ",
-      "en": "Evnen til over tid at tilpasse ",
-      "pt": "Evnen til over tid at tilpasse "
+      "en": "The ability to adapt the ",
+      "pt": "Capacidade de adaptar a estrutura "
     },
     {
       "id": "p0443-t0054",
       "da": "forsyningskædens struktur ",
-      "en": "forsyningskædens struktur ",
-      "pt": "forsyningskædens struktur "
+      "en": "supply chain structure over time ",
+      "pt": "da cadeia de suprimentos ao longo do tempo "
     },
     {
       "id": "p0443-t0055",
       "da": "til markedet og teknologien ",
-      "en": "til markedet og teknologien ",
-      "pt": "til markedet og teknologien "
+      "en": "to markets and technology ",
+      "pt": "ao mercado e à tecnologia "
     },
     {
       "id": "p0443-t0056",
       "da": "Den adaptive ",
-      "en": "Den adaptive ",
-      "pt": "Den adaptive "
+      "en": "The adaptive ",
+      "pt": "Cadeia de suprimentos "
     },
     {
       "id": "p0443-t0057",
       "da": "forsyningskæde ",
-      "en": "forsyningskæde ",
-      "pt": "forsyningskæde "
+      "en": "supply chain ",
+      "pt": "adaptativa "
     },
     {
       "id": "p0443-t0058",
       "da": "Kombinerer strategisk valgte ",
-      "en": "Kombinerer strategisk valgte ",
-      "pt": "Kombinerer strategisk valgte "
+      "en": "Combines strategically chosen ",
+      "pt": "Combina resultados escolhidos "
     },
     {
       "id": "p0443-t0059",
       "da": "outcomes med organisatorisk ",
-      "en": "outcomes med organisatorisk ",
-      "pt": "outcomes med organisatorisk "
+      "en": "outcomes with organisational ",
+      "pt": "estrategicamente com capacidade "
     },
     {
       "id": "p0443-t0060",
       "da": "kapacitet til løbende at analysere, ",
-      "en": "kapacitet til løbende at analysere, ",
-      "pt": "kapacitet til løbende at analysere, "
+      "en": "capacity to continuously analyse, ",
+      "pt": "organizacional de analisar, redesenhar "
     },
     {
       "id": "p0443-t0061",
       "da": "redesigne og implementere ",
-      "en": "redesigne og implementere ",
-      "pt": "redesigne og implementere "
+      "en": "redesign and implement ",
+      "pt": "e implementar continuamente "
     },
     {
       "id": "p0443-t0062",
       "da": "hurtigere end konkurrenterne ",
-      "en": "hurtigere end konkurrenterne ",
-      "pt": "hurtigere end konkurrenterne "
+      "en": "faster than competitors ",
+      "pt": "mais rápido que os concorrentes "
     }
   ]
 };

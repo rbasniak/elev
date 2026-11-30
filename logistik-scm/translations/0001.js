@@ -4,14 +4,14 @@ window.scmTranslation = {
     {
       "id": "p0001-t0001",
       "da": "LOGISTIK & SUPPLY ",
-      "en": "LOGISTIK & SUPPLY ",
-      "pt": "LOGISTIK & SUPPLY "
+      "en": "LOGISTICS & SUPPLY ",
+      "pt": "LOGÍSTICA E GESTÃO DA "
     },
     {
       "id": "p0001-t0002",
       "da": "CHAIN MANAGEMENT ",
       "en": "CHAIN MANAGEMENT ",
-      "pt": "CHAIN MANAGEMENT "
+      "pt": "CADEIA DE SUPRIMENTOS "
     },
     {
       "id": "p0001-t0003",
@@ -22,8 +22,8 @@ window.scmTranslation = {
     {
       "id": "p0001-t0004",
       "da": "5. UDGAVE ",
-      "en": "5. UDGAVE ",
-      "pt": "5. UDGAVE "
+      "en": "5TH EDITION ",
+      "pt": "5ª EDIÇÃO "
     },
     {
       "id": "p0001-t0005",

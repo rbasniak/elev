@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0001",
       "da": "3.7.1  Total Cost of Ownership ",
-      "en": "3.7.1  Total Cost of Ownership ",
-      "pt": "3.7.1  Total Cost of Ownership "
+      "en": "3.7.1 Total Cost of Ownership ",
+      "pt": "3.7.1 Custo total de propriedade "
     },
     {
       "id": "p0009-t0002",
@@ -22,8 +22,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0004",
       "da": "3.7.2  Evaluering af partnerskaber ",
-      "en": "3.7.2  Evaluering af partnerskaber ",
-      "pt": "3.7.2  Evaluering af partnerskaber "
+      "en": "3.7.2 Evaluation of partnerships ",
+      "pt": "3.7.2 Avaliação de parcerias "
     },
     {
       "id": "p0009-t0005",
@@ -40,8 +40,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0007",
       "da": "4.  Indkøbsplanlægning ",
-      "en": "4.  Indkøbsplanlægning ",
-      "pt": "4.  Indkøbsplanlægning "
+      "en": "4. Procurement planning ",
+      "pt": "4. Planejamento de compras "
     },
     {
       "id": "p0009-t0008",
@@ -58,8 +58,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0010",
       "da": "4.1  Indkøb i produktionsplanlægningen ",
-      "en": "4.1  Indkøb i produktionsplanlægningen ",
-      "pt": "4.1  Indkøb i produktionsplanlægningen "
+      "en": "4.1 Procurement in production planning ",
+      "pt": "4.1 Compras no planejamento da produção "
     },
     {
       "id": "p0009-t0011",
@@ -76,8 +76,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0013",
       "da": "4.2  Indkøbskarakteristika i MRP og JIT ",
-      "en": "4.2  Indkøbskarakteristika i MRP og JIT ",
-      "pt": "4.2  Indkøbskarakteristika i MRP og JIT "
+      "en": "4.2 Procurement characteristics in MRP and JIT ",
+      "pt": "4.2 Características de compras no MRP e JIT "
     },
     {
       "id": "p0009-t0014",
@@ -94,8 +94,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0016",
       "da": "4.3  Digitalisering af indkøbsprocessen ",
-      "en": "4.3  Digitalisering af indkøbsprocessen ",
-      "pt": "4.3  Digitalisering af indkøbsprocessen "
+      "en": "4.3 Digitalisation of the procurement process ",
+      "pt": "4.3 Digitalização do processo de compras "
     },
     {
       "id": "p0009-t0017",
@@ -112,8 +112,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0019",
       "da": "4.4  Overvågning og opfølgning ",
-      "en": "4.4  Overvågning og opfølgning ",
-      "pt": "4.4  Overvågning og opfølgning "
+      "en": "4.4 Monitoring and follow-up ",
+      "pt": "4.4 Monitoramento e acompanhamento "
     },
     {
       "id": "p0009-t0020",
@@ -130,8 +130,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0022",
       "da": "5.  Bæredygtigt indkøb ",
-      "en": "5.  Bæredygtigt indkøb ",
-      "pt": "5.  Bæredygtigt indkøb "
+      "en": "5. Sustainable procurement ",
+      "pt": "5. Compras sustentáveis "
     },
     {
       "id": "p0009-t0023",
@@ -148,14 +148,14 @@ window.scmTranslation = {
     {
       "id": "p0009-t0025",
       "da": "KAPITEL 8 ",
-      "en": "KAPITEL 8 ",
-      "pt": "KAPITEL 8 "
+      "en": "CHAPTER 8 ",
+      "pt": "CAPÍTULO 8 "
     },
     {
       "id": "p0009-t0026",
       "da": "KVALITETSSTYRING                         ",
-      "en": "KVALITETSSTYRING                         ",
-      "pt": "KVALITETSSTYRING                         "
+      "en": "QUALITY MANAGEMENT                      ",
+      "pt": "GESTÃO DA QUALIDADE                      "
     },
     {
       "id": "p0009-t0027",
@@ -166,8 +166,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0028",
       "da": "1.  Kvalitetsdimensioner ",
-      "en": "1.  Kvalitetsdimensioner ",
-      "pt": "1.  Kvalitetsdimensioner "
+      "en": "1. Quality dimensions ",
+      "pt": "1. Dimensões da qualidade "
     },
     {
       "id": "p0009-t0029",
@@ -184,8 +184,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0031",
       "da": "2.  Kvalitetsmål ",
-      "en": "2.  Kvalitetsmål ",
-      "pt": "2.  Kvalitetsmål "
+      "en": "2. Quality objectives ",
+      "pt": "2. Objetivos de qualidade "
     },
     {
       "id": "p0009-t0032",
@@ -202,8 +202,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0034",
       "da": "2.1  Konstruktionskvalitet ",
-      "en": "2.1  Konstruktionskvalitet ",
-      "pt": "2.1  Konstruktionskvalitet "
+      "en": "2.1 Design quality ",
+      "pt": "2.1 Qualidade do projeto "
     },
     {
       "id": "p0009-t0035",
@@ -220,8 +220,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0037",
       "da": "2.2  Produktionskvalitet ",
-      "en": "2.2  Produktionskvalitet ",
-      "pt": "2.2  Produktionskvalitet "
+      "en": "2.2 Production quality ",
+      "pt": "2.2 Qualidade da produção "
     },
     {
       "id": "p0009-t0038",
@@ -238,8 +238,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0040",
       "da": "2.3  Salgs-/servicekvalitet ",
-      "en": "2.3  Salgs-/servicekvalitet ",
-      "pt": "2.3  Salgs-/servicekvalitet "
+      "en": "2.3 Sales/service quality ",
+      "pt": "2.3 Qualidade de vendas/serviços "
     },
     {
       "id": "p0009-t0041",
@@ -256,8 +256,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0043",
       "da": "3.  Kvalitetsomkostninger ",
-      "en": "3.  Kvalitetsomkostninger ",
-      "pt": "3.  Kvalitetsomkostninger "
+      "en": "3. Quality costs ",
+      "pt": "3. Custos da qualidade "
     },
     {
       "id": "p0009-t0044",
@@ -274,8 +274,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0046",
       "da": "3.1  Kvalitetsstyringsomkostninger ",
-      "en": "3.1  Kvalitetsstyringsomkostninger ",
-      "pt": "3.1  Kvalitetsstyringsomkostninger "
+      "en": "3.1 Quality management costs ",
+      "pt": "3.1 Custos de gestão da qualidade "
     },
     {
       "id": "p0009-t0047",
@@ -292,8 +292,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0049",
       "da": "3.2  Fejlomkostninger ",
-      "en": "3.2  Fejlomkostninger ",
-      "pt": "3.2  Fejlomkostninger "
+      "en": "3.2 Failure costs ",
+      "pt": "3.2 Custos de falhas "
     },
     {
       "id": "p0009-t0050",
@@ -310,8 +310,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0052",
       "da": "4.  Kvalitetsværktøjer ",
-      "en": "4.  Kvalitetsværktøjer ",
-      "pt": "4.  Kvalitetsværktøjer "
+      "en": "4. Quality tools ",
+      "pt": "4. Ferramentas da qualidade "
     },
     {
       "id": "p0009-t0053",
@@ -328,8 +328,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0055",
       "da": "4.1  Paretoanalyser ",
-      "en": "4.1  Paretoanalyser ",
-      "pt": "4.1  Paretoanalyser "
+      "en": "4.1 Pareto analyses ",
+      "pt": "4.1 Análises de Pareto "
     },
     {
       "id": "p0009-t0056",
@@ -346,8 +346,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0058",
       "da": "4.2  Årsag-virkningsdiagrammer",
-      "en": "4.2  Årsag-virkningsdiagrammer",
-      "pt": "4.2  Årsag-virkningsdiagrammer"
+      "en": "4.2 Cause-and-effect diagrams",
+      "pt": "4.2 Diagramas de causa e efeito"
     },
     {
       "id": "p0009-t0059",
@@ -364,8 +364,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0061",
       "da": "4.3 Tolerancer og kontrolkort ",
-      "en": "4.3 Tolerancer og kontrolkort ",
-      "pt": "4.3 Tolerancer og kontrolkort "
+      "en": "4.3 Tolerances and control charts ",
+      "pt": "4.3 Tolerâncias e cartas de controle "
     },
     {
       "id": "p0009-t0062",
@@ -382,8 +382,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0064",
       "da": "4.4  Poka-Yoke ",
-      "en": "4.4  Poka-Yoke ",
-      "pt": "4.4  Poka-Yoke "
+      "en": "4.4 Poka-Yoke ",
+      "pt": "4.4 Poka-Yoke "
     },
     {
       "id": "p0009-t0065",
@@ -400,8 +400,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0067",
       "da": "4.5  Six Sigma ",
-      "en": "4.5  Six Sigma ",
-      "pt": "4.5  Six Sigma "
+      "en": "4.5 Six Sigma ",
+      "pt": "4.5 Seis Sigma "
     },
     {
       "id": "p0009-t0068",
@@ -418,8 +418,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0070",
       "da": "4.6  Organisering og kreativitet ",
-      "en": "4.6  Organisering og kreativitet ",
-      "pt": "4.6  Organisering og kreativitet "
+      "en": "4.6 Organisation and creativity ",
+      "pt": "4.6 Organização e criatividade "
     },
     {
       "id": "p0009-t0071",
@@ -436,8 +436,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0073",
       "da": "4.7  Dokumentation ",
-      "en": "4.7  Dokumentation ",
-      "pt": "4.7  Dokumentation "
+      "en": "4.7 Documentation ",
+      "pt": "4.7 Documentação "
     },
     {
       "id": "p0009-t0074",
@@ -454,8 +454,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0076",
       "da": "4.8  Kvalitet og digitalisering ",
-      "en": "4.8  Kvalitet og digitalisering ",
-      "pt": "4.8  Kvalitet og digitalisering "
+      "en": "4.8 Quality and digitalisation ",
+      "pt": "4.8 Qualidade e digitalização "
     },
     {
       "id": "p0009-t0077",
@@ -472,8 +472,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0079",
       "da": "5.  Kvalitetssikring",
-      "en": "5.  Kvalitetssikring",
-      "pt": "5.  Kvalitetssikring"
+      "en": "5. Quality assurance",
+      "pt": "5. Garantia da qualidade"
     },
     {
       "id": "p0009-t0080",
@@ -490,8 +490,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0082",
       "da": "5.1  Audit",
-      "en": "5.1  Audit",
-      "pt": "5.1  Audit"
+      "en": "5.1 Audit",
+      "pt": "5.1 Auditoria"
     },
     {
       "id": "p0009-t0083",
@@ -508,8 +508,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0085",
       "da": "5.2  ISO 9000-standarden ",
-      "en": "5.2  ISO 9000-standarden ",
-      "pt": "5.2  ISO 9000-standarden "
+      "en": "5.2 The ISO 9000 standard ",
+      "pt": "5.2 Norma ISO 9000 "
     },
     {
       "id": "p0009-t0086",
@@ -526,8 +526,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0088",
       "da": "5.3  Implementering ",
-      "en": "5.3  Implementering ",
-      "pt": "5.3  Implementering "
+      "en": "5.3 Implementation ",
+      "pt": "5.3 Implementação "
     },
     {
       "id": "p0009-t0089",
@@ -544,14 +544,14 @@ window.scmTranslation = {
     {
       "id": "p0009-t0091",
       "da": "KAPITEL 9 ",
-      "en": "KAPITEL 9 ",
-      "pt": "KAPITEL 9 "
+      "en": "CHAPTER 9 ",
+      "pt": "CAPÍTULO 9 "
     },
     {
       "id": "p0009-t0092",
       "da": "SCM-TEKNOLOGIER OG -SYSTEMER           ",
-      "en": "SCM-TEKNOLOGIER OG -SYSTEMER           ",
-      "pt": "SCM-TEKNOLOGIER OG -SYSTEMER           "
+      "en": "SCM TECHNOLOGIES AND SYSTEMS           ",
+      "pt": "TECNOLOGIAS E SISTEMAS DE SCM           "
     },
     {
       "id": "p0009-t0093",
@@ -562,8 +562,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0094",
       "da": "1.  Fra Industri 4.0 til Industri 5.0 ",
-      "en": "1.  Fra Industri 4.0 til Industri 5.0 ",
-      "pt": "1.  Fra Industri 4.0 til Industri 5.0 "
+      "en": "1. From Industry 4.0 to Industry 5.0 ",
+      "pt": "1. Da Indústria 4.0 à Indústria 5.0 "
     },
     {
       "id": "p0009-t0095",
@@ -580,8 +580,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0097",
       "da": "1.1  Industri 4.0 ",
-      "en": "1.1  Industri 4.0 ",
-      "pt": "1.1  Industri 4.0 "
+      "en": "1.1 Industry 4.0 ",
+      "pt": "1.1 Indústria 4.0 "
     },
     {
       "id": "p0009-t0098",
@@ -598,8 +598,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0100",
       "da": "1.2  Industri 5.0 ",
-      "en": "1.2  Industri 5.0 ",
-      "pt": "1.2  Industri 5.0 "
+      "en": "1.2 Industry 5.0 ",
+      "pt": "1.2 Indústria 5.0 "
     },
     {
       "id": "p0009-t0101",
@@ -616,8 +616,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0103",
       "da": "2.  Virksomhedens interne systemer og teknologier . ",
-      "en": "2.  Virksomhedens interne systemer og teknologier . ",
-      "pt": "2.  Virksomhedens interne systemer og teknologier . "
+      "en": "2. The company's internal systems and technologies . ",
+      "pt": "2. Sistemas e tecnologias internos da empresa . "
     },
     {
       "id": "p0009-t0104",
@@ -628,8 +628,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0105",
       "da": "2.1  ERP-systemer ",
-      "en": "2.1  ERP-systemer ",
-      "pt": "2.1  ERP-systemer "
+      "en": "2.1 ERP systems ",
+      "pt": "2.1 Sistemas ERP "
     },
     {
       "id": "p0009-t0106",
@@ -646,8 +646,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0108",
       "da": "2.2  Automatisering af produktionsprocesser ",
-      "en": "2.2  Automatisering af produktionsprocesser ",
-      "pt": "2.2  Automatisering af produktionsprocesser "
+      "en": "2.2 Automation of production processes ",
+      "pt": "2.2 Automação dos processos de produção "
     },
     {
       "id": "p0009-t0109",
@@ -664,14 +664,14 @@ window.scmTranslation = {
     {
       "id": "p0009-t0111",
       "da": "2.2.1  Systemer til at understøtte design ",
-      "en": "2.2.1  Systemer til at understøtte design ",
-      "pt": "2.2.1  Systemer til at understøtte design "
+      "en": "2.2.1 Systems to support design ",
+      "pt": "2.2.1 Sistemas de apoio ao projeto "
     },
     {
       "id": "p0009-t0112",
       "da": "og produktion ",
-      "en": "og produktion ",
-      "pt": "og produktion "
+      "en": "and production ",
+      "pt": "e à produção "
     },
     {
       "id": "p0009-t0113",
@@ -688,8 +688,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0115",
       "da": "2.2.2  Teknologier til fremstilling ",
-      "en": "2.2.2  Teknologier til fremstilling ",
-      "pt": "2.2.2  Teknologier til fremstilling "
+      "en": "2.2.2 Manufacturing technologies ",
+      "pt": "2.2.2 Tecnologias de fabricação "
     },
     {
       "id": "p0009-t0116",
@@ -706,8 +706,8 @@ window.scmTranslation = {
     {
       "id": "p0009-t0118",
       "da": "3.  Interorganisatoriske systemer ",
-      "en": "3.  Interorganisatoriske systemer ",
-      "pt": "3.  Interorganisatoriske systemer "
+      "en": "3. Interorganisational systems ",
+      "pt": "3. Sistemas interorganizacionais "
     },
     {
       "id": "p0009-t0119",

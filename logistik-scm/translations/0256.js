@@ -10,44 +10,44 @@ window.scmTranslation = {
     {
       "id": "p0256-t0002",
       "da": "· Kvalitetsstyring · Kapitel 8 ",
-      "en": "· Kvalitetsstyring · Kapitel 8 ",
-      "pt": "· Kvalitetsstyring · Kapitel 8 "
+      "en": "· Quality management · Chapter 8 ",
+      "pt": "· Gestão da qualidade · Capítulo 8 "
     },
     {
       "id": "p0256-t0003",
       "da": "Figur 8.1 viser, at det fysiske produkt er omgivet af flere subjektive forhold, ",
-      "en": "Figur 8.1 viser, at det fysiske produkt er omgivet af flere subjektive forhold, ",
-      "pt": "Figur 8.1 viser, at det fysiske produkt er omgivet af flere subjektive forhold, "
+      "en": "Figure 8.1 shows that the physical product is surrounded by several subjective factors ",
+      "pt": "A Figura 8.1 mostra que o produto físico é cercado por diversos fatores subjetivos "
     },
     {
       "id": "p0256-t0004",
       "da": "som kan være af afgørende betydning for kundens valg af leverandør. I nogle ",
-      "en": "som kan være af afgørende betydning for kundens valg af leverandør. I nogle ",
-      "pt": "som kan være af afgørende betydning for kundens valg af leverandør. I nogle "
+      "en": "that can be decisive for the customer's choice of supplier. In some ",
+      "pt": "que podem ser decisivos para a escolha do fornecedor pelo cliente. Em alguns "
     },
     {
       "id": "p0256-t0005",
       "da": "tilfælde kan design være det væsentligste kriterium og betyde mere end pro- ",
-      "en": "tilfælde kan design være det væsentligste kriterium og betyde mere end pro- ",
-      "pt": "tilfælde kan design være det væsentligste kriterium og betyde mere end pro- "
+      "en": "cases, design can be the most important criterion and matter more than the ",
+      "pt": "casos, o design pode ser o critério mais importante e ter mais peso do que as "
     },
     {
       "id": "p0256-t0006",
       "da": "duktets tekniske egenskaber. Dette gælder f.eks. i stor udstrækning for et pro- ",
-      "en": "duktets tekniske egenskaber. Dette gælder f.eks. i stor udstrækning for et pro- ",
-      "pt": "duktets tekniske egenskaber. Dette gælder f.eks. i stor udstrækning for et pro- "
+      "en": "product's technical characteristics. This applies to a large extent, for example, to a ",
+      "pt": "características técnicas do produto. Isso se aplica em grande medida, por exemplo, a um "
     },
     {
       "id": "p0256-t0007",
       "da": "dukt fra B&O. I de senere år har kunder desuden lagt betydelig mere vægt på ",
-      "en": "dukt fra B&O. I de senere år har kunder desuden lagt betydelig mere vægt på ",
-      "pt": "dukt fra B&O. I de senere år har kunder desuden lagt betydelig mere vægt på "
+      "en": "product from B&O. In recent years, customers have also placed considerably more emphasis on ",
+      "pt": "produto da B&O. Nos últimos anos, os clientes também passaram a dar muito mais importância à "
     },
     {
       "id": "p0256-t0008",
       "da": "bæredygtighed, dvs. om produkter forårsager forurening, udleder meget CO ",
-      "en": "bæredygtighed, dvs. om produkter forårsager forurening, udleder meget CO ",
-      "pt": "bæredygtighed, dvs. om produkter forårsager forurening, udleder meget CO "
+      "en": "sustainability, i.e. whether products cause pollution, emit a lot of CO ",
+      "pt": "sustentabilidade, isto é, se os produtos causam poluição, emitem muito CO "
     },
     {
       "id": "p0256-t0009",
@@ -64,14 +64,14 @@ window.scmTranslation = {
     {
       "id": "p0256-t0011",
       "da": "er produceret af børn i udviklingslande etc. ",
-      "en": "er produceret af børn i udviklingslande etc. ",
-      "pt": "er produceret af børn i udviklingslande etc. "
+      "en": "are produced by children in developing countries, etc. ",
+      "pt": "são produzidos por crianças em países em desenvolvimento etc. "
     },
     {
       "id": "p0256-t0012",
       "da": "Kvaliteten af et produkt kan fastlægges på baggrund af otte dimensioner. ",
-      "en": "Kvaliteten af et produkt kan fastlægges på baggrund af otte dimensioner. ",
-      "pt": "Kvaliteten af et produkt kan fastlægges på baggrund af otte dimensioner. "
+      "en": "A product's quality can be determined based on eight dimensions. ",
+      "pt": "A qualidade de um produto pode ser determinada com base em oito dimensões. "
     },
     {
       "id": "p0256-t0013",
@@ -82,26 +82,26 @@ window.scmTranslation = {
     {
       "id": "p0256-t0014",
       "da": "Figur 8.2 viser et eksempel på anvendelse af disse kvalitetsdimensioner for ",
-      "en": "Figur 8.2 viser et eksempel på anvendelse af disse kvalitetsdimensioner for ",
-      "pt": "Figur 8.2 viser et eksempel på anvendelse af disse kvalitetsdimensioner for "
+      "en": "Figure 8.2 shows an example of applying these quality dimensions to ",
+      "pt": "A Figura 8.2 mostra um exemplo da aplicação dessas dimensões da qualidade a "
     },
     {
       "id": "p0256-t0015",
       "da": "henholdsvis en bil og en smartphone. ",
-      "en": "henholdsvis en bil og en smartphone. ",
-      "pt": "henholdsvis en bil og en smartphone. "
+      "en": "a car and a smartphone, respectively. ",
+      "pt": "um automóvel e um smartphone, respectivamente. "
     },
     {
       "id": "p0256-t0016",
       "da": "Figur 8.2 ",
-      "en": "Figur 8.2 ",
-      "pt": "Figur 8.2 "
+      "en": "Figure 8.2 ",
+      "pt": "Figura 8.2 "
     },
     {
       "id": "p0256-t0017",
       "da": "Eksempel på kvalitetsdimensioner for en bil og en smartphone ",
-      "en": "Eksempel på kvalitetsdimensioner for en bil og en smartphone ",
-      "pt": "Eksempel på kvalitetsdimensioner for en bil og en smartphone "
+      "en": "Example of quality dimensions for a car and a smartphone ",
+      "pt": "Exemplo de dimensões da qualidade para um automóvel e um smartphone "
     },
     {
       "id": "p0256-t0018",
@@ -112,14 +112,14 @@ window.scmTranslation = {
     {
       "id": "p0256-t0019",
       "da": "Kvalitetsdimensioner ",
-      "en": "Kvalitetsdimensioner ",
-      "pt": "Kvalitetsdimensioner "
+      "en": "Quality dimensions ",
+      "pt": "Dimensões da qualidade "
     },
     {
       "id": "p0256-t0020",
       "da": "Bil ",
-      "en": "Bil ",
-      "pt": "Bil "
+      "en": "Car ",
+      "pt": "Automóvel "
     },
     {
       "id": "p0256-t0021",
@@ -130,212 +130,212 @@ window.scmTranslation = {
     {
       "id": "p0256-t0022",
       "da": "Hvilke basisydelser indehol- ",
-      "en": "Hvilke basisydelser indehol- ",
-      "pt": "Hvilke basisydelser indehol- "
+      "en": "What basic functions does ",
+      "pt": "Quais funções básicas "
     },
     {
       "id": "p0256-t0023",
       "da": "der produktet? ",
-      "en": "der produktet? ",
-      "pt": "der produktet? "
+      "en": "the product offer? ",
+      "pt": "o produto oferece? "
     },
     {
       "id": "p0256-t0024",
       "da": "Antal passagerer, top-hastighed, ",
-      "en": "Antal passagerer, top-hastighed, ",
-      "pt": "Antal passagerer, top-hastighed, "
+      "en": "Number of passengers, top speed, ",
+      "pt": "Número de passageiros, velocidade máxima, "
     },
     {
       "id": "p0256-t0025",
       "da": "acceleration, sikkerhed ",
-      "en": "acceleration, sikkerhed ",
-      "pt": "acceleration, sikkerhed "
+      "en": "acceleration, safety ",
+      "pt": "aceleração, segurança "
     },
     {
       "id": "p0256-t0026",
       "da": "Hurtighed, hukommelse, lav ",
-      "en": "Hurtighed, hukommelse, lav ",
-      "pt": "Hurtighed, hukommelse, lav "
+      "en": "Speed, memory, low ",
+      "pt": "Velocidade, memória, baixo "
     },
     {
       "id": "p0256-t0027",
       "da": "vægt, kamera ",
-      "en": "vægt, kamera ",
-      "pt": "vægt, kamera "
+      "en": "weight, camera ",
+      "pt": "peso, câmera "
     },
     {
       "id": "p0256-t0028",
       "da": "Hvilke ekstra features har ",
-      "en": "Hvilke ekstra features har ",
-      "pt": "Hvilke ekstra features har "
+      "en": "What additional features does ",
+      "pt": "Quais recursos adicionais "
     },
     {
       "id": "p0256-t0029",
       "da": "produktet? ",
-      "en": "produktet? ",
-      "pt": "produktet? "
+      "en": "the product have? ",
+      "pt": "o produto possui? "
     },
     {
       "id": "p0256-t0030",
       "da": "Aircondition, varme i sæder, ",
-      "en": "Aircondition, varme i sæder, ",
-      "pt": "Aircondition, varme i sæder, "
+      "en": "Air conditioning, heated seats, ",
+      "pt": "Ar-condicionado, bancos aquecidos, "
     },
     {
       "id": "p0256-t0031",
       "da": "sensorer, bak-kamera ",
-      "en": "sensorer, bak-kamera ",
-      "pt": "sensorer, bak-kamera "
+      "en": "sensors, reversing camera ",
+      "pt": "sensores, câmera de ré "
     },
     {
       "id": "p0256-t0032",
       "da": "Lang batteritid, høj kamera- ",
-      "en": "Lang batteritid, høj kamera- ",
-      "pt": "Lang batteritid, høj kamera- "
+      "en": "Long battery life, high camera ",
+      "pt": "Bateria de longa duração, alta resolução "
     },
     {
       "id": "p0256-t0033",
       "da": "opløsning, skærmstørrelse ",
-      "en": "opløsning, skærmstørrelse ",
-      "pt": "opløsning, skærmstørrelse "
+      "en": "resolution, screen size ",
+      "pt": "da câmera, tamanho da tela "
     },
     {
       "id": "p0256-t0034",
       "da": "Hvor pålideligt er produktet? ",
-      "en": "Hvor pålideligt er produktet? ",
-      "pt": "Hvor pålideligt er produktet? "
+      "en": "How reliable is the product? ",
+      "pt": "Quão confiável é o produto? "
     },
     {
       "id": "p0256-t0035",
       "da": "Antal km mellem servicebesøg ",
-      "en": "Antal km mellem servicebesøg ",
-      "pt": "Antal km mellem servicebesøg "
+      "en": "Number of km between service visits ",
+      "pt": "Número de quilômetros entre revisões "
     },
     {
       "id": "p0256-t0036",
       "da": "Starter den hver gang? ",
-      "en": "Starter den hver gang? ",
-      "pt": "Starter den hver gang? "
+      "en": "Does it start every time? ",
+      "pt": "Liga todas as vezes? "
     },
     {
       "id": "p0256-t0037",
       "da": "Hvor lang er produktets ",
-      "en": "Hvor lang er produktets ",
-      "pt": "Hvor lang er produktets "
+      "en": "How long is the product's ",
+      "pt": "Qual é a vida útil "
     },
     {
       "id": "p0256-t0038",
       "da": "levetid? ",
-      "en": "levetid? ",
-      "pt": "levetid? "
+      "en": "service life? ",
+      "pt": "do produto? "
     },
     {
       "id": "p0256-t0039",
       "da": "Rustgaranti ",
-      "en": "Rustgaranti ",
-      "pt": "Rustgaranti "
+      "en": "Corrosion warranty ",
+      "pt": "Garantia contra corrosão "
     },
     {
       "id": "p0256-t0040",
       "da": "Garantiperiode ",
-      "en": "Garantiperiode ",
-      "pt": "Garantiperiode "
+      "en": "Warranty period ",
+      "pt": "Período de garantia "
     },
     {
       "id": "p0256-t0041",
       "da": "Overholder produktet de ",
-      "en": "Overholder produktet de ",
-      "pt": "Overholder produktet de "
+      "en": "Does the product meet the ",
+      "pt": "O produto atende às "
     },
     {
       "id": "p0256-t0042",
       "da": "angivne speciﬁkationer? ",
-      "en": "angivne speciﬁkationer? ",
-      "pt": "angivne speciﬁkationer? "
+      "en": "specified requirements? ",
+      "pt": "especificações indicadas? "
     },
     {
       "id": "p0256-t0043",
       "da": "Antal funktioner i forhold til ",
-      "en": "Antal funktioner i forhold til ",
-      "pt": "Antal funktioner i forhold til "
+      "en": "Number of functions relative to ",
+      "pt": "Número de funções em relação aos "
     },
     {
       "id": "p0256-t0044",
       "da": "kendte standarder ",
-      "en": "kendte standarder ",
-      "pt": "kendte standarder "
+      "en": "known standards ",
+      "pt": "padrões conhecidos "
     },
     {
       "id": "p0256-t0045",
       "da": "Antal funktioner i forhold til ",
-      "en": "Antal funktioner i forhold til ",
-      "pt": "Antal funktioner i forhold til "
+      "en": "Number of functions relative to ",
+      "pt": "Número de funções em relação aos "
     },
     {
       "id": "p0256-t0046",
       "da": "kendte standarder ",
-      "en": "kendte standarder ",
-      "pt": "kendte standarder "
+      "en": "known standards ",
+      "pt": "padrões conhecidos "
     },
     {
       "id": "p0256-t0047",
       "da": "Opfattes produktet æstetisk? ",
-      "en": "Opfattes produktet æstetisk? ",
-      "pt": "Opfattes produktet æstetisk? "
+      "en": "Is the product perceived as aesthetically pleasing? ",
+      "pt": "O produto é percebido como esteticamente agradável? "
     },
     {
       "id": "p0256-t0048",
       "da": "Design, farve, ﬁnish ",
-      "en": "Design, farve, ﬁnish ",
-      "pt": "Design, farve, ﬁnish "
+      "en": "Design, colour, finish ",
+      "pt": "Design, cor, acabamento "
     },
     {
       "id": "p0256-t0049",
       "da": "Design, farve, ﬁnish ",
-      "en": "Design, farve, ﬁnish ",
-      "pt": "Design, farve, ﬁnish "
+      "en": "Design, colour, finish ",
+      "pt": "Design, cor, acabamento "
     },
     {
       "id": "p0256-t0050",
       "da": "Hvor god en service tilbydes? ",
-      "en": "Hvor god en service tilbydes? ",
-      "pt": "Hvor god en service tilbydes? "
+      "en": "How good is the service offered? ",
+      "pt": "Qual é a qualidade do serviço oferecido? "
     },
     {
       "id": "p0256-t0051",
       "da": "Serviceomkostninger, lånebil, ",
-      "en": "Serviceomkostninger, lånebil, ",
-      "pt": "Serviceomkostninger, lånebil, "
+      "en": "Service costs, courtesy car, ",
+      "pt": "Custos de manutenção, carro reserva, "
     },
     {
       "id": "p0256-t0052",
       "da": "forsikringer ",
-      "en": "forsikringer ",
-      "pt": "forsikringer "
+      "en": "insurance ",
+      "pt": "seguros "
     },
     {
       "id": "p0256-t0053",
       "da": "Hotline, forsikringer ",
-      "en": "Hotline, forsikringer ",
-      "pt": "Hotline, forsikringer "
+      "en": "Hotline, insurance ",
+      "pt": "Central de atendimento, seguros "
     },
     {
       "id": "p0256-t0054",
       "da": "Har produktet et godt image? ",
-      "en": "Har produktet et godt image? ",
-      "pt": "Har produktet et godt image? "
+      "en": "Does the product have a good image? ",
+      "pt": "O produto tem uma boa imagem? "
     },
     {
       "id": "p0256-t0055",
       "da": "Brugtvogn eller ny ",
-      "en": "Brugtvogn eller ny ",
-      "pt": "Brugtvogn eller ny "
+      "en": "Used car or new ",
+      "pt": "Automóvel usado ou novo "
     },
     {
       "id": "p0256-t0056",
       "da": "Mærkevare eller discount ",
-      "en": "Mærkevare eller discount ",
-      "pt": "Mærkevare eller discount "
+      "en": "Branded or discount product ",
+      "pt": "Produto de marca ou econômico "
     },
     {
       "id": "p0256-t0057",
@@ -346,26 +346,26 @@ window.scmTranslation = {
     {
       "id": "p0256-t0058",
       "da": "Inspireret af Garvin, D.: Competing on the Eight Dimensions of Quality, Harvard Business Review, ",
-      "en": "Inspireret af Garvin, D.: Competing on the Eight Dimensions of Quality, Harvard Business Review, ",
-      "pt": "Inspireret af Garvin, D.: Competing on the Eight Dimensions of Quality, Harvard Business Review, "
+      "en": "Inspired by Garvin, D.: Competing on the Eight Dimensions of Quality, Harvard Business Review, ",
+      "pt": "Inspirado em Garvin, D.: Competing on the Eight Dimensions of Quality, Harvard Business Review, "
     },
     {
       "id": "p0256-t0059",
       "da": "65, No. 6, 1987. ",
       "en": "65, No. 6, 1987. ",
-      "pt": "65, No. 6, 1987. "
+      "pt": "65, nº 6, 1987. "
     },
     {
       "id": "p0256-t0060",
       "da": "Forskellige kvalitetsdimensioner ",
-      "en": "Forskellige kvalitetsdimensioner ",
-      "pt": "Forskellige kvalitetsdimensioner "
+      "en": "Different quality dimensions ",
+      "pt": "Diferentes dimensões da qualidade "
     },
     {
       "id": "p0256-t0061",
       "da": "Figur 8.1 ",
-      "en": "Figur 8.1 ",
-      "pt": "Figur 8.1 "
+      "en": "Figure 8.1 ",
+      "pt": "Figura 8.1 "
     },
     {
       "id": "p0256-t0062",
@@ -376,44 +376,44 @@ window.scmTranslation = {
     {
       "id": "p0256-t0063",
       "da": "Produkt ",
-      "en": "Produkt ",
-      "pt": "Produkt "
+      "en": "Product ",
+      "pt": "Produto "
     },
     {
       "id": "p0256-t0064",
       "da": "Rådgivning ",
-      "en": "Rådgivning ",
-      "pt": "Rådgivning "
+      "en": "Advice ",
+      "pt": "Orientação "
     },
     {
       "id": "p0256-t0065",
       "da": "Garanti ",
-      "en": "Garanti ",
-      "pt": "Garanti "
+      "en": "Warranty ",
+      "pt": "Garantia "
     },
     {
       "id": "p0256-t0066",
       "da": "Installation ",
       "en": "Installation ",
-      "pt": "Installation "
+      "pt": "Instalação "
     },
     {
       "id": "p0256-t0067",
       "da": "Pris ",
-      "en": "Pris ",
-      "pt": "Pris "
+      "en": "Price ",
+      "pt": "Preço "
     },
     {
       "id": "p0256-t0068",
       "da": "Service ",
       "en": "Service ",
-      "pt": "Service "
+      "pt": "Serviço "
     },
     {
       "id": "p0256-t0069",
       "da": "Miljø ",
-      "en": "Miljø ",
-      "pt": "Miljø "
+      "en": "Environment ",
+      "pt": "Meio ambiente "
     },
     {
       "id": "p0256-t0070",
@@ -424,20 +424,20 @@ window.scmTranslation = {
     {
       "id": "p0256-t0071",
       "da": "Reservedele ",
-      "en": "Reservedele ",
-      "pt": "Reservedele "
+      "en": "Spare parts ",
+      "pt": "Peças de reposição "
     },
     {
       "id": "p0256-t0072",
       "da": "Pålidelighed ",
-      "en": "Pålidelighed ",
-      "pt": "Pålidelighed "
+      "en": "Reliability ",
+      "pt": "Confiabilidade "
     },
     {
       "id": "p0256-t0073",
       "da": "Leveringstid ",
-      "en": "Leveringstid ",
-      "pt": "Leveringstid "
+      "en": "Lead time ",
+      "pt": "Prazo de entrega "
     }
   ]
 };

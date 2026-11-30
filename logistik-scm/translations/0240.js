@@ -10,74 +10,74 @@ window.scmTranslation = {
     {
       "id": "p0240-t0002",
       "da": "· Indkøbsstyring · Kapitel 7 ",
-      "en": "· Indkøbsstyring · Kapitel 7 ",
-      "pt": "· Indkøbsstyring · Kapitel 7 "
+      "en": "· Procurement management · Chapter 7 ",
+      "pt": "· Gestão de compras · Capítulo 7 "
     },
     {
       "id": "p0240-t0003",
       "da": "Indkøbsfunktionen kan således lede relationer til virksomhedens leverandø- ",
-      "en": "Indkøbsfunktionen kan således lede relationer til virksomhedens leverandø- ",
-      "pt": "Indkøbsfunktionen kan således lede relationer til virksomhedens leverandø- "
+      "en": "The procurement function can thus manage relationships with the company's suppliers ",
+      "pt": "Assim, a função de compras pode administrar os relacionamentos com os fornecedores da empresa "
     },
     {
       "id": "p0240-t0004",
       "da": "rer ved at udarbejde handlingsplaner, der transformerer aktuelle relationer ",
-      "en": "rer ved at udarbejde handlingsplaner, der transformerer aktuelle relationer ",
-      "pt": "rer ved at udarbejde handlingsplaner, der transformerer aktuelle relationer "
+      "en": "by developing action plans that transform current relationships ",
+      "pt": "elaborando planos de ação que transformem os relacionamentos atuais "
     },
     {
       "id": "p0240-t0005",
       "da": "til ideale relationer ved at flytte relationer mellem cellerne i figur 7.15. Såle- ",
-      "en": "til ideale relationer ved at flytte relationer mellem cellerne i figur 7.15. Såle- ",
-      "pt": "til ideale relationer ved at flytte relationer mellem cellerne i figur 7.15. Såle- "
+      "en": "into ideal relationships by moving relationships between the cells in Figure 7.15. ",
+      "pt": "em relacionamentos ideais, deslocando-os entre as células da Figura 7.15. "
     },
     {
       "id": "p0240-t0006",
       "da": "des opnås den rigtige kombination af leverandørens attraktivitet og styrken i ",
-      "en": "des opnås den rigtige kombination af leverandørens attraktivitet og styrken i ",
-      "pt": "des opnås den rigtige kombination af leverandørens attraktivitet og styrken i "
+      "en": "This achieves the right combination of supplier attractiveness and relationship ",
+      "pt": "Assim, obtém-se a combinação adequada entre a atratividade do fornecedor, a força "
     },
     {
       "id": "p0240-t0007",
       "da": "relationen samt de ressourcer, der allokeres til relationen. ",
-      "en": "relationen samt de ressourcer, der allokeres til relationen. ",
-      "pt": "relationen samt de ressourcer, der allokeres til relationen. "
+      "en": "strength, as well as the resources allocated to the relationship. ",
+      "pt": "do relacionamento e os recursos alocados ao relacionamento. "
     },
     {
       "id": "p0240-t0008",
       "da": "35 Leverandørvalg og kontraktindgåelse ",
-      "en": "35 Leverandørvalg og kontraktindgåelse ",
-      "pt": "35 Leverandørvalg og kontraktindgåelse "
+      "en": "3.5 Supplier selection and contract conclusion ",
+      "pt": "3.5 Seleção de fornecedores e celebração de contratos "
     },
     {
       "id": "p0240-t0009",
       "da": "Når indkøbsfunktionen skal vælge leverandør, kan der indgå mange kriterier. ",
-      "en": "Når indkøbsfunktionen skal vælge leverandør, kan der indgå mange kriterier. ",
-      "pt": "Når indkøbsfunktionen skal vælge leverandør, kan der indgå mange kriterier. "
+      "en": "When the procurement function needs to choose a supplier, many criteria can be involved. ",
+      "pt": "Quando a função de compras precisa escolher um fornecedor, muitos critérios podem ser considerados. "
     },
     {
       "id": "p0240-t0010",
       "da": "Disse vil naturligvis være virksomhedsspecifikke og forskellige afhængig af, ",
-      "en": "Disse vil naturligvis være virksomhedsspecifikke og forskellige afhængig af, ",
-      "pt": "Disse vil naturligvis være virksomhedsspecifikke og forskellige afhængig af, "
+      "en": "These will naturally be company-specific and differ depending on ",
+      "pt": "Eles serão naturalmente específicos da empresa e diferirão dependendo "
     },
     {
       "id": "p0240-t0011",
       "da": "hvilke relationstyper, der er tale om. I figur 7.16 er opstillet en checkliste over ",
-      "en": "hvilke relationstyper, der er tale om. I figur 7.16 er opstillet en checkliste over ",
-      "pt": "hvilke relationstyper, der er tale om. I figur 7.16 er opstillet en checkliste over "
+      "en": "the types of relationships involved. Figure 7.16 provides a checklist of ",
+      "pt": "dos tipos de relacionamento em questão. A Figura 7.16 apresenta uma lista de verificação de "
     },
     {
       "id": "p0240-t0012",
       "da": "nogle centrale og generelle faktorer, der også kan dække over valg af leveran- ",
-      "en": "nogle centrale og generelle faktorer, der også kan dække over valg af leveran- ",
-      "pt": "nogle centrale og generelle faktorer, der også kan dække over valg af leveran- "
+      "en": "some key and general factors that can also apply to selecting suppliers for ",
+      "pt": "alguns fatores gerais e importantes que também podem abranger a seleção de fornecedores para "
     },
     {
       "id": "p0240-t0013",
       "da": "dører til at indgå i et fremtidigt partnerskab. ",
-      "en": "dører til at indgå i et fremtidigt partnerskab. ",
-      "pt": "dører til at indgå i et fremtidigt partnerskab. "
+      "en": "a future partnership. ",
+      "pt": "uma futura parceria. "
     },
     {
       "id": "p0240-t0014",
@@ -88,14 +88,14 @@ window.scmTranslation = {
     {
       "id": "p0240-t0015",
       "da": "Figur 7.16 ",
-      "en": "Figur 7.16 ",
-      "pt": "Figur 7.16 "
+      "en": "Figure 7.16 ",
+      "pt": "Figura 7.16 "
     },
     {
       "id": "p0240-t0016",
       "da": "Checkliste ved valg af ny leverandør ",
-      "en": "Checkliste ved valg af ny leverandør ",
-      "pt": "Checkliste ved valg af ny leverandør "
+      "en": "Checklist for selecting a new supplier ",
+      "pt": "Lista de verificação para a seleção de um novo fornecedor "
     },
     {
       "id": "p0240-t0017",
@@ -106,14 +106,14 @@ window.scmTranslation = {
     {
       "id": "p0240-t0018",
       "da": "Ledelse og medarbejdere ",
-      "en": "Ledelse og medarbejdere ",
-      "pt": "Ledelse og medarbejdere "
+      "en": "Management and employees ",
+      "pt": "Gestão e funcionários "
     },
     {
       "id": "p0240-t0019",
       "da": "Præstationer ",
-      "en": "Præstationer ",
-      "pt": "Præstationer "
+      "en": "Performance ",
+      "pt": "Desempenho "
     },
     {
       "id": "p0240-t0020",
@@ -124,8 +124,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0021",
       "da": "Ledelseserfaring ",
-      "en": "Ledelseserfaring ",
-      "pt": "Ledelseserfaring "
+      "en": "Management experience ",
+      "pt": "Experiência gerencial "
     },
     {
       "id": "p0240-t0022",
@@ -136,8 +136,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0023",
       "da": "Strategier ",
-      "en": "Strategier ",
-      "pt": "Strategier "
+      "en": "Strategies ",
+      "pt": "Estratégias "
     },
     {
       "id": "p0240-t0024",
@@ -148,8 +148,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0025",
       "da": "Kulturelle forskelle ",
-      "en": "Kulturelle forskelle ",
-      "pt": "Kulturelle forskelle "
+      "en": "Cultural differences ",
+      "pt": "Diferenças culturais "
     },
     {
       "id": "p0240-t0026",
@@ -160,8 +160,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0027",
       "da": "Viden og erfaring ",
-      "en": "Viden og erfaring ",
-      "pt": "Viden og erfaring "
+      "en": "Knowledge and experience ",
+      "pt": "Conhecimento e experiência "
     },
     {
       "id": "p0240-t0028",
@@ -172,8 +172,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0029",
       "da": "Styringssystemer ",
-      "en": "Styringssystemer ",
-      "pt": "Styringssystemer "
+      "en": "Management systems ",
+      "pt": "Sistemas de gestão "
     },
     {
       "id": "p0240-t0030",
@@ -184,8 +184,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0031",
       "da": "Indstillinger til samarbejde ",
-      "en": "Indstillinger til samarbejde ",
-      "pt": "Indstillinger til samarbejde "
+      "en": "Attitudes towards cooperation ",
+      "pt": "Atitudes em relação à colaboração "
     },
     {
       "id": "p0240-t0032",
@@ -197,7 +197,7 @@ window.scmTranslation = {
       "id": "p0240-t0033",
       "da": "Motivation ",
       "en": "Motivation ",
-      "pt": "Motivation "
+      "pt": "Motivação "
     },
     {
       "id": "p0240-t0034",
@@ -208,8 +208,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0035",
       "da": "Fleksibilitet ",
-      "en": "Fleksibilitet ",
-      "pt": "Fleksibilitet "
+      "en": "Flexibility ",
+      "pt": "Flexibilidade "
     },
     {
       "id": "p0240-t0036",
@@ -220,8 +220,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0037",
       "da": "Ejerforhold ",
-      "en": "Ejerforhold ",
-      "pt": "Ejerforhold "
+      "en": "Ownership structure ",
+      "pt": "Estrutura societária "
     },
     {
       "id": "p0240-t0038",
@@ -233,7 +233,7 @@ window.scmTranslation = {
       "id": "p0240-t0039",
       "da": "Image ",
       "en": "Image ",
-      "pt": "Image "
+      "pt": "Imagem "
     },
     {
       "id": "p0240-t0040",
@@ -244,8 +244,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0041",
       "da": "Leveringstid ",
-      "en": "Leveringstid ",
-      "pt": "Leveringstid "
+      "en": "Lead time ",
+      "pt": "Prazo de entrega "
     },
     {
       "id": "p0240-t0042",
@@ -256,8 +256,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0043",
       "da": "Pålidelighed ",
-      "en": "Pålidelighed ",
-      "pt": "Pålidelighed "
+      "en": "Reliability ",
+      "pt": "Confiabilidade "
     },
     {
       "id": "p0240-t0044",
@@ -268,8 +268,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0045",
       "da": "Kvalitet ",
-      "en": "Kvalitet ",
-      "pt": "Kvalitet "
+      "en": "Quality ",
+      "pt": "Qualidade "
     },
     {
       "id": "p0240-t0046",
@@ -280,20 +280,20 @@ window.scmTranslation = {
     {
       "id": "p0240-t0047",
       "da": "Pris ",
-      "en": "Pris ",
-      "pt": "Pris "
+      "en": "Price ",
+      "pt": "Preço "
     },
     {
       "id": "p0240-t0048",
       "da": "Finansielle og økonomiske faktorer ",
-      "en": "Finansielle og økonomiske faktorer ",
-      "pt": "Finansielle og økonomiske faktorer "
+      "en": "Financial and economic factors ",
+      "pt": "Fatores financeiros e econômicos "
     },
     {
       "id": "p0240-t0049",
       "da": "Teknologiske faktorer ",
-      "en": "Teknologiske faktorer ",
-      "pt": "Teknologiske faktorer "
+      "en": "Technological factors ",
+      "pt": "Fatores tecnológicos "
     },
     {
       "id": "p0240-t0050",
@@ -304,8 +304,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0051",
       "da": "Risiko ",
-      "en": "Risiko ",
-      "pt": "Risiko "
+      "en": "Risk ",
+      "pt": "Risco "
     },
     {
       "id": "p0240-t0052",
@@ -316,8 +316,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0053",
       "da": "Afkastningsgrad ",
-      "en": "Afkastningsgrad ",
-      "pt": "Afkastningsgrad "
+      "en": "Return on assets ",
+      "pt": "Retorno sobre os ativos "
     },
     {
       "id": "p0240-t0054",
@@ -328,8 +328,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0055",
       "da": "Egenkapital ",
-      "en": "Egenkapital ",
-      "pt": "Egenkapital "
+      "en": "Equity ",
+      "pt": "Patrimônio líquido "
     },
     {
       "id": "p0240-t0056",
@@ -340,8 +340,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0057",
       "da": "Omkostningsstruktur ",
-      "en": "Omkostningsstruktur ",
-      "pt": "Omkostningsstruktur "
+      "en": "Cost structure ",
+      "pt": "Estrutura de custos "
     },
     {
       "id": "p0240-t0058",
@@ -352,8 +352,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0059",
       "da": "Kapabiliteter ",
-      "en": "Kapabiliteter ",
-      "pt": "Kapabiliteter "
+      "en": "Capabilities ",
+      "pt": "Capacidades "
     },
     {
       "id": "p0240-t0060",
@@ -376,8 +376,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0063",
       "da": "Udstyr ",
-      "en": "Udstyr ",
-      "pt": "Udstyr "
+      "en": "Equipment ",
+      "pt": "Equipamentos "
     },
     {
       "id": "p0240-t0064",
@@ -388,8 +388,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0065",
       "da": "Patenter ",
-      "en": "Patenter ",
-      "pt": "Patenter "
+      "en": "Patents ",
+      "pt": "Patentes "
     },
     {
       "id": "p0240-t0066",
@@ -400,8 +400,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0067",
       "da": "Informationsteknologi ",
-      "en": "Informationsteknologi ",
-      "pt": "Informationsteknologi "
+      "en": "Information technology ",
+      "pt": "Tecnologia da informação "
     },
     {
       "id": "p0240-t0068",
@@ -413,13 +413,13 @@ window.scmTranslation = {
       "id": "p0240-t0069",
       "da": "Innovation ",
       "en": "Innovation ",
-      "pt": "Innovation "
+      "pt": "Inovação "
     },
     {
       "id": "p0240-t0070",
       "da": "ESG og bæredygtighed ",
-      "en": "ESG og bæredygtighed ",
-      "pt": "ESG og bæredygtighed "
+      "en": "ESG and sustainability ",
+      "pt": "ESG e sustentabilidade "
     },
     {
       "id": "p0240-t0071",
@@ -430,8 +430,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0072",
       "da": "Miljøcertificeringer (f.eks. ISO 14001) ",
-      "en": "Miljøcertificeringer (f.eks. ISO 14001) ",
-      "pt": "Miljøcertificeringer (f.eks. ISO 14001) "
+      "en": "Environmental certifications (e.g. ISO 14001) ",
+      "pt": "Certificações ambientais (por exemplo, ISO 14001) "
     },
     {
       "id": "p0240-t0073",
@@ -454,8 +454,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0076",
       "da": "-fodaftryk på klimamål ",
-      "en": "-fodaftryk på klimamål ",
-      "pt": "-fodaftryk på klimamål "
+      "en": "footprint and climate targets ",
+      "pt": ": pegada de carbono e metas climáticas "
     },
     {
       "id": "p0240-t0077",
@@ -466,8 +466,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0078",
       "da": "Arbejdsmiljø og sociale forhold ",
-      "en": "Arbejdsmiljø og sociale forhold ",
-      "pt": "Arbejdsmiljø og sociale forhold "
+      "en": "Working environment and social conditions ",
+      "pt": "Ambiente de trabalho e condições sociais "
     },
     {
       "id": "p0240-t0079",
@@ -479,7 +479,7 @@ window.scmTranslation = {
       "id": "p0240-t0080",
       "da": "Code of Conduct ",
       "en": "Code of Conduct ",
-      "pt": "Code of Conduct "
+      "pt": "Código de Conduta "
     },
     {
       "id": "p0240-t0081",
@@ -490,8 +490,8 @@ window.scmTranslation = {
     {
       "id": "p0240-t0082",
       "da": "Governance og etik ",
-      "en": "Governance og etik ",
-      "pt": "Governance og etik "
+      "en": "Governance and ethics ",
+      "pt": "Governança e ética "
     },
     {
       "id": "p0240-t0083",
@@ -502,14 +502,14 @@ window.scmTranslation = {
     {
       "id": "p0240-t0084",
       "da": "Due diligence-processer ",
-      "en": "Due diligence-processer ",
-      "pt": "Due diligence-processer "
+      "en": "Due diligence processes ",
+      "pt": "Processos de due diligence "
     },
     {
       "id": "p0240-t0085",
       "da": "16 Van Weele, A.J. & Rozemeijer, F. (2022), Procurement and Supply Chain Management, 8th edition, ",
       "en": "16 Van Weele, A.J. & Rozemeijer, F. (2022), Procurement and Supply Chain Management, 8th edition, ",
-      "pt": "16 Van Weele, A.J. & Rozemeijer, F. (2022), Procurement and Supply Chain Management, 8th edition, "
+      "pt": "16 Van Weele, A.J. & Rozemeijer, F. (2022), Procurement and Supply Chain Management, 8ª edição, "
     },
     {
       "id": "p0240-t0086",

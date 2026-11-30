@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0269-t0001",
       "da": "Kapitel 8 · Kvalitetsstyring · ",
-      "en": "Kapitel 8 · Kvalitetsstyring · ",
-      "pt": "Kapitel 8 · Kvalitetsstyring · "
+      "en": "Chapter 8 · Quality management · ",
+      "pt": "Capítulo 8 · Gestão da qualidade · "
     },
     {
       "id": "p0269-t0002",
@@ -16,32 +16,32 @@ window.scmTranslation = {
     {
       "id": "p0269-t0003",
       "da": "Digitalisering muliggør løbende registrering af målinger samt adgang til real- ",
-      "en": "Digitalisering muliggør løbende registrering af målinger samt adgang til real- ",
-      "pt": "Digitalisering muliggør løbende registrering af målinger samt adgang til real- "
+      "en": "Digitalisation enables continuous recording of measurements and access to real-time ",
+      "pt": "A digitalização permite o registro contínuo das medições, bem como o acesso a dados em "
     },
     {
       "id": "p0269-t0004",
       "da": "tidsdata og analyser. Dette kan f.eks. vises i et dashboard, så det er muligt at ",
-      "en": "tidsdata og analyser. Dette kan f.eks. vises i et dashboard, så det er muligt at ",
-      "pt": "tidsdata og analyser. Dette kan f.eks. vises i et dashboard, så det er muligt at "
+      "en": "data and analytics. This can, for instance, be displayed on a dashboard, making it possible ",
+      "pt": "tempo real e a análises. Isso pode ser apresentado, por exemplo, em um painel, permitindo "
     },
     {
       "id": "p0269-t0005",
       "da": "følge udviklingen i en produktion og blive gjort opmærksom på uregelmæs- ",
-      "en": "følge udviklingen i en produktion og blive gjort opmærksom på uregelmæs- ",
-      "pt": "følge udviklingen i en produktion og blive gjort opmærksom på uregelmæs- "
+      "en": "to monitor developments in production and receive alerts about ",
+      "pt": "acompanhar a evolução da produção e receber alertas sobre "
     },
     {
       "id": "p0269-t0006",
       "da": "sigheder. ",
-      "en": "sigheder. ",
-      "pt": "sigheder. "
+      "en": "irregularities. ",
+      "pt": "irregularidades. "
     },
     {
       "id": "p0269-t0007",
       "da": "Dashboard ",
       "en": "Dashboard ",
-      "pt": "Dashboard "
+      "pt": "Painel de indicadores "
     },
     {
       "id": "p0269-t0008",
@@ -52,86 +52,86 @@ window.scmTranslation = {
     {
       "id": "p0269-t0009",
       "da": "Et ",
-      "en": "Et ",
-      "pt": "Et "
+      "en": "A ",
+      "pt": "Um "
     },
     {
       "id": "p0269-t0010",
       "da": "dashboard ",
       "en": "dashboard ",
-      "pt": "dashboard "
+      "pt": "painel de indicadores "
     },
     {
       "id": "p0269-t0011",
       "da": "er et visuelt display, der giver et hurtigt overblik over nøgleindikatorer i letlæselig og ",
-      "en": "er et visuelt display, der giver et hurtigt overblik over nøgleindikatorer i letlæselig og ",
-      "pt": "er et visuelt display, der giver et hurtigt overblik over nøgleindikatorer i letlæselig og "
+      "en": "is a visual display that provides a quick overview of key indicators in an easily readable ",
+      "pt": "é uma apresentação visual que oferece uma visão rápida dos indicadores-chave em formato "
     },
     {
       "id": "p0269-t0012",
       "da": "grafisk form. ",
-      "en": "grafisk form. ",
-      "pt": "grafisk form. "
+      "en": "and graphical format. ",
+      "pt": "gráfico e de fácil leitura. "
     },
     {
       "id": "p0269-t0013",
       "da": "Sammenhængen mellem teknologier og kvalitet bliver nærmere beskrevet ",
-      "en": "Sammenhængen mellem teknologier og kvalitet bliver nærmere beskrevet ",
-      "pt": "Sammenhængen mellem teknologier og kvalitet bliver nærmere beskrevet "
+      "en": "The relationship between technologies and quality is described in more detail ",
+      "pt": "A relação entre tecnologias e qualidade é descrita com mais detalhes "
     },
     {
       "id": "p0269-t0014",
       "da": "senere i dette kapitel. ",
-      "en": "senere i dette kapitel. ",
-      "pt": "senere i dette kapitel. "
+      "en": "later in this chapter. ",
+      "pt": "mais adiante neste capítulo. "
     },
     {
       "id": "p0269-t0015",
       "da": "44 Poka-Yoke ",
-      "en": "44 Poka-Yoke ",
-      "pt": "44 Poka-Yoke "
+      "en": "4.4 Poka-Yoke ",
+      "pt": "4.4 Poka-Yoke "
     },
     {
       "id": "p0269-t0016",
       "da": "Poka-Yoke er en metode, der anvender automatisk måleudstyr og software, ",
-      "en": "Poka-Yoke er en metode, der anvender automatisk måleudstyr og software, ",
-      "pt": "Poka-Yoke er en metode, der anvender automatisk måleudstyr og software, "
+      "en": "Poka-Yoke is a method that uses automatic measuring equipment and software ",
+      "pt": "Poka-Yoke é um método que utiliza equipamentos automáticos de medição e software "
     },
     {
       "id": "p0269-t0017",
       "da": "som fungerer proaktivt med henblik på at undgå menneskelige fejl. Dette ",
-      "en": "som fungerer proaktivt med henblik på at undgå menneskelige fejl. Dette ",
-      "pt": "som fungerer proaktivt med henblik på at undgå menneskelige fejl. Dette "
+      "en": "that work proactively to prevent human errors. This ",
+      "pt": "que atuam de forma proativa para evitar erros humanos. Isso "
     },
     {
       "id": "p0269-t0018",
       "da": "kendes især fra nyere biler, der advarer føreren, hvis han eller hun f.eks. har ",
-      "en": "kendes især fra nyere biler, der advarer føreren, hvis han eller hun f.eks. har ",
-      "pt": "kendes især fra nyere biler, der advarer føreren, hvis han eller hun f.eks. har "
+      "en": "is particularly familiar from newer cars that warn drivers if, for example, they have ",
+      "pt": "é conhecido principalmente nos carros mais modernos, que alertam o motorista quando, por exemplo, ele "
     },
     {
       "id": "p0269-t0019",
       "da": "glemt sikkerhedsselen eller når elbilen er ved at løbe tør for strøm. På samme ",
-      "en": "glemt sikkerhedsselen eller når elbilen er ved at løbe tør for strøm. På samme ",
-      "pt": "glemt sikkerhedsselen eller når elbilen er ved at løbe tør for strøm. På samme "
+      "en": "forgotten to fasten their seat belt or when an electric car is running low on power. Similarly, ",
+      "pt": "esquece de colocar o cinto de segurança ou quando o carro elétrico está ficando sem carga. Da mesma "
     },
     {
       "id": "p0269-t0020",
       "da": "måde findes der moderne produktionsudstyr i forbindelse med procesover- ",
-      "en": "måde findes der moderne produktionsudstyr i forbindelse med procesover- ",
-      "pt": "måde findes der moderne produktionsudstyr i forbindelse med procesover- "
+      "en": "modern production equipment exists for process monitoring. ",
+      "pt": "forma, existem equipamentos modernos de produção para monitoramento de processos. "
     },
     {
       "id": "p0269-t0021",
       "da": "Mål og kontrolgrænser samt måleresultater i et kontrolkort ",
-      "en": "Mål og kontrolgrænser samt måleresultater i et kontrolkort ",
-      "pt": "Mål og kontrolgrænser samt måleresultater i et kontrolkort "
+      "en": "Dimensions and control limits as well as measurement results in a control chart ",
+      "pt": "Dimensões, limites de controle e resultados de medições em uma carta de controle "
     },
     {
       "id": "p0269-t0022",
       "da": "Figur 8.12 ",
-      "en": "Figur 8.12 ",
-      "pt": "Figur 8.12 "
+      "en": "Figure 8.12 ",
+      "pt": "Figura 8.12 "
     },
     {
       "id": "p0269-t0023",
@@ -142,26 +142,26 @@ window.scmTranslation = {
     {
       "id": "p0269-t0024",
       "da": "Øvre kontrolgrænse ",
-      "en": "Øvre kontrolgrænse ",
-      "pt": "Øvre kontrolgrænse "
+      "en": "Upper control limit ",
+      "pt": "Limite superior de controle "
     },
     {
       "id": "p0269-t0025",
       "da": "Nominelt mål ",
-      "en": "Nominelt mål ",
-      "pt": "Nominelt mål "
+      "en": "Nominal dimension ",
+      "pt": "Dimensão nominal "
     },
     {
       "id": "p0269-t0026",
       "da": "Nedre kontrolgrænse ",
-      "en": "Nedre kontrolgrænse ",
-      "pt": "Nedre kontrolgrænse "
+      "en": "Lower control limit ",
+      "pt": "Limite inferior de controle "
     },
     {
       "id": "p0269-t0027",
       "da": "Tidspunkt ",
-      "en": "Tidspunkt ",
-      "pt": "Tidspunkt "
+      "en": "Time ",
+      "pt": "Horário "
     },
     {
       "id": "p0269-t0028",
@@ -244,8 +244,8 @@ window.scmTranslation = {
     {
       "id": "p0269-t0041",
       "da": "Målinger ",
-      "en": "Målinger ",
-      "pt": "Målinger "
+      "en": "Measurements ",
+      "pt": "Medições "
     },
     {
       "id": "p0269-t0042",
@@ -256,20 +256,20 @@ window.scmTranslation = {
     {
       "id": "p0269-t0043",
       "da": "X-middelværdi ",
-      "en": "X-middelværdi ",
-      "pt": "X-middelværdi "
+      "en": "X mean value ",
+      "pt": "Valor médio de X "
     },
     {
       "id": "p0269-t0044",
       "da": "Øvre kontrolgrænse ",
-      "en": "Øvre kontrolgrænse ",
-      "pt": "Øvre kontrolgrænse "
+      "en": "Upper control limit ",
+      "pt": "Limite superior de controle "
     },
     {
       "id": "p0269-t0045",
       "da": "Tidspunkt ",
-      "en": "Tidspunkt ",
-      "pt": "Tidspunkt "
+      "en": "Time ",
+      "pt": "Horário "
     },
     {
       "id": "p0269-t0046",
@@ -352,8 +352,8 @@ window.scmTranslation = {
     {
       "id": "p0269-t0059",
       "da": "R-værdi ",
-      "en": "R-værdi ",
-      "pt": "R-værdi "
+      "en": "R value ",
+      "pt": "Valor de R "
     }
   ]
 };

@@ -4,14 +4,14 @@ window.scmTranslation = {
     {
       "id": "p0005-t0001",
       "da": "Indholdsfortegnelse ",
-      "en": "Indholdsfortegnelse ",
-      "pt": "Indholdsfortegnelse "
+      "en": "Table of contents ",
+      "pt": "Sumário "
     },
     {
       "id": "p0005-t0002",
       "da": "FORORD ",
-      "en": "FORORD ",
-      "pt": "FORORD "
+      "en": "PREFACE ",
+      "pt": "PREFÁCIO "
     },
     {
       "id": "p0005-t0003",
@@ -28,14 +28,14 @@ window.scmTranslation = {
     {
       "id": "p0005-t0005",
       "da": "KAPITEL 1 ",
-      "en": "KAPITEL 1 ",
-      "pt": "KAPITEL 1 "
+      "en": "CHAPTER 1 ",
+      "pt": "CAPÍTULO 1 "
     },
     {
       "id": "p0005-t0006",
       "da": "LOGISTIK OG SUPPLY CHAIN MANAGEMENT   ",
-      "en": "LOGISTIK OG SUPPLY CHAIN MANAGEMENT   ",
-      "pt": "LOGISTIK OG SUPPLY CHAIN MANAGEMENT   "
+      "en": "LOGISTICS AND SUPPLY CHAIN MANAGEMENT   ",
+      "pt": "LOGÍSTICA E GESTÃO DA CADEIA DE SUPRIMENTOS   "
     },
     {
       "id": "p0005-t0007",
@@ -46,8 +46,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0008",
       "da": "1.  Logistik ",
-      "en": "1.  Logistik ",
-      "pt": "1.  Logistik "
+      "en": "1. Logistics ",
+      "pt": "1. Logística "
     },
     {
       "id": "p0005-t0009",
@@ -64,8 +64,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0011",
       "da": "1.1  Styring af logistikaktiviteter ",
-      "en": "1.1  Styring af logistikaktiviteter ",
-      "pt": "1.1  Styring af logistikaktiviteter "
+      "en": "1.1 Management of logistics activities ",
+      "pt": "1.1 Gestão das atividades logísticas "
     },
     {
       "id": "p0005-t0012",
@@ -82,8 +82,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0014",
       "da": "2.  Logistik som forretningsproces ",
-      "en": "2.  Logistik som forretningsproces ",
-      "pt": "2.  Logistik som forretningsproces "
+      "en": "2. Logistics as a business process ",
+      "pt": "2. Logística como processo de negócios "
     },
     {
       "id": "p0005-t0015",
@@ -100,8 +100,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0017",
       "da": "3.  Fra virksomhed til forsyningskæde ",
-      "en": "3.  Fra virksomhed til forsyningskæde ",
-      "pt": "3.  Fra virksomhed til forsyningskæde "
+      "en": "3. From company to supply chain ",
+      "pt": "3. Da empresa à cadeia de suprimentos "
     },
     {
       "id": "p0005-t0018",
@@ -118,8 +118,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0020",
       "da": "4.  Logistikvirksomheder ",
-      "en": "4.  Logistikvirksomheder ",
-      "pt": "4.  Logistikvirksomheder "
+      "en": "4. Logistics companies ",
+      "pt": "4. Empresas de logística "
     },
     {
       "id": "p0005-t0021",
@@ -136,14 +136,14 @@ window.scmTranslation = {
     {
       "id": "p0005-t0023",
       "da": "5.  Forsyningsnetværkets anatomi og ",
-      "en": "5.  Forsyningsnetværkets anatomi og ",
-      "pt": "5.  Forsyningsnetværkets anatomi og "
+      "en": "5. Anatomy of the supply network and ",
+      "pt": "5. Anatomia da rede de suprimentos e "
     },
     {
       "id": "p0005-t0024",
       "da": "styringsniveauer",
-      "en": "styringsniveauer",
-      "pt": "styringsniveauer"
+      "en": "management levels",
+      "pt": "níveis de gestão"
     },
     {
       "id": "p0005-t0025",
@@ -160,8 +160,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0027",
       "da": "5.1  Fire analyseniveauer ",
-      "en": "5.1  Fire analyseniveauer ",
-      "pt": "5.1  Fire analyseniveauer "
+      "en": "5.1 Four levels of analysis ",
+      "pt": "5.1 Quatro níveis de análise "
     },
     {
       "id": "p0005-t0028",
@@ -178,8 +178,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0030",
       "da": "5.2  Tre styringshorisonter ",
-      "en": "5.2  Tre styringshorisonter ",
-      "pt": "5.2  Tre styringshorisonter "
+      "en": "5.2 Three management horizons ",
+      "pt": "5.2 Três horizontes de gestão "
     },
     {
       "id": "p0005-t0031",
@@ -196,14 +196,14 @@ window.scmTranslation = {
     {
       "id": "p0005-t0033",
       "da": "6.  Tre megatrends, der omformer supply chain ",
-      "en": "6.  Tre megatrends, der omformer supply chain ",
-      "pt": "6.  Tre megatrends, der omformer supply chain "
+      "en": "6. Three megatrends reshaping supply chain ",
+      "pt": "6. Três megatendências que transformam a gestão "
     },
     {
       "id": "p0005-t0034",
       "da": "management",
       "en": "management",
-      "pt": "management"
+      "pt": "da cadeia de suprimentos"
     },
     {
       "id": "p0005-t0035",
@@ -220,8 +220,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0037",
       "da": "6.1  Digitalisering",
-      "en": "6.1  Digitalisering",
-      "pt": "6.1  Digitalisering"
+      "en": "6.1 Digitalisation",
+      "pt": "6.1 Digitalização"
     },
     {
       "id": "p0005-t0038",
@@ -238,8 +238,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0040",
       "da": "6.2  Bæredygtighed ",
-      "en": "6.2  Bæredygtighed ",
-      "pt": "6.2  Bæredygtighed "
+      "en": "6.2 Sustainability ",
+      "pt": "6.2 Sustentabilidade "
     },
     {
       "id": "p0005-t0041",
@@ -256,8 +256,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0043",
       "da": "6.3  Resiliens",
-      "en": "6.3  Resiliens",
-      "pt": "6.3  Resiliens"
+      "en": "6.3 Resilience",
+      "pt": "6.3 Resiliência"
     },
     {
       "id": "p0005-t0044",
@@ -274,8 +274,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0046",
       "da": "6.4  Sammenhængen mellem de tre megatrends. ",
-      "en": "6.4  Sammenhængen mellem de tre megatrends. ",
-      "pt": "6.4  Sammenhængen mellem de tre megatrends. "
+      "en": "6.4 The relationship between the three megatrends. ",
+      "pt": "6.4 Relação entre as três megatendências. "
     },
     {
       "id": "p0005-t0047",
@@ -286,8 +286,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0048",
       "da": "7.  Bogens opbygning ",
-      "en": "7.  Bogens opbygning ",
-      "pt": "7.  Bogens opbygning "
+      "en": "7. Structure of the book ",
+      "pt": "7. Estrutura do livro "
     },
     {
       "id": "p0005-t0049",
@@ -304,14 +304,14 @@ window.scmTranslation = {
     {
       "id": "p0005-t0051",
       "da": "KAPITEL 2 ",
-      "en": "KAPITEL 2 ",
-      "pt": "KAPITEL 2 "
+      "en": "CHAPTER 2 ",
+      "pt": "CAPÍTULO 2 "
     },
     {
       "id": "p0005-t0052",
       "da": "SUPPLY CHAIN STRATEGI                    ",
-      "en": "SUPPLY CHAIN STRATEGI                    ",
-      "pt": "SUPPLY CHAIN STRATEGI                    "
+      "en": "SUPPLY CHAIN STRATEGY                    ",
+      "pt": "ESTRATÉGIA DA CADEIA DE SUPRIMENTOS                    "
     },
     {
       "id": "p0005-t0053",
@@ -322,8 +322,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0054",
       "da": "1.  Perspektiver på supply chain strategi ",
-      "en": "1.  Perspektiver på supply chain strategi ",
-      "pt": "1.  Perspektiver på supply chain strategi "
+      "en": "1. Perspectives on supply chain strategy ",
+      "pt": "1. Perspectivas sobre a estratégia da cadeia de suprimentos "
     },
     {
       "id": "p0005-t0055",
@@ -340,8 +340,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0057",
       "da": "2.  Virksomheder, markeder og produkter ",
-      "en": "2.  Virksomheder, markeder og produkter ",
-      "pt": "2.  Virksomheder, markeder og produkter "
+      "en": "2. Companies, markets and products ",
+      "pt": "2. Empresas, mercados e produtos "
     },
     {
       "id": "p0005-t0058",
@@ -358,8 +358,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0060",
       "da": "2.1  Virksomhedstyper ",
-      "en": "2.1  Virksomhedstyper ",
-      "pt": "2.1  Virksomhedstyper "
+      "en": "2.1 Types of companies ",
+      "pt": "2.1 Tipos de empresas "
     },
     {
       "id": "p0005-t0061",
@@ -376,8 +376,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0063",
       "da": "2.2  Markedstyper ",
-      "en": "2.2  Markedstyper ",
-      "pt": "2.2  Markedstyper "
+      "en": "2.2 Types of markets ",
+      "pt": "2.2 Tipos de mercados "
     },
     {
       "id": "p0005-t0064",
@@ -394,8 +394,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0066",
       "da": "2.3  Varetyper ",
-      "en": "2.3  Varetyper ",
-      "pt": "2.3  Varetyper "
+      "en": "2.3 Types of goods ",
+      "pt": "2.3 Tipos de mercadorias "
     },
     {
       "id": "p0005-t0067",
@@ -412,8 +412,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0069",
       "da": "3.  Værdikæden som beslutningsramme ",
-      "en": "3.  Værdikæden som beslutningsramme ",
-      "pt": "3.  Værdikæden som beslutningsramme "
+      "en": "3. The value chain as a decision-making framework ",
+      "pt": "3. A cadeia de valor como estrutura de decisão "
     },
     {
       "id": "p0005-t0070",
@@ -430,8 +430,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0072",
       "da": "4.  Produkttype og supply chain strategi ",
-      "en": "4.  Produkttype og supply chain strategi ",
-      "pt": "4.  Produkttype og supply chain strategi "
+      "en": "4. Product type and supply chain strategy ",
+      "pt": "4. Tipo de produto e estratégia da cadeia de suprimentos "
     },
     {
       "id": "p0005-t0073",
@@ -448,8 +448,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0075",
       "da": "4.1  Order qualiﬁers og order winners ",
-      "en": "4.1  Order qualiﬁers og order winners ",
-      "pt": "4.1  Order qualiﬁers og order winners "
+      "en": "4.1 Order qualifiers and order winners ",
+      "pt": "4.1 Critérios qualificadores e ganhadores de pedidos "
     },
     {
       "id": "p0005-t0076",
@@ -466,14 +466,14 @@ window.scmTranslation = {
     {
       "id": "p0005-t0078",
       "da": "4.2  Effektive og responsive supply chain ",
-      "en": "4.2  Effektive og responsive supply chain ",
-      "pt": "4.2  Effektive og responsive supply chain "
+      "en": "4.2 Efficient and responsive supply chain ",
+      "pt": "4.2 Estratégias eficientes e responsivas de "
     },
     {
       "id": "p0005-t0079",
       "da": "strategier ",
-      "en": "strategier ",
-      "pt": "strategier "
+      "en": "strategies ",
+      "pt": "cadeia de suprimentos "
     },
     {
       "id": "p0005-t0080",
@@ -490,8 +490,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0082",
       "da": "5.  Kundetilpassede supply chain strategier ",
-      "en": "5.  Kundetilpassede supply chain strategier ",
-      "pt": "5.  Kundetilpassede supply chain strategier "
+      "en": "5. Customer-tailored supply chain strategies ",
+      "pt": "5. Estratégias de cadeia de suprimentos personalizadas para o cliente "
     },
     {
       "id": "p0005-t0083",
@@ -508,8 +508,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0085",
       "da": "5.1  Fra supply chain til demand chain ",
-      "en": "5.1  Fra supply chain til demand chain ",
-      "pt": "5.1  Fra supply chain til demand chain "
+      "en": "5.1 From supply chain to demand chain ",
+      "pt": "5.1 Da cadeia de suprimentos à cadeia de demanda "
     },
     {
       "id": "p0005-t0086",
@@ -526,8 +526,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0088",
       "da": "5.2  Differentieret kundeservice ",
-      "en": "5.2  Differentieret kundeservice ",
-      "pt": "5.2  Differentieret kundeservice "
+      "en": "5.2 Differentiated customer service ",
+      "pt": "5.2 Atendimento diferenciado ao cliente "
     },
     {
       "id": "p0005-t0089",
@@ -544,8 +544,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0091",
       "da": "5.3  Produktlivscyklus og supply chain strategi . . ",
-      "en": "5.3  Produktlivscyklus og supply chain strategi . . ",
-      "pt": "5.3  Produktlivscyklus og supply chain strategi . . "
+      "en": "5.3 Product life cycle and supply chain strategy . . ",
+      "pt": "5.3 Ciclo de vida do produto e estratégia da cadeia de suprimentos . . "
     },
     {
       "id": "p0005-t0092",
@@ -556,8 +556,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0093",
       "da": "Differentiering i modningsfasen ",
-      "en": "Differentiering i modningsfasen ",
-      "pt": "Differentiering i modningsfasen "
+      "en": "Differentiation in the maturity phase ",
+      "pt": "Diferenciação na fase de maturidade "
     },
     {
       "id": "p0005-t0094",
@@ -574,8 +574,8 @@ window.scmTranslation = {
     {
       "id": "p0005-t0096",
       "da": "6.  Servitization og kundeservicestrategi ",
-      "en": "6.  Servitization og kundeservicestrategi ",
-      "pt": "6.  Servitization og kundeservicestrategi "
+      "en": "6. Servitization and customer service strategy ",
+      "pt": "6. Servitização e estratégia de atendimento ao cliente "
     },
     {
       "id": "p0005-t0097",

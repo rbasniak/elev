@@ -10,68 +10,68 @@ window.scmTranslation = {
     {
       "id": "p0082-t0002",
       "da": "· Supply chain performance · Kapitel 3 ",
-      "en": "· Supply chain performance · Kapitel 3 ",
-      "pt": "· Supply chain performance · Kapitel 3 "
+      "en": "· Supply chain performance · Chapter 3 ",
+      "pt": "· Desempenho da cadeia de suprimentos · Capítulo 3 "
     },
     {
       "id": "p0082-t0003",
       "da": "DuPont-modellen illustrerer også, at den store effekt opstår, fordi der sker ",
-      "en": "DuPont-modellen illustrerer også, at den store effekt opstår, fordi der sker ",
-      "pt": "DuPont-modellen illustrerer også, at den store effekt opstår, fordi der sker "
+      "en": "The DuPont model also illustrates that the major effect arises from ",
+      "pt": "O modelo DuPont também demonstra que o grande efeito decorre de "
     },
     {
       "id": "p0082-t0004",
       "da": "samtidige forbedringer på både indtægtssiden og aktivsiden. Denne sammen- ",
-      "en": "samtidige forbedringer på både indtægtssiden og aktivsiden. Denne sammen- ",
-      "pt": "samtidige forbedringer på både indtægtssiden og aktivsiden. Denne sammen- "
+      "en": "simultaneous improvements on both the income and asset sides. This relationship ",
+      "pt": "melhorias simultâneas tanto no lado da receita quanto no lado dos ativos. Essa relação "
     },
     {
       "id": "p0082-t0005",
       "da": "hæng er vist i figur 3.11. ",
-      "en": "hæng er vist i figur 3.11. ",
-      "pt": "hæng er vist i figur 3.11. "
+      "en": "is shown in Figure 3.11. ",
+      "pt": "é apresentada na Figura 3.11. "
     },
     {
       "id": "p0082-t0006",
       "da": "Eﬀekt på afkastningsgraden ",
-      "en": "Eﬀekt på afkastningsgraden ",
-      "pt": "Eﬀekt på afkastningsgraden "
+      "en": "Effect on return on assets ",
+      "pt": "Efeito sobre a rentabilidade dos ativos "
     },
     {
       "id": "p0082-t0007",
       "da": "Figur 3.11 ",
-      "en": "Figur 3.11 ",
-      "pt": "Figur 3.11 "
+      "en": "Figure 3.11 ",
+      "pt": "Figura 3.11 "
     },
     {
       "id": "p0082-t0008",
       "da": "20 % afkastningsgrad ",
-      "en": "20 % afkastningsgrad ",
-      "pt": "20 % afkastningsgrad "
+      "en": "20% return on assets ",
+      "pt": "20% de rentabilidade dos ativos "
     },
     {
       "id": "p0082-t0009",
       "da": "15 % afkastningsgrad ",
-      "en": "15 % afkastningsgrad ",
-      "pt": "15 % afkastningsgrad "
+      "en": "15% return on assets ",
+      "pt": "15% de rentabilidade dos ativos "
     },
     {
       "id": "p0082-t0010",
       "da": "10 % afkastningsgrad ",
-      "en": "10 % afkastningsgrad ",
-      "pt": "10 % afkastningsgrad "
+      "en": "10% return on assets ",
+      "pt": "10% de rentabilidade dos ativos "
     },
     {
       "id": "p0082-t0011",
       "da": "Aktivernes omsætningshastighed ",
-      "en": "Aktivernes omsætningshastighed ",
-      "pt": "Aktivernes omsætningshastighed "
+      "en": "Asset turnover ratio ",
+      "pt": "Giro dos ativos "
     },
     {
       "id": "p0082-t0012",
       "da": "Overskudsgrad ",
-      "en": "Overskudsgrad ",
-      "pt": "Overskudsgrad "
+      "en": "Profit margin ",
+      "pt": "Margem de lucro "
     },
     {
       "id": "p0082-t0013",
@@ -130,8 +130,8 @@ window.scmTranslation = {
     {
       "id": "p0082-t0022",
       "da": "*Forklaring ",
-      "en": "*Forklaring ",
-      "pt": "*Forklaring "
+      "en": "*Explanation ",
+      "pt": "*Explicação "
     },
     {
       "id": "p0082-t0023",
@@ -142,8 +142,8 @@ window.scmTranslation = {
     {
       "id": "p0082-t0024",
       "da": "Efter forbedringer: Materialer (250 mill. kr. – 10 %) ",
-      "en": "Efter forbedringer: Materialer (250 mill. kr. – 10 %) ",
-      "pt": "Efter forbedringer: Materialer (250 mill. kr. – 10 %) "
+      "en": "After improvements: Materials (DKK 250 million – 10%) ",
+      "pt": "Após as melhorias: materiais (250 milhões de DKK – 10%) "
     },
     {
       "id": "p0082-t0025",
@@ -154,14 +154,14 @@ window.scmTranslation = {
     {
       "id": "p0082-t0026",
       "da": "225 mill. kr. ",
-      "en": "225 mill. kr. ",
-      "pt": "225 mill. kr. "
+      "en": "DKK 225 million ",
+      "pt": "225 milhões de DKK "
     },
     {
       "id": "p0082-t0027",
       "da": "Løn (80 mill. kr. – 5 %) ",
-      "en": "Løn (80 mill. kr. – 5 %) ",
-      "pt": "Løn (80 mill. kr. – 5 %) "
+      "en": "Labour (DKK 80 million – 5%) ",
+      "pt": "Mão de obra (80 milhões de DKK – 5%) "
     },
     {
       "id": "p0082-t0028",
@@ -172,74 +172,74 @@ window.scmTranslation = {
     {
       "id": "p0082-t0029",
       "da": "76 mill. kr. ",
-      "en": "76 mill. kr. ",
-      "pt": "76 mill. kr. "
+      "en": "DKK 76 million ",
+      "pt": "76 milhões de DKK "
     },
     {
       "id": "p0082-t0030",
       "da": "Variable omkostninger ",
-      "en": "Variable omkostninger ",
-      "pt": "Variable omkostninger "
+      "en": "Variable costs ",
+      "pt": "Custos variáveis "
     },
     {
       "id": "p0082-t0031",
       "da": "301 mill. kr. ",
-      "en": "301 mill. kr. ",
-      "pt": "301 mill. kr. "
+      "en": "DKK 301 million ",
+      "pt": "301 milhões de DKK "
     },
     {
       "id": "p0082-t0032",
       "da": "Da salget stiger 10 %, stiger de variable omkostninger tilsvarende: ",
-      "en": "Da salget stiger 10 %, stiger de variable omkostninger tilsvarende: ",
-      "pt": "Da salget stiger 10 %, stiger de variable omkostninger tilsvarende: "
+      "en": "As sales rise by 10%, variable costs increase accordingly: ",
+      "pt": "Como as vendas aumentam 10%, os custos variáveis aumentam proporcionalmente: "
     },
     {
       "id": "p0082-t0033",
       "da": "301 mill. kr. × 10 % = 30,1 mill. kr. ",
-      "en": "301 mill. kr. × 10 % = 30,1 mill. kr. ",
-      "pt": "301 mill. kr. × 10 % = 30,1 mill. kr. "
+      "en": "DKK 301 million × 10% = DKK 30.1 million ",
+      "pt": "301 milhões de DKK × 10% = 30,1 milhões de DKK "
     },
     {
       "id": "p0082-t0034",
       "da": "De totale variable omkostninger i den fremtidige situation bliver derfor: ",
-      "en": "De totale variable omkostninger i den fremtidige situation bliver derfor: ",
-      "pt": "De totale variable omkostninger i den fremtidige situation bliver derfor: "
+      "en": "Total variable costs in the future situation will therefore be: ",
+      "pt": "Os custos variáveis totais na situação futura serão, portanto: "
     },
     {
       "id": "p0082-t0035",
       "da": "301 mill. kr. + 30,1 mill. kr. = 331 mill. kr. (afrundet) ",
-      "en": "301 mill. kr. + 30,1 mill. kr. = 331 mill. kr. (afrundet) ",
-      "pt": "301 mill. kr. + 30,1 mill. kr. = 331 mill. kr. (afrundet) "
+      "en": "DKK 301 million + DKK 30.1 million = DKK 331 million (rounded) ",
+      "pt": "301 milhões de DKK + 30,1 milhões de DKK = 331 milhões de DKK (arredondado) "
     },
     {
       "id": "p0082-t0036",
       "da": "Figur 3.10 viser, at afkastningsgraden i Netscan ved de opstillede forslag bliver ændret fra 11 til 30, ",
-      "en": "Figur 3.10 viser, at afkastningsgraden i Netscan ved de opstillede forslag bliver ændret fra 11 til 30, ",
-      "pt": "Figur 3.10 viser, at afkastningsgraden i Netscan ved de opstillede forslag bliver ændret fra 11 til 30, "
+      "en": "Figure 3.10 shows that Netscan's return on assets changes from 11 to 30 with the proposals outlined, ",
+      "pt": "A Figura 3.10 mostra que a rentabilidade dos ativos da Netscan, considerando as propostas apresentadas, muda de 11 para 30, "
     },
     {
       "id": "p0082-t0037",
       "da": "hvilket er en stigning på 173 %. DuPpont-modellen viser tydeligt, at logistik og SCM har en stor ",
-      "en": "hvilket er en stigning på 173 %. DuPpont-modellen viser tydeligt, at logistik og SCM har en stor ",
-      "pt": "hvilket er en stigning på 173 %. DuPpont-modellen viser tydeligt, at logistik og SCM har en stor "
+      "en": "an increase of 173%. The DuPont model clearly demonstrates that logistics and SCM have a major ",
+      "pt": "o que representa um aumento de 173%. O modelo DuPont demonstra claramente que a logística e o SCM têm um grande "
     },
     {
       "id": "p0082-t0038",
       "da": "effekt på virksomhedens økonomi. DuPont-modellen viser også, at reduktioner i bygninger og pro- ",
-      "en": "effekt på virksomhedens økonomi. DuPont-modellen viser også, at reduktioner i bygninger og pro- ",
-      "pt": "effekt på virksomhedens økonomi. DuPont-modellen viser også, at reduktioner i bygninger og pro- "
+      "en": "impact on the company's finances. The DuPont model also shows that reductions in buildings and production ",
+      "pt": "impacto nas finanças da empresa. O modelo DuPont demonstra também que reduções em edifícios e equipamentos "
     },
     {
       "id": "p0082-t0039",
       "da": "duktionsudstyr gennem outsourcing ligeledes vil kunne medføre en betydelig effekt på afkast- ",
-      "en": "duktionsudstyr gennem outsourcing ligeledes vil kunne medføre en betydelig effekt på afkast- ",
-      "pt": "duktionsudstyr gennem outsourcing ligeledes vil kunne medføre en betydelig effekt på afkast- "
+      "en": "equipment through outsourcing could likewise have a substantial effect on the return ",
+      "pt": "de produção por meio da terceirização também podem ter um efeito significativo sobre a rentabilidade "
     },
     {
       "id": "p0082-t0040",
       "da": "ningsgraden. ",
-      "en": "ningsgraden. ",
-      "pt": "ningsgraden. "
+      "en": "on assets. ",
+      "pt": "dos ativos. "
     }
   ]
 };

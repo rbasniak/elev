@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0291-t0001",
       "da": "Kapitel 9 · SCM-teknologier og -systemer · ",
-      "en": "Kapitel 9 · SCM-teknologier og -systemer · ",
-      "pt": "Kapitel 9 · SCM-teknologier og -systemer · "
+      "en": "Chapter 9 · SCM technologies and systems · ",
+      "pt": "Capítulo 9 · Tecnologias e sistemas de SCM · "
     },
     {
       "id": "p0291-t0002",
@@ -16,14 +16,14 @@ window.scmTranslation = {
     {
       "id": "p0291-t0003",
       "da": "Figur 9.7 ",
-      "en": "Figur 9.7 ",
-      "pt": "Figur 9.7 "
+      "en": "Figure 9.7 ",
+      "pt": "Figura 9.7 "
     },
     {
       "id": "p0291-t0004",
       "da": "Hovedfunktioner i en produktion og systemer til understøttelse ",
-      "en": "Hovedfunktioner i en produktion og systemer til understøttelse ",
-      "pt": "Hovedfunktioner i en produktion og systemer til understøttelse "
+      "en": "Main production functions and supporting systems ",
+      "pt": "Principais funções da produção e sistemas de apoio "
     },
     {
       "id": "p0291-t0005",
@@ -34,62 +34,62 @@ window.scmTranslation = {
     {
       "id": "p0291-t0006",
       "da": "Hovedfunktioner i produktionen ",
-      "en": "Hovedfunktioner i produktionen ",
-      "pt": "Hovedfunktioner i produktionen "
+      "en": "Main production functions ",
+      "pt": "Principais funções da produção "
     },
     {
       "id": "p0291-t0007",
       "da": "System til understøttelse ",
-      "en": "System til understøttelse ",
-      "pt": "System til understøttelse "
+      "en": "Supporting system ",
+      "pt": "Sistema de apoio "
     },
     {
       "id": "p0291-t0008",
       "da": "Produkt- og procesdesign ",
-      "en": "Produkt- og procesdesign ",
-      "pt": "Produkt- og procesdesign "
+      "en": "Product and process design ",
+      "pt": "Projeto de produtos e processos "
     },
     {
       "id": "p0291-t0009",
       "da": "Computer Aided Design (CAD) ",
       "en": "Computer Aided Design (CAD) ",
-      "pt": "Computer Aided Design (CAD) "
+      "pt": "Projeto Assistido por Computador (CAD) "
     },
     {
       "id": "p0291-t0010",
       "da": "Produktionsstyring ",
-      "en": "Produktionsstyring ",
-      "pt": "Produktionsstyring "
+      "en": "Production management ",
+      "pt": "Gestão da produção "
     },
     {
       "id": "p0291-t0011",
       "da": "Computer Aided Manufacturing (CAM) ",
       "en": "Computer Aided Manufacturing (CAM) ",
-      "pt": "Computer Aided Manufacturing (CAM) "
+      "pt": "Manufatura Assistida por Computador (CAM) "
     },
     {
       "id": "p0291-t0012",
       "da": "Fremstilling ",
-      "en": "Fremstilling ",
-      "pt": "Fremstilling "
+      "en": "Manufacturing ",
+      "pt": "Fabricação "
     },
     {
       "id": "p0291-t0013",
       "da": "Flexible Manufacturing Systems (FMS) ",
       "en": "Flexible Manufacturing Systems (FMS) ",
-      "pt": "Flexible Manufacturing Systems (FMS) "
+      "pt": "Sistemas Flexíveis de Manufatura (FMS) "
     },
     {
       "id": "p0291-t0014",
       "da": "Integration med ERP ",
-      "en": "Integration med ERP ",
-      "pt": "Integration med ERP "
+      "en": "Integration with ERP ",
+      "pt": "Integração com ERP "
     },
     {
       "id": "p0291-t0015",
       "da": "Computer Integrated Manufacturing (CIM) ",
       "en": "Computer Integrated Manufacturing (CIM) ",
-      "pt": "Computer Integrated Manufacturing (CIM) "
+      "pt": "Manufatura Integrada por Computador (CIM) "
     },
     {
       "id": "p0291-t0016",
@@ -100,14 +100,14 @@ window.scmTranslation = {
     {
       "id": "p0291-t0017",
       "da": "omfatter produktdesign, ingeniørmæssige analyser, tegninger, layout-plan- ",
-      "en": "omfatter produktdesign, ingeniørmæssige analyser, tegninger, layout-plan- ",
-      "pt": "omfatter produktdesign, ingeniørmæssige analyser, tegninger, layout-plan- "
+      "en": "includes product design, engineering analyses, drawings, layout planning, ",
+      "pt": "abrange projeto de produtos, análises de engenharia, desenhos, planejamento de layout, "
     },
     {
       "id": "p0291-t0018",
       "da": "lægning, værktøjsdesign og dokumentation af styklister. ",
-      "en": "lægning, værktøjsdesign og dokumentation af styklister. ",
-      "pt": "lægning, værktøjsdesign og dokumentation af styklister. "
+      "en": "tool design and documentation of bills of materials. ",
+      "pt": "projeto de ferramentas e documentação de listas de materiais. "
     },
     {
       "id": "p0291-t0019",
@@ -118,26 +118,26 @@ window.scmTranslation = {
     {
       "id": "p0291-t0020",
       "da": "omfatter programmer til styring af forskellige former for fremstillingstek- ",
-      "en": "omfatter programmer til styring af forskellige former for fremstillingstek- ",
-      "pt": "omfatter programmer til styring af forskellige former for fremstillingstek- "
+      "en": "includes programs to control various types of manufacturing technology, ",
+      "pt": "abrange programas de controle de diversos tipos de tecnologia de fabricação, "
     },
     {
       "id": "p0291-t0021",
       "da": "nologi, produktionsteknik, proceskontrol etc. Virksomhedens fremstillings- ",
-      "en": "nologi, produktionsteknik, proceskontrol etc. Virksomhedens fremstillings- ",
-      "pt": "nologi, produktionsteknik, proceskontrol etc. Virksomhedens fremstillings- "
+      "en": "production technology, process control, etc. The company's manufacturing ",
+      "pt": "tecnologia de produção, controle de processos etc. A tecnologia de "
     },
     {
       "id": "p0291-t0022",
       "da": "teknologi kan udføres på flere niveauer og kan f.eks. omfatte en hel ",
-      "en": "teknologi kan udføres på flere niveauer og kan f.eks. omfatte en hel ",
-      "pt": "teknologi kan udføres på flere niveauer og kan f.eks. omfatte en hel "
+      "en": "technology can operate at several levels and can, for example, encompass an entire ",
+      "pt": "fabricação da empresa pode operar em vários níveis e abranger, por exemplo, todo um "
     },
     {
       "id": "p0291-t0023",
       "da": "produktionsafdeling styret af et FMS-system. ",
-      "en": "produktionsafdeling styret af et FMS-system. ",
-      "pt": "produktionsafdeling styret af et FMS-system. "
+      "en": "production department controlled by an FMS system. ",
+      "pt": "departamento de produção controlado por um sistema FMS. "
     },
     {
       "id": "p0291-t0024",
@@ -148,32 +148,32 @@ window.scmTranslation = {
     {
       "id": "p0291-t0025",
       "da": "er en produktionsmetode, hvormed der hurtigt kan foretages ændringer ",
-      "en": "er en produktionsmetode, hvormed der hurtigt kan foretages ændringer ",
-      "pt": "er en produktionsmetode, hvormed der hurtigt kan foretages ændringer "
+      "en": "is a production method with which changes can quickly be made ",
+      "pt": "é um método de produção pelo qual se podem realizar mudanças rapidamente "
     },
     {
       "id": "p0291-t0026",
       "da": "i mængden og typen af produkt, der skal fremstilles. Derved er det muligt at ",
-      "en": "i mængden og typen af produkt, der skal fremstilles. Derved er det muligt at ",
-      "pt": "i mængden og typen af produkt, der skal fremstilles. Derved er det muligt at "
+      "en": "in the quantity and type of product to be manufactured. This makes it possible to ",
+      "pt": "na quantidade e no tipo de produto a ser fabricado. Isso permite "
     },
     {
       "id": "p0291-t0027",
       "da": "producere mange varianter i små ordrestørrelser og af høj kvalitet. Fleksibi- ",
-      "en": "producere mange varianter i små ordrestørrelser og af høj kvalitet. Fleksibi- ",
-      "pt": "producere mange varianter i små ordrestørrelser og af høj kvalitet. Fleksibi- "
+      "en": "produce many variants in small order sizes and at high quality. The flexibility ",
+      "pt": "produzir muitas variantes em pequenos lotes de pedidos e com alta qualidade. A flexibilidade "
     },
     {
       "id": "p0291-t0028",
       "da": "liteten i produktionsmetoden kan derved føre til signifikante forbedringer af ",
-      "en": "liteten i produktionsmetoden kan derved føre til signifikante forbedringer af ",
-      "pt": "liteten i produktionsmetoden kan derved føre til signifikante forbedringer af "
+      "en": "of the production method can thus lead to significant improvements in ",
+      "pt": "do método de produção pode, portanto, resultar em melhorias significativas "
     },
     {
       "id": "p0291-t0029",
       "da": "den logistiske effektivitet. ",
-      "en": "den logistiske effektivitet. ",
-      "pt": "den logistiske effektivitet. "
+      "en": "logistics efficiency. ",
+      "pt": "na eficiência logística. "
     },
     {
       "id": "p0291-t0030",
@@ -190,50 +190,50 @@ window.scmTranslation = {
     {
       "id": "p0291-t0032",
       "da": "er anvendelse og integration af CAD, CAM og FMS med virksomhedens ",
-      "en": "er anvendelse og integration af CAD, CAM og FMS med virksomhedens ",
-      "pt": "er anvendelse og integration af CAD, CAM og FMS med virksomhedens "
+      "en": "is the application and integration of CAD, CAM and FMS with the company's ",
+      "pt": "é a aplicação e integração de CAD, CAM e FMS com o "
     },
     {
       "id": "p0291-t0033",
       "da": "ERP-system. ",
-      "en": "ERP-system. ",
-      "pt": "ERP-system. "
+      "en": "ERP system. ",
+      "pt": "sistema ERP da empresa. "
     },
     {
       "id": "p0291-t0034",
       "da": "Som vist i figur 9.8 styrer en computer flere FMS-celler, der hver kan frem- ",
-      "en": "Som vist i figur 9.8 styrer en computer flere FMS-celler, der hver kan frem- ",
-      "pt": "Som vist i figur 9.8 styrer en computer flere FMS-celler, der hver kan frem- "
+      "en": "As shown in Figure 9.8, a computer controls several FMS cells, each of which can manufacture ",
+      "pt": "Conforme mostra a Figura 9.8, um computador controla várias células FMS, cada uma das quais pode fabricar "
     },
     {
       "id": "p0291-t0035",
       "da": "stille forskellige varetyper baseret på gruppeteknologi (jf. kapitel 6 om Produk- ",
-      "en": "stille forskellige varetyper baseret på gruppeteknologi (jf. kapitel 6 om Produk- ",
-      "pt": "stille forskellige varetyper baseret på gruppeteknologi (jf. kapitel 6 om Produk- "
+      "en": "different product types based on group technology (see Chapter 6 on Production ",
+      "pt": "diferentes tipos de produtos com base na tecnologia de grupo (ver capítulo 6 sobre Gestão "
     },
     {
       "id": "p0291-t0036",
       "da": "tionsstyring). Den enkelte FMS-celle består af en såkaldt DNC-maskine (Direct ",
-      "en": "tionsstyring). Den enkelte FMS-celle består af en såkaldt DNC-maskine (Direct ",
-      "pt": "tionsstyring). Den enkelte FMS-celle består af en såkaldt DNC-maskine (Direct "
+      "en": "management). Each FMS cell consists of a so-called DNC machine (Direct ",
+      "pt": "da produção). Cada célula FMS consiste em uma chamada máquina DNC (Controle "
     },
     {
       "id": "p0291-t0037",
       "da": "Numerical Control), der kan udføre flere processer ved hjælp af IT-software. ",
-      "en": "Numerical Control), der kan udføre flere processer ved hjælp af IT-software. ",
-      "pt": "Numerical Control), der kan udføre flere processer ved hjælp af IT-software. "
+      "en": "Numerical Control), which can perform several processes using IT software. ",
+      "pt": "Numérico Direto), que pode realizar vários processos utilizando software de TI. "
     },
     {
       "id": "p0291-t0038",
       "da": "Disse DNC-maskiner kan kobles sammen med robotter samt transport- og ",
-      "en": "Disse DNC-maskiner kan kobles sammen med robotter samt transport- og ",
-      "pt": "Disse DNC-maskiner kan kobles sammen med robotter samt transport- og "
+      "en": "These DNC machines can be connected to robots as well as transport and ",
+      "pt": "Essas máquinas DNC podem ser conectadas a robôs, bem como a sistemas de transporte e "
     },
     {
       "id": "p0291-t0039",
       "da": "warehousingsystemer. ",
-      "en": "warehousingsystemer. ",
-      "pt": "warehousingsystemer. "
+      "en": "warehousing systems. ",
+      "pt": "armazenagem. "
     },
     {
       "id": "p0291-t0040",

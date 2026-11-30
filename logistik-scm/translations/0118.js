@@ -10,56 +10,56 @@ window.scmTranslation = {
     {
       "id": "p0118-t0002",
       "da": "· Lagerstyring · Kapitel 4 ",
-      "en": "· Lagerstyring · Kapitel 4 ",
-      "pt": "· Lagerstyring · Kapitel 4 "
+      "en": "· Inventory management · Chapter 4 ",
+      "pt": "· Gestão de estoques · Capítulo 4 "
     },
     {
       "id": "p0118-t0003",
       "da": "Det fremgår således af figur 4.17, at den optimale ordrestørrelse kan aflæses ",
-      "en": "Det fremgår således af figur 4.17, at den optimale ordrestørrelse kan aflæses ",
-      "pt": "Det fremgår således af figur 4.17, at den optimale ordrestørrelse kan aflæses "
+      "en": "Figure 4.17 thus shows that the optimal order quantity can be read ",
+      "pt": "A Figura 4.17 mostra, portanto, que o tamanho ideal do lote pode ser identificado "
     },
     {
       "id": "p0118-t0004",
       "da": "i det punkt, hvor ordreomkostninger og lageromkostninger er lige store. Kur- ",
-      "en": "i det punkt, hvor ordreomkostninger og lageromkostninger er lige store. Kur- ",
-      "pt": "i det punkt, hvor ordreomkostninger og lageromkostninger er lige store. Kur- "
+      "en": "at the point where ordering costs and inventory costs are equal. The curve ",
+      "pt": "no ponto em que os custos de pedido e os custos de estoque são iguais. A curva "
     },
     {
       "id": "p0118-t0005",
       "da": "ven over de totale årlige omkostninger er relativt flad, hvilket betyder, at den ",
-      "en": "ven over de totale årlige omkostninger er relativt flad, hvilket betyder, at den ",
-      "pt": "ven over de totale årlige omkostninger er relativt flad, hvilket betyder, at den "
+      "en": "of total annual costs is relatively flat, meaning that the ",
+      "pt": "dos custos anuais totais é relativamente plana, o que significa que o "
     },
     {
       "id": "p0118-t0006",
       "da": "optimale ordrestørrelse kan afvige ca. 30 procent, uden at det forøger de årlige ",
-      "en": "optimale ordrestørrelse kan afvige ca. 30 procent, uden at det forøger de årlige ",
-      "pt": "optimale ordrestørrelse kan afvige ca. 30 procent, uden at det forøger de årlige "
+      "en": "optimal order quantity may vary by about 30% without increasing annual ",
+      "pt": "tamanho ideal do lote pode variar cerca de 30% sem aumentar os custos "
     },
     {
       "id": "p0118-t0007",
       "da": "omkostninger mere end få procent. Der eksisterer altså et vist spillerum, hvil- ",
-      "en": "omkostninger mere end få procent. Der eksisterer altså et vist spillerum, hvil- ",
-      "pt": "omkostninger mere end få procent. Der eksisterer altså et vist spillerum, hvil- "
+      "en": "costs by more than a few percent. There is therefore some leeway, which ",
+      "pt": "anuais em mais do que alguns pontos percentuais. Existe, portanto, certa margem de manobra, o que "
     },
     {
       "id": "p0118-t0008",
       "da": "ket også betyder, at de anvendte parametre (omkostningssats, prognose over ",
-      "en": "ket også betyder, at de anvendte parametre (omkostningssats, prognose over ",
-      "pt": "ket også betyder, at de anvendte parametre (omkostningssats, prognose over "
+      "en": "also means that the parameters used (cost rate, forecast of ",
+      "pt": "também significa que os parâmetros utilizados (taxa de custo, previsão de "
     },
     {
       "id": "p0118-t0009",
       "da": "årets salg og omkostning pr. ordre) ikke behøver at være meget præcise. ",
-      "en": "årets salg og omkostning pr. ordre) ikke behøver at være meget præcise. ",
-      "pt": "årets salg og omkostning pr. ordre) ikke behøver at være meget præcise. "
+      "en": "annual sales and cost per order) need not be very precise. ",
+      "pt": "vendas anuais e custo por pedido) não precisam ser muito precisos. "
     },
     {
       "id": "p0118-t0010",
       "da": "Eksempel ",
-      "en": "Eksempel ",
-      "pt": "Eksempel "
+      "en": "Example ",
+      "pt": "Exemplo "
     },
     {
       "id": "p0118-t0011",
@@ -70,104 +70,104 @@ window.scmTranslation = {
     {
       "id": "p0118-t0012",
       "da": "Virksomheden Elscan er en grossist, der køber elartikler til detailhandelen. En lampe har følgende ",
-      "en": "Virksomheden Elscan er en grossist, der køber elartikler til detailhandelen. En lampe har følgende ",
-      "pt": "Virksomheden Elscan er en grossist, der køber elartikler til detailhandelen. En lampe har følgende "
+      "en": "The company Elscan is a wholesaler that buys electrical goods for retail. A lamp has the following ",
+      "pt": "A empresa Elscan é uma atacadista que compra artigos elétricos para o varejo. Uma lâmpada possui os seguintes "
     },
     {
       "id": "p0118-t0013",
       "da": "data ",
       "en": "data ",
-      "pt": "data "
+      "pt": "dados "
     },
     {
       "id": "p0118-t0014",
       "da": "i indkøbssystemet: Forventet salg (S) er 1.500 stk. Indkøbsprisen (P) er 110 kr. pr. stk. Omkostninger pr. ordre ",
-      "en": "i indkøbssystemet: Forventet salg (S) er 1.500 stk. Indkøbsprisen (P) er 110 kr. pr. stk. Omkostninger pr. ordre ",
-      "pt": "i indkøbssystemet: Forventet salg (S) er 1.500 stk. Indkøbsprisen (P) er 110 kr. pr. stk. Omkostninger pr. ordre "
+      "en": "in the purchasing system: Expected sales (S) are 1,500 units. The purchase price (P) is DKK 110 per unit. Cost per order ",
+      "pt": "no sistema de compras: vendas previstas (S) de 1.500 unidades. O preço de compra (P) é 110 DKK por unidade. O custo por pedido "
     },
     {
       "id": "p0118-t0015",
       "da": "(A) er 75 kr. Omkostningssatsen (r) er vurderet til 25 %. I figur 4.18 er vist en beregning af ",
-      "en": "(A) er 75 kr. Omkostningssatsen (r) er vurderet til 25 %. I figur 4.18 er vist en beregning af ",
-      "pt": "(A) er 75 kr. Omkostningssatsen (r) er vurderet til 25 %. I figur 4.18 er vist en beregning af "
+      "en": "(A) is DKK 75. The cost rate (r) is estimated at 25%. Figure 4.18 shows a calculation of ",
+      "pt": "(A) é 75 DKK. A taxa de custo (r) é estimada em 25%. A Figura 4.18 apresenta um cálculo dos "
     },
     {
       "id": "p0118-t0016",
       "da": "de totale årlige ",
-      "en": "de totale årlige ",
-      "pt": "de totale årlige "
+      "en": "the total annual ",
+      "pt": "custos anuais totais "
     },
     {
       "id": "p0118-t0017",
       "da": "omkostninger ved alternative ordrestørrelser. ",
-      "en": "omkostninger ved alternative ordrestørrelser. ",
-      "pt": "omkostninger ved alternative ordrestørrelser. "
+      "en": "costs for alternative order quantities. ",
+      "pt": "para tamanhos de lote alternativos. "
     },
     {
       "id": "p0118-t0018",
       "da": "Det fremgår af figur 4.18, at de totale årlige omkostninger er mindst ved en ",
-      "en": "Det fremgår af figur 4.18, at de totale årlige omkostninger er mindst ved en ",
-      "pt": "Det fremgår af figur 4.18, at de totale årlige omkostninger er mindst ved en "
+      "en": "Figure 4.18 shows that total annual costs are lowest for an ",
+      "pt": "A Figura 4.18 mostra que os custos anuais totais são menores com um "
     },
     {
       "id": "p0118-t0019",
       "da": "ordrestørrelse på 100 stk. Det ses ligeledes som nævnt tidligere, at ordreom- ",
-      "en": "ordrestørrelse på 100 stk. Det ses ligeledes som nævnt tidligere, at ordreom- ",
-      "pt": "ordrestørrelse på 100 stk. Det ses ligeledes som nævnt tidligere, at ordreom- "
+      "en": "order quantity of 100 units. As mentioned earlier, it also shows that ordering costs ",
+      "pt": "tamanho de lote de 100 unidades. Conforme mencionado anteriormente, observa-se também que os custos de pedido "
     },
     {
       "id": "p0118-t0020",
       "da": "kostningerne falder med stigende ordrestørrelser, samtidig med at lagerom- ",
-      "en": "kostningerne falder med stigende ordrestørrelser, samtidig med at lagerom- ",
-      "pt": "kostningerne falder med stigende ordrestørrelser, samtidig med at lagerom- "
+      "en": "decrease as order quantities increase, while inventory costs ",
+      "pt": "diminuem com o aumento do tamanho do lote, enquanto os custos de estoque "
     },
     {
       "id": "p0118-t0021",
       "da": "kostningerne stiger. ",
-      "en": "kostningerne stiger. ",
-      "pt": "kostningerne stiger. "
+      "en": "increase. ",
+      "pt": "aumentam. "
     },
     {
       "id": "p0118-t0022",
       "da": "Figur 4.18 ",
-      "en": "Figur 4.18 ",
-      "pt": "Figur 4.18 "
+      "en": "Figure 4.18 ",
+      "pt": "Figura 4.18 "
     },
     {
       "id": "p0118-t0023",
       "da": "Totale årlige omkostninger ved alternative ordrestørrelser ",
-      "en": "Totale årlige omkostninger ved alternative ordrestørrelser ",
-      "pt": "Totale årlige omkostninger ved alternative ordrestørrelser "
+      "en": "Total annual costs for alternative order quantities ",
+      "pt": "Custos anuais totais para tamanhos de lote alternativos "
     },
     {
       "id": "p0118-t0024",
       "da": "Ordrestørrelse ",
-      "en": "Ordrestørrelse ",
-      "pt": "Ordrestørrelse "
+      "en": "Order quantity ",
+      "pt": "Tamanho do lote "
     },
     {
       "id": "p0118-t0025",
       "da": "Ordreomkostninger (O) ",
-      "en": "Ordreomkostninger (O) ",
-      "pt": "Ordreomkostninger (O) "
+      "en": "Ordering costs (O) ",
+      "pt": "Custos de pedido (O) "
     },
     {
       "id": "p0118-t0026",
       "da": "Lageromkostninger (L) ",
-      "en": "Lageromkostninger (L) ",
-      "pt": "Lageromkostninger (L) "
+      "en": "Inventory costs (L) ",
+      "pt": "Custos de estoque (L) "
     },
     {
       "id": "p0118-t0027",
       "da": "Totale årlige ",
-      "en": "Totale årlige ",
-      "pt": "Totale årlige "
+      "en": "Total annual ",
+      "pt": "Custos anuais "
     },
     {
       "id": "p0118-t0028",
       "da": "omkostninger ",
-      "en": "omkostninger ",
-      "pt": "omkostninger "
+      "en": "costs ",
+      "pt": "totais "
     },
     {
       "id": "p0118-t0029",
@@ -178,8 +178,8 @@ window.scmTranslation = {
     {
       "id": "p0118-t0030",
       "da": "S x A ",
-      "en": "S x A ",
-      "pt": "S x A "
+      "en": "S × A ",
+      "pt": "S × A "
     },
     {
       "id": "p0118-t0031",
@@ -370,14 +370,14 @@ window.scmTranslation = {
     {
       "id": "p0118-t0062",
       "da": "423 Wilsons formel ",
-      "en": "423 Wilsons formel ",
-      "pt": "423 Wilsons formel "
+      "en": "4.2.3 Wilson's formula ",
+      "pt": "4.2.3 Fórmula de Wilson "
     },
     {
       "id": "p0118-t0063",
       "da": "Det matematiske udtryk for de totale årlige omkostninger er: ",
-      "en": "Det matematiske udtryk for de totale årlige omkostninger er: ",
-      "pt": "Det matematiske udtryk for de totale årlige omkostninger er: "
+      "en": "The mathematical expression for total annual costs is: ",
+      "pt": "A expressão matemática dos custos anuais totais é: "
     },
     {
       "id": "p0118-t0064",

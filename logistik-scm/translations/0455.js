@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0455-t0001",
       "da": "Litteraturliste · Supply Chain innovation og implementering · ",
-      "en": "Litteraturliste · Supply Chain innovation og implementering · ",
-      "pt": "Litteraturliste · Supply Chain innovation og implementering · "
+      "en": "References · Supply chain innovation and implementation · ",
+      "pt": "Referências bibliográficas · Inovação e implementação na cadeia de suprimentos · "
     },
     {
       "id": "p0455-t0002",
@@ -136,8 +136,8 @@ window.scmTranslation = {
     {
       "id": "p0455-t0023",
       "da": "Wieland, D.A.C, og Ivens, B.S. (2025), “Not quite alike: Supplier relationship ",
-      "en": "Wieland, D.A.C, og Ivens, B.S. (2025), “Not quite alike: Supplier relationship ",
-      "pt": "Wieland, D.A.C, og Ivens, B.S. (2025), “Not quite alike: Supplier relationship "
+      "en": "Wieland, D.A.C, and Ivens, B.S. (2025), “Not quite alike: Supplier relationship ",
+      "pt": "Wieland, D.A.C, e Ivens, B.S. (2025), “Not quite alike: Supplier relationship "
     },
     {
       "id": "p0455-t0024",
@@ -148,8 +148,8 @@ window.scmTranslation = {
     {
       "id": "p0455-t0025",
       "da": "Marketing Management, 126, s.30-43. ",
-      "en": "Marketing Management, 126, s.30-43. ",
-      "pt": "Marketing Management, 126, s.30-43. "
+      "en": "Marketing Management, 126, pp.30-43. ",
+      "pt": "Marketing Management, 126, p.30-43. "
     },
     {
       "id": "p0455-t0026",

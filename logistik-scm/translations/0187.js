@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0187-t0001",
       "da": "Kapitel 6 · Produktionsstyring · ",
-      "en": "Kapitel 6 · Produktionsstyring · ",
-      "pt": "Kapitel 6 · Produktionsstyring · "
+      "en": "Chapter 6 · Production management · ",
+      "pt": "Capítulo 6 · Gestão da produção · "
     },
     {
       "id": "p0187-t0002",
@@ -16,14 +16,14 @@ window.scmTranslation = {
     {
       "id": "p0187-t0003",
       "da": "Figur 6.13 ",
-      "en": "Figur 6.13 ",
-      "pt": "Figur 6.13 "
+      "en": "Figure 6.13 ",
+      "pt": "Figura 6.13 "
     },
     {
       "id": "p0187-t0004",
       "da": "Gantt-kort til finplanlægning for Produkt A ",
-      "en": "Gantt-kort til finplanlægning for Produkt A ",
-      "pt": "Gantt-kort til finplanlægning for Produkt A "
+      "en": "Gantt chart for fine scheduling of Product A ",
+      "pt": "Diagrama de Gantt para programação fina do Produto A "
     },
     {
       "id": "p0187-t0005",
@@ -34,26 +34,26 @@ window.scmTranslation = {
     {
       "id": "p0187-t0006",
       "da": "Processer ",
-      "en": "Processer ",
-      "pt": "Processer "
+      "en": "Processes ",
+      "pt": "Processos "
     },
     {
       "id": "p0187-t0007",
       "da": "Januar ",
-      "en": "Januar ",
-      "pt": "Januar "
+      "en": "January ",
+      "pt": "Janeiro "
     },
     {
       "id": "p0187-t0008",
       "da": "Februar ",
-      "en": "Februar ",
-      "pt": "Februar "
+      "en": "February ",
+      "pt": "Fevereiro "
     },
     {
       "id": "p0187-t0009",
       "da": "Uge ",
-      "en": "Uge ",
-      "pt": "Uge "
+      "en": "Week ",
+      "pt": "Semana "
     },
     {
       "id": "p0187-t0010",
@@ -106,86 +106,86 @@ window.scmTranslation = {
     {
       "id": "p0187-t0018",
       "da": "Dreje ",
-      "en": "Dreje ",
-      "pt": "Dreje "
+      "en": "Turn ",
+      "pt": "Tornear "
     },
     {
       "id": "p0187-t0019",
       "da": "Bore ",
-      "en": "Bore ",
-      "pt": "Bore "
+      "en": "Drill ",
+      "pt": "Furar "
     },
     {
       "id": "p0187-t0020",
       "da": "Fræse ",
-      "en": "Fræse ",
-      "pt": "Fræse "
+      "en": "Mill ",
+      "pt": "Fresar "
     },
     {
       "id": "p0187-t0021",
       "da": "Slibe ",
-      "en": "Slibe ",
-      "pt": "Slibe "
+      "en": "Grind ",
+      "pt": "Retificar "
     },
     {
       "id": "p0187-t0022",
       "da": "Gantt-kortet i figur 6.13 er horisontalt opdelt i perioder og vertikalt i de pro- ",
-      "en": "Gantt-kortet i figur 6.13 er horisontalt opdelt i perioder og vertikalt i de pro- ",
-      "pt": "Gantt-kortet i figur 6.13 er horisontalt opdelt i perioder og vertikalt i de pro- "
+      "en": "The Gantt chart in Figure 6.13 is divided horizontally into periods and vertically into the processes ",
+      "pt": "O diagrama de Gantt na figura 6.13 é dividido horizontalmente em períodos e verticalmente nos processos "
     },
     {
       "id": "p0187-t0023",
       "da": "cesser, som ordren skal gennemløbe. Gantt-kortet viser start- og sluttidspunkt ",
-      "en": "cesser, som ordren skal gennemløbe. Gantt-kortet viser start- og sluttidspunkt ",
-      "pt": "cesser, som ordren skal gennemløbe. Gantt-kortet viser start- og sluttidspunkt "
+      "en": "through which the order must pass. The Gantt chart shows the start and end time ",
+      "pt": "pelos quais o pedido deve passar. O diagrama de Gantt mostra o momento inicial e final "
     },
     {
       "id": "p0187-t0024",
       "da": "for den enkelte proces, procesrækkefølgen samt gennemløbstiden for både de ",
-      "en": "for den enkelte proces, procesrækkefølgen samt gennemløbstiden for både de ",
-      "pt": "for den enkelte proces, procesrækkefølgen samt gennemløbstiden for både de "
+      "en": "for each process, the process sequence and throughput time for both the individual ",
+      "pt": "de cada processo, a sequência de processos e o tempo de atravessamento tanto dos processos "
     },
     {
       "id": "p0187-t0025",
       "da": "enkelte processer og hele ordren. ",
-      "en": "enkelte processer og hele ordren. ",
-      "pt": "enkelte processer og hele ordren. "
+      "en": "processes and the entire order. ",
+      "pt": "individuais quanto do pedido inteiro. "
     },
     {
       "id": "p0187-t0026",
       "da": "Gennemløbstid og kritisk vej ",
-      "en": "Gennemløbstid og kritisk vej ",
-      "pt": "Gennemløbstid og kritisk vej "
+      "en": "Throughput time and critical path ",
+      "pt": "Tempo de atravessamento e caminho crítico "
     },
     {
       "id": "p0187-t0027",
       "da": "Gennemløbstiden for en processtruktur kan beregnes ved hjælp af et proces- ",
-      "en": "Gennemløbstiden for en processtruktur kan beregnes ved hjælp af et proces- ",
-      "pt": "Gennemløbstiden for en processtruktur kan beregnes ved hjælp af et proces- "
+      "en": "The throughput time of a process structure can be calculated using a process ",
+      "pt": "O tempo de atravessamento de uma estrutura de processos pode ser calculado utilizando um "
     },
     {
       "id": "p0187-t0028",
       "da": "diagram som vist i figur 6.14. ",
-      "en": "diagram som vist i figur 6.14. ",
-      "pt": "diagram som vist i figur 6.14. "
+      "en": "diagram as shown in Figure 6.14. ",
+      "pt": "diagrama de processos, como mostrado na figura 6.14. "
     },
     {
       "id": "p0187-t0029",
       "da": "Ved at indsætte den forventede gennemløbstid for de enkelte processer, kan ",
-      "en": "Ved at indsætte den forventede gennemløbstid for de enkelte processer, kan ",
-      "pt": "Ved at indsætte den forventede gennemløbstid for de enkelte processer, kan "
+      "en": "By entering the expected throughput time for each of the processes, ",
+      "pt": "Inserindo o tempo de atravessamento previsto para cada um dos processos, "
     },
     {
       "id": "p0187-t0030",
       "da": "man beregne, hvornår den enkelte proces tidligst og senest kan starte og slutte. ",
-      "en": "man beregne, hvornår den enkelte proces tidligst og senest kan starte og slutte. ",
-      "pt": "man beregne, hvornår den enkelte proces tidligst og senest kan starte og slutte. "
+      "en": "one can calculate the earliest and latest times each process can start and end. ",
+      "pt": "pode-se calcular o primeiro e o último momento em que cada processo pode começar e terminar. "
     },
     {
       "id": "p0187-t0031",
       "da": "Den kritiske vej ",
-      "en": "Den kritiske vej ",
-      "pt": "Den kritiske vej "
+      "en": "The critical path ",
+      "pt": "Caminho crítico "
     },
     {
       "id": "p0187-t0032",
@@ -202,26 +202,26 @@ window.scmTranslation = {
     {
       "id": "p0187-t0034",
       "da": "Den kritiske vej ",
-      "en": "Den kritiske vej ",
-      "pt": "Den kritiske vej "
+      "en": "The critical path ",
+      "pt": "O caminho crítico "
     },
     {
       "id": "p0187-t0035",
       "da": "i processtrukturen omfatter de processer, der vil forlænge den akkumulerede gen- ",
-      "en": "i processtrukturen omfatter de processer, der vil forlænge den akkumulerede gen- ",
-      "pt": "i processtrukturen omfatter de processer, der vil forlænge den akkumulerede gen- "
+      "en": "in the process structure includes the processes that will extend the cumulative throughput time ",
+      "pt": "na estrutura de processos inclui os processos que aumentarão o tempo de atravessamento acumulado, "
     },
     {
       "id": "p0187-t0036",
       "da": "nemløbstid, hvis de bliver forsinket. Processerne på den kritiske vej har ingen tidsreserve og skal ",
-      "en": "nemløbstid, hvis de bliver forsinket. Processerne på den kritiske vej har ingen tidsreserve og skal ",
-      "pt": "nemløbstid, hvis de bliver forsinket. Processerne på den kritiske vej har ingen tidsreserve og skal "
+      "en": "if they are delayed. Processes on the critical path have no time buffer and must ",
+      "pt": "se forem atrasados. Os processos no caminho crítico não têm folga de tempo e precisam, "
     },
     {
       "id": "p0187-t0037",
       "da": "derfor overvåges nøje. ",
-      "en": "derfor overvåges nøje. ",
-      "pt": "derfor overvåges nøje. "
+      "en": "therefore be closely monitored. ",
+      "pt": "portanto, ser monitorados atentamente. "
     },
     {
       "id": "p0187-t0038",
@@ -244,26 +244,26 @@ window.scmTranslation = {
     {
       "id": "p0187-t0041",
       "da": "Ordrens gennemløbstid ",
-      "en": "Ordrens gennemløbstid ",
-      "pt": "Ordrens gennemløbstid "
+      "en": "Order throughput time ",
+      "pt": "Tempo de atravessamento da ordem "
     },
     {
       "id": "p0187-t0042",
       "da": "Operationens gennemløbstid ",
-      "en": "Operationens gennemløbstid ",
-      "pt": "Operationens gennemløbstid "
+      "en": "Operation throughput time ",
+      "pt": "Tempo de atravessamento da operação "
     },
     {
       "id": "p0187-t0043",
       "da": "Eksempel på et procesdiagram for bygning af en garage ",
-      "en": "Eksempel på et procesdiagram for bygning af en garage ",
-      "pt": "Eksempel på et procesdiagram for bygning af en garage "
+      "en": "Example of a process diagram for building a garage ",
+      "pt": "Exemplo de diagrama de processos para construção de uma garagem "
     },
     {
       "id": "p0187-t0044",
       "da": "Figur 6.14 ",
-      "en": "Figur 6.14 ",
-      "pt": "Figur 6.14 "
+      "en": "Figure 6.14 ",
+      "pt": "Figura 6.14 "
     },
     {
       "id": "p0187-t0045",
@@ -274,110 +274,110 @@ window.scmTranslation = {
     {
       "id": "p0187-t0046",
       "da": "Udføre ",
-      "en": "Udføre ",
-      "pt": "Udføre "
+      "en": "Lay ",
+      "pt": "Executar "
     },
     {
       "id": "p0187-t0047",
       "da": "fundament ",
-      "en": "fundament ",
-      "pt": "fundament "
+      "en": "foundation ",
+      "pt": "fundação "
     },
     {
       "id": "p0187-t0048",
       "da": "Male ",
-      "en": "Male ",
-      "pt": "Male "
+      "en": "Paint ",
+      "pt": "Pintar "
     },
     {
       "id": "p0187-t0049",
       "da": "træværk ",
-      "en": "træværk ",
-      "pt": "træværk "
+      "en": "woodwork ",
+      "pt": "madeira "
     },
     {
       "id": "p0187-t0050",
       "da": "Opstille ",
-      "en": "Opstille ",
-      "pt": "Opstille "
+      "en": "Erect ",
+      "pt": "Montar "
     },
     {
       "id": "p0187-t0051",
       "da": "træskelet ",
-      "en": "træskelet ",
-      "pt": "træskelet "
+      "en": "wooden frame ",
+      "pt": "estrutura de madeira "
     },
     {
       "id": "p0187-t0052",
       "da": "Udføre ",
-      "en": "Udføre ",
-      "pt": "Udføre "
+      "en": "Lay ",
+      "pt": "Executar "
     },
     {
       "id": "p0187-t0053",
       "da": "betongulv ",
-      "en": "betongulv ",
-      "pt": "betongulv "
+      "en": "concrete floor ",
+      "pt": "piso de concreto "
     },
     {
       "id": "p0187-t0054",
       "da": "Pålægge ",
-      "en": "Pålægge ",
-      "pt": "Pålægge "
+      "en": "Install ",
+      "pt": "Instalar "
     },
     {
       "id": "p0187-t0055",
       "da": "tag ",
-      "en": "tag ",
-      "pt": "tag "
+      "en": "roof ",
+      "pt": "telhado "
     },
     {
       "id": "p0187-t0056",
       "da": "Beklæde ",
-      "en": "Beklæde ",
-      "pt": "Beklæde "
+      "en": "Cover ",
+      "pt": "Revestir "
     },
     {
       "id": "p0187-t0057",
       "da": "tag ",
-      "en": "tag ",
-      "pt": "tag "
+      "en": "roof ",
+      "pt": "telhado "
     },
     {
       "id": "p0187-t0058",
       "da": "Opstille ",
-      "en": "Opstille ",
-      "pt": "Opstille "
+      "en": "Install ",
+      "pt": "Instalar "
     },
     {
       "id": "p0187-t0059",
       "da": "port ",
-      "en": "port ",
-      "pt": "port "
+      "en": "door ",
+      "pt": "portão "
     },
     {
       "id": "p0187-t0060",
       "da": "Bygge ",
-      "en": "Bygge ",
-      "pt": "Bygge "
+      "en": "Build ",
+      "pt": "Construir "
     },
     {
       "id": "p0187-t0061",
       "da": "port ",
-      "en": "port ",
-      "pt": "port "
+      "en": "door ",
+      "pt": "portão "
     },
     {
       "id": "p0187-t0062",
       "da": "Bygge ",
-      "en": "Bygge ",
-      "pt": "Bygge "
+      "en": "Build ",
+      "pt": "Construir "
     },
     {
       "id": "p0187-t0063",
       "da": "træskelet ",
-      "en": "træskelet ",
-      "pt": "træskelet "
+      "en": "wooden frame ",
+      "pt": "estrutura de madeira "
     }
   ]
 };

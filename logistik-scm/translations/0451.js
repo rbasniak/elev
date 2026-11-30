@@ -4,8 +4,8 @@ window.scmTranslation = {
     {
       "id": "p0451-t0001",
       "da": "Litteraturliste · Supply Chain innovation og implementering · ",
-      "en": "Litteraturliste · Supply Chain innovation og implementering · ",
-      "pt": "Litteraturliste · Supply Chain innovation og implementering · "
+      "en": "References · Supply chain innovation and implementation · ",
+      "pt": "Referências bibliográficas · Inovação e implementação na cadeia de suprimentos · "
     },
     {
       "id": "p0451-t0002",
@@ -130,14 +130,14 @@ window.scmTranslation = {
     {
       "id": "p0451-t0022",
       "da": "Jensen, A.F., & Nørmark, D. (2018). Pseudoarbejde: Hvordan vi ﬁk travlt med at ",
-      "en": "Jensen, A.F., & Nørmark, D. (2018). Pseudoarbejde: Hvordan vi ﬁk travlt med at ",
-      "pt": "Jensen, A.F., & Nørmark, D. (2018). Pseudoarbejde: Hvordan vi ﬁk travlt med at "
+      "en": "Jensen, A.F., & Nørmark, D. (2018). Pseudo-work: How we got busy ",
+      "pt": "Jensen, A.F., & Nørmark, D. (2018). Pseudotrabalho: Como ficamos ocupados "
     },
     {
       "id": "p0451-t0023",
       "da": "lave ingenting. Gyldendal Business. ",
-      "en": "lave ingenting. Gyldendal Business. ",
-      "pt": "lave ingenting. Gyldendal Business. "
+      "en": "doing nothing. Gyldendal Business. ",
+      "pt": "sem fazer nada. Gyldendal Business. "
     },
     {
       "id": "p0451-t0024",
@@ -232,8 +232,8 @@ window.scmTranslation = {
     {
       "id": "p0451-t0039",
       "da": "Business Review, september-oktober. ",
-      "en": "Business Review, september-oktober. ",
-      "pt": "Business Review, september-oktober. "
+      "en": "Business Review, September–October. ",
+      "pt": "Business Review, setembro–outubro. "
     },
     {
       "id": "p0451-t0040",
