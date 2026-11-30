@@ -28,7 +28,7 @@
  // The side navigation belongs to the current book, not the entire library.
  const nav=$('#sidebar nav'), sidebarLabel=$('#sidebar .sidebar-label'), sidebarBottom=$('#sidebar .sidebar-bottom');
  const isHandbook=page.startsWith('programme/'), isLogistics=page.startsWith('logistik/');
- const bookLabels={programme:['Elevmappe · IKEA Logistik 2026','Apprenticeship handbook · IKEA Logistics 2026','Guia de formação · IKEA Logística 2026'],logistik:['Logistik · første skoleophold','Logistics · first school period','Logística · primeira etapa escolar']};
+ const bookLabels={programme:['Elevmappe · IKEA Logistik 2026','Apprenticeship handbook · IKEA Logistics 2026','Guia de formação · IKEA Logística 2026'],logistik:['Logistik · første skoleophold','Logistics · first school period','Logística · primeira etapa escolar'],scm:['Logistik og supply chain management (5. udgave)','Logistik og supply chain management (5. udgave)','Logistik og supply chain management (5. udgave)']};
  function localizedText(values){return values.map((value,i)=>{const label=document.createElement('span');label.dataset.uiLang=langs[i];label.hidden=langs[i]!==lang;label.textContent=value;return label;});}
  function navLink(number,labels,href){const a=document.createElement('a'),n=document.createElement('span');a.href=href;n.className='nav-number';n.textContent=number;a.append(n,...localizedText(labels));return a;}
  function closeSidebar(){if($('.sidebar')?.classList.contains('open')){$('.sidebar').classList.remove('open');$('.menu-toggle')?.setAttribute('aria-expanded','false');}}
@@ -59,7 +59,7 @@
   }else{
    sidebarLabel.replaceChildren(...localizedText(['Alle materialer','All materials','Todos os materiais']));
    const root=document.body.dataset.root||'';
-   nav.replaceChildren(navLink('01',bookLabels.programme,root+'programme/index.html'),navLink('02',bookLabels.logistik,root+'logistik/index.html'));
+   nav.replaceChildren(navLink('01',bookLabels.programme,root+'programme/index.html'),navLink('02',bookLabels.logistik,root+'logistik/index.html'),navLink('03',bookLabels.scm,root+'logistik-scm/index.html'));
    sidebarBottom?.querySelector('a[href$="logistik/index.html"]')?.remove();
   }
  }

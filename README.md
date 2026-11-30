@@ -29,6 +29,12 @@ Selecione até 500 caracteres no conteúdo dinamarquês para **Gem / Definition 
 
 A configuração web pública do Firebase é a mesma do `rbasniak/ov-dansk/js/firebase.js`, consultada em 06/11/2026. Os SDKs são carregados somente ao ativar DA. Dados em `users/{uid}/customWords`; progresso em `users/{uid}/progress/custom_{id}`. O domínio deve constar em Firebase Authentication → Authorized domains. As regras devem restringir acesso ao `request.auth.uid`. Não alteramos regras nem permissões do projeto.
 
+## Livro local de logística
+
+`logistik-scm/` contém 457 páginas do livro em dinamarquês, organizadas em 13 capítulos. O seletor DA / EN / PT compartilha a preferência do site; enquanto as traduções não estiverem disponíveis, EN e PT exibem um aviso e mantêm o original em dinamarquês. A integração de vocabulário funciona em DA na parte selecionável do texto SVG; texto incorporado em imagens não é selecionável. A autenticação usa a mesma conta e configuração do ov-dansk e depende de um domínio autorizado no Firebase.
+
+Esse material é para uso local e não deve ser publicado.
+
 Documentação seguida:
 
 - https://github.com/rbasniak/danske-proever/blob/main/docs/google-tts-github-pages.md

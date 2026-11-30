@@ -17,10 +17,10 @@
  }
  function updateAuth(){if(!authButton)return;authButton.textContent=user?`${user.displayName?.split(' ')[0]||'✓'} · Log ud`:'Log ind · ord';authButton.title=user?'Log ud af ov-dansk-kontoen':'Brug samme Google-konto som i ov-dansk';}
  function refreshSubscription(){unsub?.();unsub=null;saved=[];clearMarks();if(!enabled||!user||!db)return;unsub=db.collection('users').doc(user.uid).collection('customWords').onSnapshot(snap=>{saved=snap.docs.map(d=>({id:d.id,...d.data()})).filter(w=>norm(w.term)&&norm(w.meaning));highlight();},e=>window.elev.toast('Kunne ikke hente ordene. Kontrollér login og adgang.'));}
- function clearMarks(){if(activeMark)closeOverlay();$$('main mark.study-word').forEach(m=>m.replaceWith(document.createTextNode(m.textContent)));document.querySelectorAll('main .paragraph-text').forEach(e=>e.normalize());}
+ function clearMarks(){if(activeMark)closeOverlay();$$('main .study-word[data-word-id]').forEach(m=>m.replaceWith(document.createTextNode(m.textContent)));document.querySelectorAll('main .paragraph-text').forEach(e=>e.normalize());}
  function highlight(){clearMarks();if(!enabled||!saved.length)return;const words=[...saved].sort((a,b)=>b.term.length-a.term.length),lookup=new Map();for(const w of words)if(!lookup.has(norm(w.term).toLocaleLowerCase('da')))lookup.set(norm(w.term).toLocaleLowerCase('da'),w);
   const escape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');const terms=[...lookup.keys()].map(escape).join('|');if(!terms)return;const re=new RegExp(`(?<![\\p{L}\\p{N}_])(${terms})(?![\\p{L}\\p{N}_])`,'giu');
-  for(const p of $$('main .lang-panel[data-lang="da"] .paragraph-text')){const walk=document.createTreeWalker(p,NodeFilter.SHOW_TEXT,{acceptNode(n){return n.parentElement.closest('a,button,input,textarea,select,script,style,mark')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}});const nodes=[];while(walk.nextNode())nodes.push(walk.currentNode);for(const node of nodes){re.lastIndex=0;const text=node.textContent,matches=[...text.matchAll(re)];if(!matches.length)continue;const fragment=document.createDocumentFragment();let at=0;for(const m of matches){fragment.append(document.createTextNode(text.slice(at,m.index)));const mark=document.createElement('mark');mark.className='study-word';mark.dataset.wordId=lookup.get(m[0].toLocaleLowerCase('da')).id;mark.textContent=m[0];mark.tabIndex=0;fragment.append(mark);at=m.index+m[0].length;}fragment.append(document.createTextNode(text.slice(at)));node.replaceWith(fragment);}}
+  for(const p of $$('main .lang-panel[data-lang="da"] .paragraph-text')){const walk=document.createTreeWalker(p,NodeFilter.SHOW_TEXT,{acceptNode(n){return n.parentElement.closest('a,button,input,textarea,select,script,style,mark,.study-word')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}});const nodes=[];while(walk.nextNode())nodes.push(walk.currentNode);for(const node of nodes){re.lastIndex=0;const text=node.textContent,matches=[...text.matchAll(re)];if(!matches.length)continue;const fragment=document.createDocumentFragment();let at=0;for(const m of matches){fragment.append(document.createTextNode(text.slice(at,m.index)));const svg=node.parentElement.namespaceURI==='http://www.w3.org/2000/svg';const mark=svg?document.createElementNS('http://www.w3.org/2000/svg','tspan'):document.createElement('mark');mark.setAttribute('class','study-word');mark.dataset.wordId=lookup.get(m[0].toLocaleLowerCase('da')).id;mark.textContent=m[0];mark.setAttribute('tabindex','0');fragment.append(mark);at=m.index+m[0].length;}fragment.append(document.createTextNode(text.slice(at)));node.replaceWith(fragment);}}
  }
  function getSelection(){if(!enabled)return'';const s=window.getSelection();if(!s||s.rangeCount!==1||s.isCollapsed)return'';const r=s.getRangeAt(0),parent=n=>n.nodeType===Node.ELEMENT_NODE?n:n.parentElement;const a=parent(r.startContainer),b=parent(r.endContainer);if(!a?.closest('main .lang-panel[data-lang="da"] .paragraph-text')||!b?.closest('main .lang-panel[data-lang="da"] .paragraph-text'))return'';const value=norm(s.toString());return value.length<=500?value:'';}
  function selectionMenu(){clearTimeout(selectionTimer);selectionTimer=setTimeout(()=>{const selected=getSelection();if(selected){selection=selected;menu.hidden=false}else if(!menu.matches(':hover')){menu.hidden=true}},150);}
@@ -66,11 +66,11 @@
  $('#translate-selection').onclick=async()=>{if(!enabled||!selection)return;const term=selection;const box=showOverlay(term,'Oversætter til portugisisk…');const id=ticket;controller=new AbortController();const compare=document.createElement('a');compare.href='https://translate.google.com/?'+new URLSearchParams({sl:'da',tl:'pt',text:term,op:'translate'});compare.target='_blank';compare.rel='noopener noreferrer';compare.textContent='Åbn i Google Translate';box.append(compare);try{const res=await fetch('https://translate.googleapis.com/translate_a/single?'+new URLSearchParams({client:'gtx',sl:'da',tl:'pt',dt:'t',q:term}),{signal:controller.signal});if(!res.ok)throw new Error(res.status);const data=await res.json(),translated=Array.isArray(data[0])?data[0].map(x=>Array.isArray(x)?x[0]:'').join(''):'';if(!translated)throw new Error('empty');if(id===ticket&&enabled)box.querySelector('p').textContent=translated;}catch(e){if(e.name!=='AbortError'&&id===ticket)box.querySelector('p').textContent='Oversættelse er ikke tilgængelig. Brug linket nedenfor.';}};
  function wordOverlay(mark,preview=false){if(!enabled)return;const item=saved.find(w=>w.id===mark.dataset.wordId);if(!item)return;const box=showOverlay(item.term,item.meaning,mark,preview);action(box,'Lyt',()=>studyTts.play(item.term));action(box,'Redigér',async()=>{if(!enabled||!user)return;const value=norm(window.prompt('Betydning:',item.meaning));if(!value)return;try{await db.collection('users').doc(user.uid).collection('customWords').doc(item.id).update({meaning:value,updatedAt:firebase.firestore.FieldValue.serverTimestamp()});if(activeMark===mark)closeOverlay()}catch{window.elev.toast('Kunne ikke opdatere ordet.')}});action(box,'Slet',async()=>{if(!enabled||!user||!window.confirm(`Slet “${item.term}” og øvelsesprogression?`))return;try{const u=db.collection('users').doc(user.uid),batch=db.batch();batch.delete(u.collection('customWords').doc(item.id));batch.delete(u.collection('progress').doc('custom_'+item.id));await batch.commit();if(activeMark===mark)closeOverlay()}catch{window.elev.toast('Kunne ikke slette ordet.')}});}
  document.addEventListener('pointermove',e=>{
-  if(!e.target.closest?.('mark.study-word'))hoverSuppressed=false;
+  if(!e.target.closest?.('.study-word[data-word-id]'))hoverSuppressed=false;
  });
  document.addEventListener('pointerover',e=>{
   if(e.pointerType!=='mouse')return;
-  const mark=e.target.closest?.('mark.study-word');
+  const mark=e.target.closest?.('.study-word[data-word-id]');
   if(mark&&mark===activeMark){
    clearTimeout(hoverTimer);
   }else if(mark&&!hoverSuppressed&&(overlay.hidden||hoverPreview)){
@@ -87,7 +87,7 @@
  });
  document.addEventListener('click',e=>{
   if(overlay.contains(e.target))return;
-  const mark=e.target.closest?.('mark.study-word');
+  const mark=e.target.closest?.('.study-word[data-word-id]');
   if(mark){
    if(mark===activeMark&&!overlay.hidden){
     clearTimeout(hoverTimer);
@@ -103,7 +103,7 @@
   if(e.key==='Escape'&&(activeMark||controller||!overlay.hidden)){
    closeOverlay(overlay.contains(document.activeElement));
   }
-  if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('mark.study-word')){
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.study-word[data-word-id]')){
    e.preventDefault();
    wordOverlay(e.target);
    if(activeMark===e.target)overlay.querySelector('.close').focus();
